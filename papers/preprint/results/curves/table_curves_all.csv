@@ -1,0 +1,100 @@
+Curve,Habitats,LandShare_pct,Source,Species,TopSugarSpecies,Sugar_g_m2,Pollen_g_m2
+73,"Permanent pasture, Grassland, unspecified, 514",8.050,PERM_PASTURE_DK: Timberlake 2019 pasture sugar / FRC sugar per unit,35,Taraxacum officinale; Cirsium arvense; Trifolium repens,0.346,0.246
+3,"Mixed forest, Farm forest, Organic farm forest",6.526,"DK_FOREST_DECIDUOUS; FRC Continental G1, Danish NFI tree shares, ivy x0.25",33,Tilia cordata; Crataegus monogyna; Acer pseudoplatanus,1.787,2.141
+4,"Mixed forest, Farm forest, Organic farm forest",4.816,"DK_FOREST_CONIFER; FRC Continental G3, no ivy",20,Vaccinium myrtillus; Calluna vulgaris; Crataegus monogyna,0.764,0.530
+34,Garden,3.715,DK_GARDEN_TEW; Baldock et al. 2019 counts x Tew et al. 2021 sugar,344,Fuchsia sp; Veronica sp (subgenus PseudoVeronica); Skimmia japonica,2.746,2.084
+78,Marsh,2.513,NOVANA bog/fen plots (own habitat type),88,Cirsium palustre; Angelica sylvestris; Calluna vulgaris,1.877,0.846
+90,Built-up with parkland,2.370,URBAN park x green share 0.65,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.382,0.234
+5,"Mixed forest, Farm forest, Organic farm forest",1.860,"DK_FOREST_MIXED; FRC Continental G4, Danish NFI tree shares, ivy x0.25",39,Tilia cordata; Crataegus monogyna; Vaccinium myrtillus,1.176,1.201
+77,Heath,1.593,NOVANA heath plots (own habitat type),63,Calluna vulgaris; Erica tetralix; Salix caprea,2.635,0.841
+82,"Permanent pasture, low yield, 515",1.490,NOVANA_MIX; NOVANA mix of 77-81 and 73,136,Calluna vulgaris; Cirsium palustre; Angelica sylvestris,1.102,0.508
+17,"Roadside verge, Roadside slope",0.969,Man_made_non_cropped/RVMEDIUM_PL,18,Trifolium repens; Centaurea jacea; Taraxacum officinale,0.423,0.604
+91,Built-up with parkland,0.900,URBAN park x green share 0.75,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.440,0.270
+89,Built-up with parkland,0.857,URBAN park x green share 0.55,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.323,0.198
+29,Riverside plants,0.827,DK_RIVERSIDE_6430; NOVANA 6430 bank strips (DCE SR260) x NOVANA cover,33,Angelica sylvestris; Cirsium oleraceum; Cirsium palustre,4.568,1.913
+32,"Hedge, Hedge bank",0.786,DK_HEDGE; 50 % Danish EFSA hedge shrubs + 50 % verge,26,Crataegus monogyna; Prunus avium; Trifolium repens,1.748,1.317
+80,"Natural grass, wet",0.706,NOVANA wet meadow plots (own habitat type),75,Cirsium palustre; Angelica sylvestris; Mentha aquatica,1.774,0.838
+83,"Amenity grass, Urban vegetation",0.640,DK_AMENITY_GRASS: curve 76 species at 0.07 g sugar m-2 yr-1 (Hicks et al. 2016; v6),7,Trifolium repens; Taraxacum officinale; Cirsium arvense,0.070,0.035
+79,"Natural grass, dry",0.572,NOVANA dry grassland plots (own habitat type),120,Centaurea scabiosa; Crataegus monogyna; Origanum vulgare,1.613,0.958
+88,Built-up with parkland,0.425,URBAN park x green share 0.45,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.264,0.162
+81,Saltmarsh,0.383,NOVANA salt meadow plots (own habitat type),39,Trifolium repens; Cirsium arvense; Mentha aquatica,0.171,0.078
+94,"Farm young forest, 517",0.336,DK_FARM_YOUNG_FOREST; 4 % woodland-edge shrubs + 0.5 x fallow 75,17,Cirsium arvense; Sonchus arvensis; Tilia cordata,0.563,0.316
+95,Copse,0.317,DK_COPSE; 80 % Danish EFSA woodland-edge shrubs + 20 % verge,29,Tilia cordata; Crataegus monogyna; Salix caprea,3.296,2.198
+74,"Energy crop, 509",0.194,ENERGY_WILLOW_DK: Salix caprea FRC density x 0.39 (coppice cycle) x 0.61 (willow share),1,Salix caprea,0.676,1.377
+27,Field boundary,0.186,Man_made_non_cropped/FM6_10HA_PL; monocarpic biennials x 1/3 flowering (v7),39,Daucus carota; Linaria vulgaris; Cirsium arvense,2.234,3.214
+87,Built-up with parkland,0.150,URBAN park x green share 0.35,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.206,0.126
+92,Built-up with parkland,0.129,URBAN park x green share 0.85,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.499,0.306
+24,Permanent set-aside,0.097,"DK_PERM_SETASIDE; FRC Polish fallow 11-15 yr, goldenrod x0.20 (DK/PL records)",10,Cirsium arvense; Solidago gigantea; Solidago canadensis,0.551,0.739
+41,"Orchard, 503",0.080,ORCHARD_APPLE: FRC density x 100% cover,1,Malus domestica,1.384,0.707
+23,Wasteland,0.072,"DK_WASTELAND: Danish wasteland mix, 1.5 g sugar m-2 yr-1 (v4) + Lamium album at 10 % of sugar (v6)",7,Cirsium arvense; Rubus fruticosus; Trifolium repens,1.667,1.287
+96,Woodland margin,0.045,DK_WOODLAND_MARGIN; 50 % woodland-edge shrubs + 50 % verge,29,Tilia cordata; Crataegus monogyna; Salix caprea,2.219,1.600
+44,"Bush fruit, Organic bush fruit",0.041,BUSH_FRUIT_DK: yield-derived density x 2024 area share,2,Ribes nigrum; Fragaria ananassa,0.477,0.073
+98,Single tree,0.027,"DK_INDIVIDUAL_TREE; deciduous tree layer, Danish NFI shares",9,Tilia cordata; Acer pseudoplatanus; Sorbus aucuparia,1.680,1.997
+97,Scrub,0.023,DK_SCRUB; 70 % woodland-edge shrubs + 30 % verge,29,Tilia cordata; Crataegus monogyna; Salix caprea,2.937,1.998
+85,Built-up with parkland,0.000,URBAN park x green share 0.15,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.088,0.054
+86,Built-up with parkland,0.000,URBAN park x green share 0.25,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.147,0.090
+84,Built-up with parkland,0.000,URBAN park x green share 0.05,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.029,0.018
+35,,0.000,DK_URBANPARK_TEW; Baldock et al. 2019 counts x Tew et al. 2021 sugar,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.587,0.360
+33,,0.000,current file (unchanged values),14,Calluna vulgaris; Salix cinerea; Hedera helix aggr.,5.956,2.029
+30,,0.000,current file (unchanged values),15,Hedera helix aggr.; Robinia pseudoacacia; Acer pseudoplatanus,4.415,3.910
+31,,0.000,current file (unchanged values),13,Trifolium pratense; Anthriscus sylvestris; Ranunculus acris,0.700,0.517
+28,,0.000,current file (unchanged values),14,Solidago canadensis; Cirsium arvense; Vicia cracca,1.801,1.098
+21,,0.000,current file (unchanged values),8,Tilia cordata; Lamium album; Prunus spinosa,11.702,2.548
+25,,0.000,current file (unchanged values),14,Solidago canadensis; Cirsium arvense; Vicia cracca,1.808,1.102
+26,,0.000,current file (unchanged values),40,Trifolium hybridum; Medicago sativa; Linaria vulgaris,4.499,2.946
+20,,0.000,Man_made_non_cropped/WOODLOTS_PL,13,Lamium album; Ballota nigra; Prunus spinosa,2.258,0.929
+22,,0.000,Man_made_non_cropped/FALLOWS1_2YRS_PL,12,Stachys palustris; Lamium album; Linaria vulgaris,5.845,1.430
+14,,0.000,current file (unchanged values),23,Daucus carota; Echium vulgare; Rubus idaeus,2.859,1.286
+13,,0.000,current file (unchanged values),8,Rubus caesius; Achillea millefolium; Convolvulus arvensis,0.064,0.090
+15,,0.000,current file (unchanged values),3,Achillea millefolium; Elymus repens; Rumex acetosa,0.027,0.022
+16,,0.000,current file (unchanged values),25,Berteroa incana; Cichorium intybus; Cirsium arvense,1.855,2.186
+18,,0.000,current file (unchanged values),11,Leontodon autumnalis ; Trifolium repens; Taraxacum officinale,0.614,0.361
+19,,0.000,current file (unchanged values),5,Trifolium hybridum; Festuca arundinacea; Festuca ovina,0.435,0.087
+7,,0.000,current file (unchanged values),26,Salvia pratensis; Centaurea scabiosa; Sedum acre,0.974,0.290
+10,,0.000,current file (unchanged values),46,Robinia pseudoacacia; Tilia cordata; Tilia platyphyllos,5.004,46.134
+9,,0.000,BIOEUNIS/BIOEUNIS_CON/CON_D1,9,Calluna vulgaris; Rhododendron tomentosum; Vaccinium oxycoccos,1.466,0.198
+8,,0.000,current file (unchanged values),42,Salvia pratensis; Daucus carota; Heracleum sphondylium,0.884,0.474
+6,,0.000,current file (unchanged values),10,Calluna vulgaris; Erica vagans; Erica tetralix,3.298,0.818
+11,,0.000,current file (unchanged values),30,Hedera helix; Vaccinium myrtillus; Calluna vulgaris,0.992,20.305
+12,,0.000,current file (unchanged values),56,Robinia pseudoacacia; Tilia cordata; Tilia platyphyllos,2.670,29.071
+2,,0.000,BIOEUNIS/BIOEUNIS_CON/CON_E3,32,Cirsium palustre; Cirsium oleraceum; Angelica sylvestris,2.994,0.672
+1,,0.000,BIOEUNIS/BIOEUNIS_CON/CON_E3,32,Cirsium palustre; Cirsium oleraceum; Angelica sylvestris,2.994,0.672
+43,,0.000,current file (unchanged values),1,Ribes nigrum,,
+38,,0.000,current file (unchanged values),1,Fagus sylvatica,,
+36,,0.000,current file (unchanged values),1,Castanea sativa,2.717,1.428
+39,,0.000,current file (unchanged values),1,Quercus robur,0.000,0.000
+40,,0.000,current file (unchanged values),1,Robinia pseudoacacia,85.837,9.338
+42,,0.000,DK_LEY_CONVENTIONAL; Cong 2020 heads x Fontaine 2022 clover share x Tew 2021,2,Trifolium repens; Trifolium pratense,4.200,0.993
+37,,0.000,current file (unchanged values),1,Tilia platyphyllos,119.600,27.514
+67,,0.000,current file (unchanged values),17,Crataegus monogyna; Rubus ideaus; Acer pseudoplatanus,1.037,2.227
+66,,0.000,current file (unchanged values),15,Crataegus monogyna; Rubus ideaus; Sorbus acuparia,1.569,2.215
+65,,0.000,current file (unchanged values),12,Rubus ideaus; Sorbus acuparia; Acer pseudoplatanus,0.556,1.432
+64,,0.000,current file (unchanged values),13,Calluna vulgaris; Vaccinium myrtillus; Hedera helix,0.835,0.208
+63,,0.000,current file (unchanged values),19,Lamium galeobdolon; Hedera helix; Acer pseudoplatanus,0.534,1.370
+62,,0.000,current file (unchanged values),10,Trifolium pratense; Cichorium intybus; Trifolium repens,0.420,0.348
+61,,0.000,FLOWER_MIX_YR1,5,Trifolium pratense; Helianthus annuus; Fagopyrum esculentum,0.135,0.039
+60,,0.000,current file (unchanged values),13,Calluna vulgaris; Erica cinerea; Rubus chamaemorus,1.992,0.458
+59,,0.000,current file (unchanged values),16,Daucus carota; Origanum vulgare; Arctium tomentosum,1.907,0.827
+58,,0.000,current file (unchanged values),39,Tilia cordata; Lamium galeobdolon; Acer platanoides,3.493,36.863
+57,,0.000,current file (unchanged values),13,Vaccinium myrtillus; Calluna vulgaris; Sorbus aucuparia,0.305,0.076
+56,,0.000,current file (unchanged values),33,Tilia cordata; Lamium galeobdolon; Acer platanoides,6.682,73.649
+55,,0.000,current file (unchanged values),12,Salix cinerea subsp. cinerea; Vaccinium oxycoccos; Salix pentandra,1.417,1.985
+54,,0.000,current file (unchanged values),8,Calluna vulgaris; Vaccinium myrtillus; Vaccinium vitis-idaea,1.569,0.362
+53,,0.000,current file (unchanged values),4,Agrostis stolonifera; Empetrum nigrum; Festuca rubra,,
+52,,0.000,current file (unchanged values),23,Geum rivale; Ranunculus repens; Vicia cracca,0.114,0.149
+51,,0.000,current file (unchanged values),29,Trifolium pratense; Trifolium repens; Prunella vulgaris,0.349,0.159
+50,,0.000,current file (unchanged values),18,Centaurea scabiosa; Sedum acre; Thymus serpyllum,1.541,0.409
+49,,0.000,current file (unchanged values),4,Galium palustre; Carex acuta; Comarum palustre,0.046,0.096
+48,,0.000,current file (unchanged values),9,Vaccinium oxycoccos; Andromeda polifolia; Betula pubescens,0.048,0.002
+47,,0.000,current file (unchanged values),6,Rhododendron tomentosum; Rubus chamaemorus; Vaccinium vitis-idaea,3.269,0.192
+46,,0.000,current file (unchanged values),9,Vaccinium oxycoccos; Andromeda polifolia; Comarum palustre,0.072,0.003
+45,,0.000,current file (unchanged values),13,Rhododendron tomentosum; Calluna vulgaris; Rubus chamaemorus,1.682,0.185
+72,,0.000,current file (unchanged values),18,Galium verum; Centaurea jacea; Hypochaeris radicata,0.222,0.952
+76,,0.000,"DK_BACKGROUND_GRASS: Hicks et al. 2016 amenity grass, Timberlake et al. 2019 pasture (v4)",7,Trifolium repens; Taraxacum officinale; Cirsium arvense,0.500,0.249
+70,,0.000,current file (unchanged values),4,Carex nigra; Eriophorum angustifolium; Menyanthes trifoliata,,
+68,,0.000,current file (unchanged values),13,Calluna vulgaris; Sorbus aucuparia; Vaccinium vitis-idaea,3.088,0.917
+69,,0.000,current file (unchanged values),12,Calluna vulgaris; Rubus idaeus; Hypochoeris radicata,1.071,0.353
+71,,0.000,current file (unchanged values),24,Cirsium palustre; Angelica sylvestris; Lythrum salicaria,7.602,1.579
+75,,0.000,"DK_FALLOW: measured Polish-fallow densities of six species, 0.80 g sugar m-2 yr-1 (v2)",6,Cirsium arvense; Sonchus arvensis; Trifolium repens,0.804,0.424
+93,,0.000,URBAN park x green share 0.95,77,Trifolium repens; Taraxacum officinale; Bellis perennis,0.558,0.342
+99,,0.000,DK_LEY_ORGANIC; Cong 2020 heads x Fontaine 2022 clover share x Tew 2021,2,Trifolium repens; Trifolium pratense,7.468,1.762

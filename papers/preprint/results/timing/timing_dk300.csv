@@ -1,0 +1,75 @@
+species_id,start,end,years,start_method,end_method,name,n_flowering_obs,p10,p50,p90,start_minus_p10,end_minus_p90
+607,157.7,267.8,10,climate,elastic_net,Achillea_millefolium,136,179.0,207.0,270.0,-21.3,-2.2
+345,145.8,186.8,10,thermal,thermal_floor,Aegopodium_podagraria,57,151.0,165.0,193.0,-5.2,-6.2
+19,94.8,131.7,10,lstm_mb64,thermal_floor,Anemone_nemorosa,176,88.0,109.0,123.0,6.8,8.7
+355,126.7,171.5,10,climate,climate,Anthriscus_sylvestris,61,137.0,144.0,165.0,-10.3,6.5
+20,142.9,177.9,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Aquilegia_vulgaris,84,137.0,151.0,165.0,5.9,12.9
+635,137.9,237.3,10,thermal,climate,Argentina_anserina,46,144.0,165.0,207.0,-6.1,30.3
+29,88.0,242.0,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Bellis_perennis,914,102.0,137.0,200.0,-14.0,42.0
+34,137.0,291.0,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Borago_officinalis,34,172.0,200.0,284.0,-35.0,7.0
+39,217.2,251.1,10,lstm_mb64,climate,Calluna_vulgaris,53,207.0,228.0,249.0,10.2,2.1
+40,106.3,144.4,10,lstm_mb64,thermal_floor,Caltha_palustris,274,109.0,130.0,151.0,-2.7,-6.6
+821,172.5,263.7,10,elastic_net,"thermal_floor (fallback, unvalidated)",Campanula_rotundifolia,88,186.0,207.0,249.0,-13.5,14.7
+42,123.2,165.2,10,thermal,"thermal_floor (fallback, unvalidated)",Cardamine_pratensis,102,116.0,137.0,151.0,7.2,14.2
+47,158.7,216.6,10,climate,climate,Centaurea_cyanus,51,151.0,186.0,235.0,7.7,-18.4
+48,187.6,257.6,10,elastic_net,climate,Centaurea_jacea,34,186.0,214.0,235.0,1.6,22.6
+89,169.7,229.9,10,elastic_net,elastic_net,Chamaenerion_angustifolium,349,179.0,200.0,242.0,-9.3,-12.1
+51,116.8,221.8,10,thermal,elastic_net,Chelidonium_majus,39,137.0,144.0,228.0,-20.2,-6.2
+618,169.4,247.7,10,thermal,lstm_mb64,Cichorium_intybus,115,186.0,214.0,249.0,-16.6,-1.3
+619,170.9,267.3,10,thermal,elastic_net,Cirsium_arvense,61,179.0,200.0,235.0,-8.1,32.3
+384,215.1,274.1,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Cirsium_oleraceum,77,193.0,214.0,256.0,22.1,18.1
+621,146.9,267.0,10,thermal,thermal_floor,Convolvulus_arvensis,489,158.0,186.0,235.0,-11.1,32.0
+80,152.8,198.8,10,climate,"thermal_floor (fallback, unvalidated)",Dactylis_glomerata,127,151.0,158.0,172.0,1.8,26.8
+623,162.6,253.9,10,climate,thermal_floor,Daucus_carota,60,186.0,200.0,228.0,-23.4,25.9
+85,148.4,218.4,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Digitalis_purpurea,63,165.0,179.0,214.0,-16.6,4.4
+398,189.0,226.3,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Dipsacus_fullonum,30,186.0,200.0,214.0,3.0,12.3
+624,153.2,237.2,10,thermal,climate,Echium_vulgare,145,158.0,193.0,235.0,-4.8,2.2
+900,174.1,237.4,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Epilobium_hirsutum,65,186.0,214.0,242.0,-11.9,-4.6
+905,148.4,266.8,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Erica_tetralix,66,172.0,200.0,249.0,-23.6,17.8
+674,76.7,135.7,10,climate,thermal_floor,Ficaria_verna,1407,88.0,102.0,123.0,-11.3,12.7
+98,167.1,265.1,10,elastic_net,thermal_floor,Filipendula_ulmaria,127,179.0,193.0,221.0,-11.9,44.1
+909,148.4,204.4,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Galium_aparine,34,151.0,172.0,193.0,-2.6,11.4
+740,172.9,207.8,10,elastic_net,thermal_floor,Galium_verum,89,179.0,193.0,228.0,-6.1,-20.2
+114,104.2,274.5,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Geranium_molle,47,123.0,144.0,228.0,-18.8,46.5
+115,126.1,231.1,10,lstm_mb64,thermal_floor,Geranium_robertianum,295,137.0,151.0,214.0,-10.9,17.1
+686,112.6,180.9,10,thermal,bounded,Geum_rivale,58,137.0,151.0,179.0,-24.4,1.9
+119,81.6,160.7,10,thermal,climate,Glechoma_hederacea,79,109.0,130.0,151.0,-27.4,9.7
+120,258.8,328.8,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Hedera_helix,33,256.0,277.0,298.0,2.8,30.8
+705,77.8,111.4,10,elastic_net,thermal_floor,Hepatica_nobilis,43,74.0,88.0,109.0,3.8,2.4
+131,173.2,232.5,10,elastic_net,thermal_floor,Hypericum_perforatum,43,172.0,200.0,228.0,1.2,4.5
+424,168.9,235.7,10,elastic_net,elastic_net,Knautia_arvensis,93,165.0,193.0,249.0,3.9,-13.3
+142,127.4,281.4,10,thermal,fixed_median_duration,Lamium_album,120,116.0,137.0,165.0,11.4,116.4
+426,77.8,168.8,10,thermal,climate,Lamium_purpureum,330,88.0,116.0,144.0,-10.2,24.8
+148,146.2,272.2,10,elastic_net,bounded,Leucanthemum_vulgare,39,144.0,165.0,249.0,2.2,23.2
+629,174.1,293.4,10,thermal,climate,Linaria_vulgaris,116,179.0,214.0,263.0,-4.9,30.4
+160,149.6,268.2,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Lonicera_periclymenum,56,172.0,207.0,263.0,-22.4,5.2
+630,145.0,229.0,10,climate,climate,Lotus_corniculatus,165,151.0,179.0,228.0,-6.0,1.0
+688,179.8,249.8,10,thermal,lstm_mb64,Lythrum_salicaria,61,193.0,207.0,235.0,-13.2,14.8
+169,144.2,268.4,10,climate,thermal_floor,Medicago_lupulina,33,130.0,186.0,242.0,14.2,26.4
+170,148.9,246.4,10,elastic_net,thermal_floor,Medicago_sativa,35,172.0,214.0,256.0,-23.1,-9.6
+477,184.2,231.9,10,thermal,thermal_floor,Origanum_vulgare,37,186.0,207.0,228.0,-1.8,3.9
+190,119.0,268.7,10,elastic_net,thermal_floor,Papaver_rhoeas,63,151.0,186.0,235.0,-32.0,33.7
+479,184.6,236.4,10,lstm_mb64,elastic_net,Pastinaca_sativa,59,193.0,214.0,228.0,-8.4,8.4
+196,131.4,243.4,10,thermal,thermal_floor,Pilosella_officinarum,33,137.0,158.0,235.0,-5.6,8.4
+681,129.3,234.3,10,thermal,thermal_floor,Plantago_lanceolata,39,137.0,165.0,228.0,-7.7,6.3
+499,167.6,237.0,10,lstm_mb64,climate,Prunella_vulgaris,71,172.0,186.0,221.0,-4.4,16.0
+636,109.3,129.8,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Prunus_divaricata,73,81.0,95.0,109.0,28.3,20.8
+223,124.0,142.0,10,lstm_mb64,thermal_floor,Prunus_padus,38,123.0,130.0,144.0,1.0,-2.0
+274,174.1,265.5,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Saponaria_officinalis,73,200.0,207.0,249.0,-25.9,16.5
+282,156.5,182.9,10,thermal,thermal_floor,Sedum_acre,96,165.0,172.0,193.0,-8.5,-10.1
+283,148.4,239.4,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Senecio_jacobaea,83,179.0,207.0,242.0,-30.6,-2.6
+284,104.2,202.2,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Silene_dioica,70,130.0,144.0,186.0,-25.8,16.2
+641,159.7,264.7,10,climate,thermal_floor,Silene_vulgaris,53,165.0,179.0,249.0,-5.3,15.7
+292,135.8,150.2,10,lstm_mb64,climate,Sorbus_aucuparia,32,137.0,144.0,144.0,-1.2,6.2
+672,107.5,147.5,10,elastic_net,climate,Stellaria_holostea,66,116.0,130.0,151.0,-8.5,-3.5
+557,145.4,285.4,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Symphytum_officinale,38,130.0,158.0,242.0,15.4,43.4
+647,201.5,291.8,10,lstm_mb64,elastic_net,Tanacetum_vulgare,91,207.0,221.0,277.0,-5.5,14.8
+300,108.7,146.3,10,lstm_mb64,thermal_floor,Taraxacum_officinale,130,109.0,109.0,144.0,-0.3,2.3
+648,175.6,210.4,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Thymus_serpyllum,48,179.0,200.0,235.0,-3.4,-24.6
+649,157.9,213.9,10,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",Trifolium_medium,30,165.0,186.0,214.0,-7.1,-0.1
+310,155.3,295.3,10,elastic_net,lstm_mb64,Trifolium_pratense,60,158.0,235.0,270.0,-2.7,25.3
+311,155.8,295.8,10,elastic_net,bounded,Trifolium_repens,48,158.0,186.0,235.0,-2.2,60.8
+327,142.6,196.0,10,frc_gdd,thermal_floor,Veronica_chamaedrys,101,137.0,151.0,172.0,5.6,24.0
+651,155.4,249.0,10,climate,bounded,Vicia_cracca,101,165.0,193.0,221.0,-9.6,28.0
+777,103.9,243.9,10,thermal,"thermal_floor (fallback, unvalidated)",Viola_arvensis,74,109.0,137.0,228.0,-5.1,15.9
+584,120.8,147.3,10,thermal,thermal_floor,Viola_reichenbachiana,40,102.0,109.0,130.0,18.8,17.3

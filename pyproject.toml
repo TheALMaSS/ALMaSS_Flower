@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "almass_flower"
+version = "1.0.0"
+description = "Flower resource model for ALMaSS: daily nectar, sugar, pollen, pollen quality and open flowers per habitat"
+license = {text = "BSD-3-Clause"}
+authors = [{name = "Xiaodong Duan"}]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "joblib"]
+
+[project.optional-dependencies]
+lstm = ["torch"]
+
+[tool.setuptools]
+packages = ["almass_flower"]

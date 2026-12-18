@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+title: "ALMaSS_Flower: flower resource model for ALMaSS"
+version: "1.0.0"
+authors:
+  - family-names: Duan
+    given-names: Xiaodong
+    orcid: "https://orcid.org/0000-0003-2345-4155"
+    affiliation: "Social-Ecological Systems Simulation Centre, Department of Agroecology, Aarhus University, Denmark"
+abstract: >-
+  Flower resource model for ALMaSS (Animal, Landscape and Man Simulation System). It gives, for every habitat and
+  every day of a landscape's weather, the nectar, nectar sugar and pollen per m2, the pollen quality for three bees
+  (honeybee, Osmia bicornis, Bombus terrestris) and the number of open floral units per m2; crops flower by
+  development stage inside ALMaSS. The release contains the habitat table generator and checks, the flowering
+  phenology fitting pipeline and the 225 fitted phenology models, the model inputs (habitat compositions,
+  per-species production and pollen quality, flower longevity, flowering-window rules, crop flower curves and
+  mapping), the scripts that build these inputs from their sources, and the scripts, run settings and result
+  summaries behind the preprint "The ALMaSS flower resource model (v1.0): daily nectar, sugar, pollen and pollen
+  quality for habitats and crops, driven by weather and farm management". Code: BSD 3-Clause. Data files, fitted
+  models and result summaries: CC BY 4.0, except the crop flower curves (CC BY-SA 4.0, as the C2D2 crop
+  development database their flowering thresholds are fitted to); see data/LICENSE.md.
+keywords:
+  - floral resources
+  - flowering phenology
+  - pollinators
+  - nectar
+  - pollen
+  - agent-based model
+  - ALMaSS
+  - landscape
+license: BSD-3-Clause
+repository-code: "https://github.com/TheALMaSS/ALMaSS_Flower"

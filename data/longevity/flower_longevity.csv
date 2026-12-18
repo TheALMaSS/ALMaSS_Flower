@@ -1,0 +1,504 @@
+species_id,name,kind,genus,family,family_source,longevity_days,level,n_records,sources
+3,Acer_campestre,habitat,Acer,Sapindaceae,FRC lookup,4.5,genus,3,genus median (Acer)
+5,Acer_platanoides,habitat,Acer,Sapindaceae,FRC lookup,4.5,genus,3,genus median (Acer)
+6,Acer_pseudoplatanus,habitat,Acer,Sapindaceae,FRC lookup,4.5,species,3,Dmitruk 2019
+11,Alnus_glutinosa,habitat,Alnus,Betulaceae,FRC lookup,3.0,overall,807,overall median of the database
+19,Anemone_nemorosa,habitat,Anemone,Ranunculaceae,FRC lookup,3.0,species,3,"Denisow, unpublished"
+20,Aquilegia_vulgaris,habitat,Aquilegia,Ranunculaceae,FRC lookup,4.5,species,2,Denisow & Antoń 2012
+29,Bellis_perennis,habitat,Bellis,Asteraceae,FRC lookup,4.5,species,1,Hicks et al. 2016
+34,Borago_officinalis,habitat,Borago,Boraginaceae,FRC lookup,1.5,species,7,Demianowicz et al. 1960; Stawiarz et al. 2020
+39,Calluna_vulgaris,habitat,Calluna,Ericaceae,FRC lookup,3.0,species,5,Jabłoński 1988
+40,Caltha_palustris,habitat,Caltha,Ranunculaceae,FRC lookup,5.3,family,47,family median (Ranunculaceae)
+42,Cardamine_pratensis,habitat,Cardamine,Brassicaceae,FRC lookup,2.0,family,38,family median (Brassicaceae)
+44,Castanea_sativa,habitat,Castanea,Fagaceae,FRC lookup,3.0,overall,807,overall median of the database
+47,Centaurea_cyanus,habitat,Centaurea,Asteraceae,FRC lookup,6.5,species,1,Hicks et al. 2016
+48,Centaurea_jacea,habitat,Centaurea,Asteraceae,FRC lookup,5.0,species,3,Demianowicz & Jabłoński 1966
+49,Centaurea_montana,habitat,Centaurea,Asteraceae,FRC lookup,4.0,genus,7,genus median (Centaurea)
+51,Chelidonium_majus,habitat,Chelidonium,Papaveraceae,FRC lookup,4.25,family,12,family median (Papaveraceae)
+63,Cornus_sanguinea,habitat,Cornus,Cornaceae,FRC lookup,3.0,overall,807,overall median of the database
+68,Corylus_avellana,habitat,Corylus,Corylaceae,FRC lookup,3.0,overall,807,overall median of the database
+72,Crataegus_monogyna,habitat,Crataegus,Rosaceae,FRC lookup,5.0,species,1,Gyan & Woodell 1987
+79,Cytisus_scoparius,habitat,Cytisus,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+85,Digitalis_purpurea,habitat,Digitalis,Plantaginaceae,FRC lookup,4.0,species,3,Demianowicz et al. 1963
+89,Chamaenerion_angustifolium,habitat,Chamaenerion,Onagraceae,FRC lookup,3.0,species,7,Antoń et al. 2017; Demianowicz et al. 1960; Demianowicz et al. 1963; Hicks et al. 2016
+93,Euphorbia_cyparissias,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+98,Filipendula_ulmaria,habitat,Filipendula,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+104,Fragaria_vesca,habitat,Fragaria,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+105,Frangula_alnus,habitat,Frangula,Rhamnaceae,FRC lookup,3.0,overall,807,overall median of the database
+114,Geranium_molle,habitat,Geranium,Geraniaceae,FRC lookup,1.0,species,1,Hicks et al. 2016
+115,Geranium_robertianum,habitat,Geranium,Geraniaceae,FRC lookup,3.4,species,3,"Denisow, unpublished"
+118,Geum_urbanum,habitat,Geum,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+119,Glechoma_hederacea,habitat,Glechoma,Lamiaceae,FRC lookup,2.3,family,121,family median (Lamiaceae)
+120,Hedera_helix,habitat,Hedera,Araliaceae,FRC lookup,3.0,overall,807,overall median of the database
+131,Hypericum_perforatum,habitat,Hypericum,Clusiaceae,FRC lookup,1.5,genus,2,genus median (Hypericum)
+142,Lamium_album,habitat,Lamium,Lamiaceae,FRC lookup,3.3,species,9,Demianowicz et al. 1960; Denisow & Bożek 2008; Jabłoński 1968
+148,Leucanthemum_vulgare,habitat,Leucanthemum,Asteraceae,FRC lookup,14.8,species,1,Hicks et al. 2016
+150,Ligustrum_vulgare,habitat,Ligustrum,Oleaceae,FRC lookup,3.0,overall,807,overall median of the database
+160,Lonicera_periclymenum,habitat,Lonicera,Caprifoliaceae,FRC lookup,4.5,genus,4,genus median (Lonicera)
+161,Lonicera_xylosteum,habitat,Lonicera,Caprifoliaceae,FRC lookup,4.5,genus,4,genus median (Lonicera)
+163,Malus_domestica,habitat,Malus,Rosaceae,FRC lookup,5.0,genus,1,genus median (Malus)
+169,Medicago_lupulina,habitat,Medicago,Fabaceae,FRC lookup,2.3,species,1,Petanidou et al. 1995c
+170,Medicago_sativa,habitat,Medicago,Fabaceae,FRC lookup,2.0,genus,5,genus median (Medicago)
+187,Oxalis_acetosella,habitat,Oxalis,Oxalidaceae,FRC lookup,6.0,genus,1,genus median (Oxalis)
+190,Papaver_rhoeas,habitat,Papaver,Papaveraceae,FRC lookup,1.65,species,2,Hicks et al. 2016; Petanidou et al. 1995c
+196,Pilosella_officinarum,habitat,Pilosella,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+210,Potentilla_reptans,habitat,Potentilla,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+217,Prunus_avium,habitat,Prunus,Rosaceae,FRC lookup,3.6,genus,8,genus median (Prunus)
+223,Prunus_padus,habitat,Prunus,Rosaceae,FRC lookup,3.6,genus,8,genus median (Prunus)
+225,Prunus_spinosa,habitat,Prunus,Rosaceae,FRC lookup,4.85,species,2,Guitian et al. 1993; Gyan & Woodell 1987
+234,Ranunculus_acris,habitat,Ranunculus,Ranunculaceae,FRC lookup,5.3,species,1,Hicks et al. 2016
+235,Ranunculus_bulbosus,habitat,Ranunculus,Ranunculaceae,FRC lookup,4.8,genus,3,genus median (Ranunculus)
+237,Raphanus_raphanistrum,habitat,Raphanus,Brassicaceae,FRC lookup,1.0,species,4,Demianowicz et al. 1963
+245,Ribes_nigrum,habitat,Ribes,Grossulariaceae,FRC lookup,5.5,genus,12,genus median (Ribes)
+247,Ribes_sanguineum,habitat,Ribes,Grossulariaceae,FRC lookup,5.5,genus,12,genus median (Ribes)
+249,Ribes_uva-crispa,habitat,Ribes,Grossulariaceae,FRC lookup,5.5,species,12,Kolasa 1985
+250,Robinia_pseudoacacia,habitat,Robinia,Fabaceae,FRC lookup,4.0,species,3,Demianowicz et al. 1960
+252,Rosa_canina,habitat,Rosa,Rosaceae,FRC lookup,3.4,species,1,Żuraw et al. 2015
+257,Rubus_chamaemorus,habitat,Rubus,Rosaceae,FRC lookup,4.75,genus,4,genus median (Rubus)
+258,Rubus_idaeus,habitat,Rubus,Rosaceae,FRC lookup,2.25,species,2,Demianowicz et al. 1960
+265,Salix_caprea,habitat,Salix,Salicaceae,FRC lookup,3.0,overall,807,overall median of the database
+272,Sambucus_nigra,habitat,Sambucus,Viburnaceae,FRC lookup,3.0,overall,807,overall median of the database
+274,Saponaria_officinalis,habitat,Saponaria,Caryophyllaceae,FRC lookup,2.4,family,9,family median (Caryophyllaceae)
+282,Sedum_acre,habitat,Sedum,Crassulaceae,FRC lookup,3.0,overall,807,overall median of the database
+283,Senecio_jacobaea,habitat,Senecio,Asteraceae,FRC lookup,9.5,species,1,Hicks et al. 2016
+284,Silene_dioica,habitat,Silene,Caryophyllaceae,FRC lookup,2.05,genus,4,genus median (Silene)
+290,Solidago_virgaurea,habitat,Solidago,Asteraceae,FRC lookup,5.0,genus,3,genus median (Solidago)
+292,Sorbus_aucuparia,habitat,Sorbus,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+300,Taraxacum_officinale,habitat,Taraxacum,Asteraceae,FRC lookup,2.0,species,7,Demianowicz 1979; Petanidou et al. 1995c
+302,Thymus_vulgaris,habitat,Thymus,Lamiaceae,FRC lookup,2.0,species,2,Demianowicz et al. 1963
+304,Tilia_cordata,habitat,Tilia,Malvaceae,FRC lookup,5.0,species,10,Demianowicz et al. 1960
+306,Tilia_platyphyllos,habitat,Tilia,Malvaceae,FRC lookup,5.5,species,3,Demianowicz et al. 1960
+310,Trifolium_pratense,habitat,Trifolium,Fabaceae,FRC lookup,1.7,species,1,Hicks et al. 2016
+311,Trifolium_repens,habitat,Trifolium,Fabaceae,FRC lookup,2.0,species,3,Demianowicz et al. 1960; Hicks et al. 2016; Petanidou et al. 1995c
+322,Vaccinium_myrtillus,habitat,Vaccinium,Ericaceae,FRC lookup,3.8,species,3,"Denisow, unpublished"
+323,Vaccinium_oxycoccos,habitat,Vaccinium,Ericaceae,FRC lookup,3.8,genus,3,genus median (Vaccinium)
+324,Vaccinium_vitis-idaea,habitat,Vaccinium,Ericaceae,FRC lookup,3.8,genus,3,genus median (Vaccinium)
+327,Veronica_chamaedrys,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+331,Vicia_sativa,habitat,Vicia,Fabaceae,FRC lookup,1.2,genus,2,genus median (Vicia)
+345,Aegopodium_podagraria,habitat,Aegopodium,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+353,Anethum_graveolens,habitat,Anethum,Apiaceae,FRC lookup,2.0,species,2,Warakomska et al. 1982
+354,Angelica_sylvestris,habitat,Angelica,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+355,Anthriscus_sylvestris,habitat,Anthriscus,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+360,Arctium_tomentosum,habitat,Arctium,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+374,Campanula_persicifolia,habitat,Campanula,Campanulaceae,FRC lookup,5.5,species,2,Strzałkowska-Abramek_etal_2018
+379,Centaurea_scabiosa,habitat,Centaurea,Asteraceae,FRC lookup,4.0,genus,7,genus median (Centaurea)
+380,Centaurea_stoebe,habitat,Centaurea,Asteraceae,FRC lookup,4.0,genus,7,genus median (Centaurea)
+384,Cirsium_oleraceum,habitat,Cirsium,Asteraceae,FRC lookup,5.8,genus,1,genus median (Cirsium)
+398,Dipsacus_fullonum,habitat,Dipsacus,Caprifoliaceae,FRC lookup,4.5,family,12,family median (Caprifoliaceae)
+418,Helenium_autumnale,habitat,Helenium,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+424,Knautia_arvensis,habitat,Knautia,Dipsacaceae,FRC lookup,3.0,overall,807,overall median of the database
+426,Lamium_purpureum,habitat,Lamium,Lamiaceae,FRC lookup,3.5,species,8,Denisow & Bożek 2008; Hicks et al. 2016; Nicoleta 2008
+427,Lavandula_angustifolia,habitat,Lavandula,Lamiaceae,FRC lookup,4.0,genus,5,genus median (Lavandula)
+431,Levisticum_officinale,habitat,Levisticum,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+477,Origanum_vulgare,habitat,Origanum,Lamiaceae,FRC lookup,3.6,species,1,Hicks et al. 2016
+479,Pastinaca_sativa,habitat,Pastinaca,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+498,Potentilla_fruticosa,habitat,Potentilla,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+499,Prunella_vulgaris,habitat,Prunella,Lamiaceae,FRC lookup,1.0,species,1,Hicks et al. 2016
+515,Rubus_fruticosus,habitat,Rubus,Rosaceae,FRC lookup,7.0,species,2,Gyan & Woodell 1987
+522,Salix_pentandra,habitat,Salix,Salicaceae,FRC lookup,3.0,overall,807,overall median of the database
+551,Solidago_canadensis,habitat,Solidago,Asteraceae,FRC lookup,5.0,genus,3,genus median (Solidago)
+552,Solidago_gigantea,habitat,Solidago,Asteraceae,FRC lookup,5.0,species,3,Demianowicz & Jabłoński 1966
+557,Symphytum_officinale,habitat,Symphytum,Boraginaceae,FRC lookup,1.5,family,46,family median (Boraginaceae)
+572,Trifolium_hybridum,habitat,Trifolium,Fabaceae,FRC lookup,2.0,genus,5,genus median (Trifolium)
+584,Viola_reichenbachiana,habitat,Viola,Violaceae,FRC lookup,5.15,species,6,"Beattie 1969; Denisow, unpublished"
+590,Andromeda_polifolia,habitat,Andromeda,Ericaceae,FRC lookup,3.8,family,12,family median (Ericaceae)
+604,Teucrium_chamaedrys,habitat,Teucrium,Lamiaceae,FRC lookup,1.2,genus,1,genus median (Teucrium)
+607,Achillea_millefolium,habitat,Achillea,Asteraceae,FRC lookup,4.6,species,1,Hicks et al. 2016
+609,Ballota_nigra,habitat,Ballota,Lamiaceae,FRC lookup,1.5,species,2,Demianowicz et al. 1960
+610,Berteroa_incana,habitat,Berteroa,Brassicaceae,FRC lookup,2.0,family,38,family median (Brassicaceae)
+611,Bunias_orientalis,habitat,Bunias,Brassicaceae,FRC lookup,2.2,species,3,Denisow et al. 2016
+612,Capsella_bursa-pastoris,habitat,Capsella,Brassicaceae,FRC lookup,2.5,species,1,Petanidou et al. 1995c
+618,Cichorium_intybus,habitat,Cichorium,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+619,Cirsium_arvense,habitat,Cirsium,Asteraceae,FRC lookup,5.8,species,1,Hicks et al. 2016
+621,Convolvulus_arvensis,habitat,Convolvulus,Convolvulaceae,FRC lookup,1.0,species,1,Petanidou et al. 1995c
+622,Securigera_varia,habitat,Securigera,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+623,Daucus_carota,habitat,Daucus,Apiaceae,FRC lookup,8.4,species,1,Hicks et al. 2016
+624,Echium_vulgare,habitat,Echium,Boraginaceae,FRC lookup,3.5,species,6,Chwil & Weryszko-Chmielewska 2011; Demianowicz et al. 1960; Hicks et al. 2016
+626,Galium_mollugo,habitat,Galium,Rubiaceae,FRC lookup,7.2,genus,2,genus median (Galium)
+628,Leontodon_hispidus,habitat,Leontodon,Asteraceae,FRC lookup,6.7,species,1,Hicks et al. 2016
+629,Linaria_vulgaris,habitat,Linaria,Plantaginaceae,FRC lookup,2.5,family,8,family median (Plantaginaceae)
+630,Lotus_corniculatus,habitat,Lotus,Fabaceae,FRC lookup,4.0,species,4,Demianowicz & Jabłoński 1966; Hicks et al. 2016
+633,Medicago_falcata,habitat,Medicago,Fabaceae,FRC lookup,2.0,genus,5,genus median (Medicago)
+635,Argentina_anserina,habitat,Argentina,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+636,Prunus_divaricata,habitat,Prunus,Rosaceae,FRC lookup,3.6,genus,8,genus median (Prunus)
+637,Ranunculus_repens,habitat,Ranunculus,Ranunculaceae,FRC lookup,4.8,species,1,Hicks et al. 2016
+639,Rubus_caesius,habitat,Rubus,Rosaceae,FRC lookup,4.75,genus,4,genus median (Rubus)
+641,Silene_vulgaris,habitat,Silene,Caryophyllaceae,FRC lookup,2.05,genus,4,genus median (Silene)
+642,Sinapis_arvensis,habitat,Sinapis,Brassicaceae,FRC lookup,1.0,species,5,Demianowicz et al. 1963; Hicks et al. 2016
+643,Sonchus_arvensis,habitat,Sonchus,Asteraceae,FRC lookup,9.85,genus,2,genus median (Sonchus)
+644,Stachys_palustris,habitat,Stachys,Lamiaceae,FRC lookup,2.0,species,2,Demianowicz et al. 1963
+645,Stellaria_graminea,habitat,Stellaria,Caryophyllaceae,FRC lookup,3.0,species,1,Hicks et al. 2016
+646,Stellaria_media,habitat,Stellaria,Caryophyllaceae,FRC lookup,2.2,species,1,Hicks et al. 2016
+647,Tanacetum_vulgare,habitat,Tanacetum,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+648,Thymus_serpyllum,habitat,Thymus,Lamiaceae,FRC lookup,2.0,species,2,Demianowicz et al. 1963
+649,Trifolium_medium,habitat,Trifolium,Fabaceae,FRC lookup,2.0,genus,5,genus median (Trifolium)
+650,Veronica_persica,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,species,2,Hicks et al. 2016; Petanidou et al. 1995c
+651,Vicia_cracca,habitat,Vicia,Fabaceae,FRC lookup,1.4,species,1,Hicks et al. 2016
+653,Vicia_sepium,habitat,Vicia,Fabaceae,FRC lookup,1.2,genus,2,genus median (Vicia)
+665,Rhododendron_tomentosum,habitat,Rhododendron,Ericaceae,FRC lookup,10.4,genus,2,genus median (Rhododendron)
+672,Stellaria_holostea,habitat,Stellaria,Caryophyllaceae,FRC lookup,2.6,genus,2,genus median (Stellaria)
+673,Vaccinium_uliginosum,habitat,Vaccinium,Ericaceae,FRC lookup,3.8,genus,3,genus median (Vaccinium)
+674,Ficaria_verna,habitat,Ficaria,Ranunculaceae,database,3.7,species,3,"Denisow, unpublished"
+686,Geum_rivale,habitat,Geum,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+687,Melampyrum_pratense,habitat,Melampyrum,Orobanchaceae,FRC lookup,7.1,genus,1,genus median (Melampyrum)
+688,Lythrum_salicaria,habitat,Lythrum,Lythraceae,FRC lookup,2.0,species,2,Demianowicz et al. 1960
+705,Hepatica_nobilis,habitat,Hepatica,Ranunculaceae,FRC lookup,5.3,family,47,family median (Ranunculaceae)
+708,Fragaria_viridis,habitat,Fragaria,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+733,Salvia_pratensis,habitat,Salvia,Lamiaceae,FRC lookup,3.5,species,2,Kradolfer & Erhardt 1995; Nicoleta 2008
+740,Galium_verum,habitat,Galium,Rubiaceae,FRC lookup,7.0,species,1,Hicks et al. 2016
+747,Thymus_pulegioides,habitat,Thymus,Lamiaceae,FRC lookup,2.0,species,2,Demianowicz et al. 1963
+755,Trifolium_montanum,habitat,Trifolium,Fabaceae,FRC lookup,2.0,genus,5,genus median (Trifolium)
+766,Malus_pumila,habitat,Malus,Rosaceae,FRC lookup,5.0,genus,1,genus median (Malus)
+770,Lamium_galeobdolon,habitat,Lamium,Lamiaceae,FRC lookup,3.0,species,5,"Denisow, unpublished; Szklanowska 1979"
+777,Viola_arvensis,habitat,Viola,Violaceae,FRC lookup,7.0,genus,15,genus median (Viola)
+782,Galium_odoratum,habitat,Galium,Rubiaceae,FRC lookup,7.2,genus,2,genus median (Galium)
+785,Rhododendron_ponticum,habitat,Rhododendron,Ericaceae,FRC lookup,10.4,genus,2,genus median (Rhododendron)
+798,Rubus_saxatilis,habitat,Rubus,Rosaceae,FRC lookup,4.75,genus,4,genus median (Rubus)
+804,Fragaria_??_ananassa,habitat,Fragaria,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+807,Galium_palustre,habitat,Galium,Rubiaceae,FRC lookup,7.2,genus,2,genus median (Galium)
+821,Campanula_rotundifolia,habitat,Campanula,Campanulaceae,FRC lookup,3.5,genus,9,genus median (Campanula)
+832,Lathyrus_pratensis,habitat,Lathyrus,Fabaceae,FRC lookup,4.0,genus,3,genus median (Lathyrus)
+857,Potentilla_erecta,habitat,Potentilla,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+871,Agrimonia_eupatoria,habitat,Agrimonia,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+884,Buddleja_davidii,habitat,Buddleja,Scrophulariaceae,FRC lookup,2.5,family,19,family median (Scrophulariaceae)
+886,Cardamine_hirsuta,habitat,Cardamine,Brassicaceae,FRC lookup,2.0,family,38,family median (Brassicaceae)
+887,Centaurea_nigra,habitat,Centaurea,Asteraceae,FRC lookup,3.1,species,1,Hicks et al. 2016
+888,Cerastium_fontanum,habitat,Cerastium,Caryophyllaceae,FRC lookup,1.0,species,1,Hicks et al. 2016
+891,Circaea_lutetiana,habitat,Circaea,Onagraceae,FRC lookup,3.0,family,9,family median (Onagraceae)
+893,Cirsium_palustre,habitat,Cirsium,Asteraceae,FRC lookup,5.8,genus,1,genus median (Cirsium)
+895,Crepis_capillaris,habitat,Crepis,Asteraceae,FRC lookup,5.0,species,1,Hicks et al. 2016
+900,Epilobium_hirsutum,habitat,Epilobium,Onagraceae,FRC lookup,2.5,genus,2,genus median (Epilobium)
+904,Erica_cinerea,habitat,Erica,Ericaceae,FRC lookup,7.6,genus,1,genus median (Erica)
+905,Erica_tetralix,habitat,Erica,Ericaceae,FRC lookup,7.6,genus,1,genus median (Erica)
+909,Galium_aparine,habitat,Galium,Rubiaceae,FRC lookup,7.2,genus,2,genus median (Galium)
+910,Galium_saxatile,habitat,Galium,Rubiaceae,FRC lookup,7.2,genus,2,genus median (Galium)
+911,Geranium_pratense,habitat,Geranium,Geraniaceae,FRC lookup,1.0,species,2,Demianowicz et al. 1963
+914,Helianthemum_nummularium,habitat,Helianthemum,Cistaceae,FRC lookup,1.0,family,8,family median (Cistaceae)
+915,Heracleum_sphondylium,habitat,Heracleum,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+918,Hyacinthoides_non-scripta,habitat,Hyacinthoides,Asparagaceae,FRC lookup,3.3,family,11,family median (Asparagaceae)
+921,Hypochaeris_radicata,habitat,Hypochaeris,Asteraceae,FRC lookup,3.5,species,1,Hicks et al. 2016
+924,Lotus_pedunculatus,habitat,Lotus,Fabaceae,FRC lookup,4.0,genus,4,genus median (Lotus)
+929,Mentha_aquatica,habitat,Mentha,Lamiaceae,FRC lookup,2.3,family,121,family median (Lamiaceae)
+931,Myosotis_arvensis,habitat,Myosotis,Boraginaceae,FRC lookup,3.6,species,1,Hicks et al. 2016
+939,Persicaria_maculosa,habitat,Persicaria,Polygonaceae,FRC lookup,1.1,species,1,Hicks et al. 2016
+947,Polygonum_aviculare_aggr.,habitat,Polygonum,Polygonaceae,FRC lookup,2.0,species,1,Hicks et al. 2016
+959,Salix_cinerea_subsp._cinerea,habitat,Salix,Salicaceae,FRC lookup,3.0,overall,807,overall median of the database
+963,Sanguisorba_minor,habitat,Sanguisorba,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+964,Scorzoneroides_autumnalis,habitat,Scorzoneroides,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+973,Succisa_pratensis,habitat,Succisa,Caprifoliaceae,FRC lookup,4.5,family,12,family median (Caprifoliaceae)
+975,Teucrium_scorodonia,habitat,Teucrium,Lamiaceae,FRC lookup,1.2,genus,1,genus median (Teucrium)
+982,Ulex_europaeus,habitat,Ulex,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+983,Ulex_gallii,habitat,Ulex,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+1009,Carum_carvi,habitat,Carum,Apiaceae,GBIF backbone,3.0,family,9,family median (Apiaceae)
+1014,Crepis_biennis,habitat,Crepis,Asteraceae,FRC lookup,5.0,genus,1,genus median (Crepis)
+1021,Erica_vagans,habitat,Erica,Ericaceae,FRC lookup,7.6,genus,1,genus median (Erica)
+1022,Eryngium_campestre,habitat,Eryngium,Apiaceae,FRC lookup,2.8,species,1,Petanidou et al. 1995c
+1031,Euphorbia_helioscopia,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+1053,Holcus_lanatus,habitat,Holcus,Poaceae,database,3.0,overall,807,overall median of the database
+1055,Lactuca_serriola,habitat,Lactuca,Asteraceae,GBIF backbone,3.0,family,69,family median (Asteraceae)
+1061,Lolium_perenne,habitat,Lolium,Poaceae,database,3.0,overall,807,overall median of the database
+1068,Mercurialis_perennis,habitat,Mercurialis,Euphorbiaceae,database,2.0,family,7,family median (Euphorbiaceae)
+1069,Myosotis_scorpioides,habitat,Myosotis,Boraginaceae,FRC lookup,3.6,genus,1,genus median (Myosotis)
+1089,Rosa_arvensis,habitat,Rosa,Rosaceae,FRC lookup,4.75,genus,4,genus median (Rosa)
+1104,Sonchus_oleraceus,habitat,Sonchus,Asteraceae,FRC lookup,11.9,species,1,Hicks et al. 2016
+1113,Ulex_minor,habitat,Ulex,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+1118,Vicia_angustifolia,habitat,Vicia,Fabaceae,FRC lookup,1.2,genus,2,genus median (Vicia)
+5001,Abelia_x_grandiflora,habitat,Abelia,Caprifoliaceae,GBIF backbone,4.5,family,12,family median (Caprifoliaceae)
+5002,Acer_spp,habitat,Acer,Sapindaceae,FRC lookup,4.5,genus,3,genus median (Acer)
+5003,Aconitum_napellus,habitat,Aconitum,Ranunculaceae,FRC lookup,6.35,genus,4,genus median (Aconitum)
+5004,Aethusa_cynapium,habitat,Aethusa,Apiaceae,FRC lookup,2.0,carrier species,2,phenology carrier Anethum graveolens
+5005,Agapanthus_sp,habitat,Agapanthus,Amaryllidaceae,GBIF backbone,3.45,family,4,family median (Amaryllidaceae)
+5006,Agrostemma_githago,habitat,Agrostemma,Caryophyllaceae,GBIF backbone,2.4,family,9,family median (Caryophyllaceae)
+5007,Ajuga_reptans,habitat,Ajuga,Lamiaceae,FRC lookup,2.95,species,8,"Denisow, unpublished; Macukanovic-Jocic et al. 2004; Szklanowska 1979"
+5008,Alcea_rosea,habitat,Alcea,Malvaceae,database,2.0,species,3,Demianowicz et al. 1963
+5009,Alchemilla_mollis,habitat,Alchemilla,Rosaceae,GBIF backbone,3.8,family,24,family median (Rosaceae)
+5010,Alliaria_petiolata,habitat,Alliaria,Brassicaceae,FRC lookup,2.2,carrier species,3,phenology carrier Bunias orientalis
+5011,Allium_spp,habitat,Allium,Amaryllidaceae,FRC lookup,3.0,genus,3,genus median (Allium)
+5012,Aloysia_citrodora,habitat,Aloysia,,,5.0,carrier species,3,phenology carrier Solidago gigantea
+5013,Alstroemeria_spp,habitat,Alstroemeria,Alstroemeriaceae,database,8.0,genus,1,genus median (Alstroemeria)
+5018,Antirrhinum_majus,habitat,Antirrhinum,Scrophulariaceae,database,2.5,family,19,family median (Scrophulariaceae)
+5019,Aquilegia_sp,habitat,Aquilegia,Ranunculaceae,FRC lookup,4.5,genus,2,genus median (Aquilegia)
+5020,Arabidopsis_thaliana,habitat,Arabidopsis,Brassicaceae,FRC lookup,2.0,family,38,family median (Brassicaceae)
+5021,Argyranthemum_frutescens,habitat,Argyranthemum,Asteraceae,GBIF backbone,3.0,family,69,family median (Asteraceae)
+5022,Armeria_maritima,habitat,Armeria,Plumbaginaceae,FRC lookup,2.0,carrier species,2,phenology carrier Stachys palustris
+5023,Armeria_pseudoarmeria,habitat,Armeria,Plumbaginaceae,FRC lookup,3.0,overall,807,overall median of the database
+5024,Aster_spp,habitat,Aster,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+5025,Astilbe_sp,habitat,Astilbe,Saxifragaceae,GBIF backbone,6.55,family,12,family median (Saxifragaceae)
+5026,Astrantia_major,habitat,Astrantia,Apiaceae,GBIF backbone,3.0,family,9,family median (Apiaceae)
+5027,Aubrieta_spp,habitat,Aubrieta,Brassicaceae,FRC lookup,2.5,carrier species,1,phenology carrier Capsella bursa-pastoris
+5029,Berberis_spp,habitat,Berberis,Berberidaceae,FRC lookup,3.0,overall,807,overall median of the database
+5030,Bergenia_spp,habitat,Bergenia,Saxifragaceae,GBIF backbone,6.55,family,12,family median (Saxifragaceae)
+5031,Bidens_ferulifolia,habitat,Bidens,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+5032,Brachyglottis_spp,habitat,Brachyglottis,Asteraceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5033,Brachyscome_iberidifolia,habitat,Brachyscome,Asteraceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5034,Brassica_spp,habitat,Brassica,Brassicaceae,FRC lookup,1.5,genus,8,genus median (Brassica)
+5035,Brunnera_macrophylla,habitat,Brunnera,Boraginaceae,GBIF backbone,1.5,family,46,family median (Boraginaceae)
+5036,Buphthalmum_salicifolium,habitat,Buphthalmum,Asteraceae,GBIF backbone,3.0,family,69,family median (Asteraceae)
+5037,Calendula_officinalis,habitat,Calendula,Asteraceae,FRC lookup,6.7,species,1,Hicks et al. 2016
+5038,Calibrachoa_sp,habitat,Calibrachoa,Solanaceae,GBIF backbone,1.5,family,5,family median (Solanaceae)
+5039,Calystegia_sepium,habitat,Calystegia,Convolvulaceae,FRC lookup,0.5,family,11,family median (Convolvulaceae)
+5040,Camellia_japonica,habitat,Camellia,Theaceae,database,3.0,overall,807,overall median of the database
+5041,Campanula_portenschlagiana-poscharskyana,habitat,Campanula,Campanulaceae,FRC lookup,3.5,genus,9,genus median (Campanula)
+5042,Ceanothus_sp,habitat,Ceanothus,Rhamnaceae,GBIF backbone,3.0,overall,807,overall median of the database
+5043,Centaurea_cyanus,habitat,Centaurea,Asteraceae,FRC lookup,6.5,species,1,Hicks et al. 2016
+5044,Centranthus_ruber,habitat,Centranthus,Caprifoliaceae,FRC lookup,1.65,carrier species,2,phenology carrier Papaver rhoeas
+5045,Cerastium_fontanum,habitat,Cerastium,Caryophyllaceae,FRC lookup,1.0,species,1,Hicks et al. 2016
+5046,Cerastium_tomentosum,habitat,Cerastium,Caryophyllaceae,FRC lookup,1.0,genus,1,genus median (Cerastium)
+5047,Ceratostigma_plumbaginoides,habitat,Ceratostigma,,,5.0,carrier species,3,phenology carrier Solidago gigantea
+5048,Chaenomeles_japonica-speciosa_and_hybrids,habitat,Chaenomeles,Rosaceae,FRC lookup,4.3,genus,3,genus median (Chaenomeles)
+5049,Chamaemelum_nobile,habitat,Chamaemelum,Asteraceae,GBIF backbone,3.0,family,69,family median (Asteraceae)
+5050,Chamerion_angustifolium,habitat,Chamerion,Onagraceae,GBIF backbone,3.0,family,9,family median (Onagraceae)
+5051,Chionodoxa_sp,habitat,Chionodoxa,Asparagaceae,GBIF backbone,3.3,family,11,family median (Asparagaceae)
+5052,Choisya_ternata,habitat,Choisya,Rutaceae,GBIF backbone,3.0,family,5,family median (Rutaceae)
+5053,Chrysanthemum_x_grandiflorum,habitat,Chrysanthemum,Asteraceae,GBIF backbone,4.5,carrier species,1,phenology carrier Bellis perennis
+5054,Cistus_sp,habitat,Cistus,Cistaceae,FRC lookup,1.0,genus,6,genus median (Cistus)
+5055,Citrus_sp,habitat,Citrus,Rutaceae,FRC lookup,3.0,family,5,family median (Rutaceae)
+5056,Clarkia_amoena,habitat,Clarkia,,,3.0,overall,807,overall median of the database
+5058,Clinopodium_sp.,habitat,Clinopodium,Lamiaceae,GBIF backbone,2.3,family,121,family median (Lamiaceae)
+5059,Coreopsis_spp,habitat,Coreopsis,Asteraceae,database,9.15,genus,2,genus median (Coreopsis)
+5060,Cornus_alba-sericea,habitat,Cornus,Cornaceae,FRC lookup,2.0,carrier species,2,phenology carrier Stachys palustris
+5061,Cosmos_atrosanguineus,habitat,Cosmos,Asteraceae,FRC lookup,8.2,genus,1,genus median (Cosmos)
+5062,Cosmos_bipinnatus,habitat,Cosmos,Asteraceae,FRC lookup,8.2,species,1,Hicks et al. 2016
+5063,Cotoneaster_spp,habitat,Cotoneaster,Rosaceae,FRC lookup,3.5,genus,2,genus median (Cotoneaster)
+5064,Crepis_biennis,habitat,Crepis,Asteraceae,FRC lookup,5.0,genus,1,genus median (Crepis)
+5065,Crocosmia_x_crocosmiiflora,habitat,Crocosmia,Iridaceae,GBIF backbone,4.1,family,7,family median (Iridaceae)
+5066,Cucumis_sativus,habitat,Cucumis,Cucurbitaceae,database,0.3,family,17,family median (Cucurbitaceae)
+5067,Cucurbita_pepo,habitat,Cucurbita,Cucurbitaceae,FRC lookup,0.2,species,8,Dmitruk 2006
+5068,Cyclamen_hederifolium,habitat,Cyclamen,Primulaceae,FRC lookup,6.6,genus,1,genus median (Cyclamen)
+5069,Cymbalaria_muralis,habitat,Cymbalaria,Plantaginaceae,FRC lookup,2.5,family,8,family median (Plantaginaceae)
+5070,Dahlia_x_hortensis,habitat,Dahlia,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+5071,Delphinium_sp,habitat,Delphinium,Ranunculaceae,FRC lookup,9.7,genus,1,genus median (Delphinium)
+5072,Dianthus_spp,habitat,Dianthus,Caryophyllaceae,FRC lookup,2.4,family,9,family median (Caryophyllaceae)
+5074,Dicentra_formosa,habitat,Dicentra,Papaveraceae,database,1.65,carrier species,2,phenology carrier Papaver rhoeas
+5075,Doronicum_spp,habitat,Doronicum,Asteraceae,FRC lookup,14.8,carrier species,1,phenology carrier Leucanthemum vulgare
+5076,Dorotheanthus_bellidiformis,habitat,Dorotheanthus,Aizoaceae,GBIF backbone,3.5,carrier species,2,phenology carrier Salvia pratensis
+5077,Echeveria_sp,habitat,Echeveria,Crassulaceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5078,Echinacea_purpurea,habitat,Echinacea,Asteraceae,database,5.0,species,1,Wist & Davis 2006
+5079,Echinops_ritro,habitat,Echinops,Asteraceae,FRC lookup,3.25,genus,4,genus median (Echinops)
+5080,Epilobium_spp,habitat,Epilobium,Onagraceae,FRC lookup,2.5,genus,2,genus median (Epilobium)
+5081,Erica_carnea_and_hybrids,habitat,Erica,Ericaceae,FRC lookup,7.6,genus,1,genus median (Erica)
+5082,Erigeron_karvinskianus,habitat,Erigeron,Asteraceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5083,Eruca_vesicaria,habitat,Eruca,Brassicaceae,database,2.0,genus,4,genus median (Eruca)
+5084,Erysimum_spp,habitat,Erysimum,Brassicaceae,GBIF backbone,2.5,carrier species,1,phenology carrier Capsella bursa-pastoris
+5085,Escallonia_sp,habitat,Escallonia,Escalloniaceae,database,3.0,overall,807,overall median of the database
+5086,Eschscholzia_californica,habitat,Eschscholzia,Papaveraceae,database,3.4,species,1,Hicks et al. 2016
+5087,Eucomis_bicolor,habitat,Eucomis,Asparagaceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5088,Euonymus_japonica,habitat,Euonymus,Celastraceae,FRC lookup,3.0,overall,807,overall median of the database
+5089,Euphorbia_amygdaloides_and_hybrids,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+5090,Euphorbia_characias,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+5091,Euphorbia_cyparissias,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+5092,Euphorbia_dulcis,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+5093,Euphorbia_helioscopia,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+5094,Euphorbia_peplus,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+5095,Euphorbia_pulcherrima,habitat,Euphorbia,Euphorbiaceae,FRC lookup,2.0,genus,1,genus median (Euphorbia)
+5096,Fallopia_baldschuanica,habitat,Fallopia,Polygonaceae,FRC lookup,1.55,family,6,family median (Polygonaceae)
+5098,Foeniculum_vulgare,habitat,Foeniculum,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+5099,Forsythia_x_intermedia,habitat,Forsythia,Oleaceae,FRC lookup,3.0,overall,807,overall median of the database
+5100,Francoa_sonchifolia,habitat,Francoa,Francoaceae,GBIF backbone,3.0,overall,807,overall median of the database
+5101,Fritillaria_meleagris,habitat,Fritillaria,Liliaceae,FRC lookup,7.4,genus,1,genus median (Fritillaria)
+5102,Fuchsia_sp,habitat,Fuchsia,Onagraceae,database,3.0,family,9,family median (Onagraceae)
+5103,Gazania_rigens_and_hybrids,habitat,Gazania,Asteraceae,GBIF backbone,14.8,carrier species,1,phenology carrier Leucanthemum vulgare
+5104,Genista_tinctoria,habitat,Genista,Fabaceae,database,3.1,family,53,family median (Fabaceae)
+5105,Geranium_dissectum,habitat,Geranium,Geraniaceae,FRC lookup,3.0,genus,12,genus median (Geranium)
+5106,Geranium_lucidum,habitat,Geranium,Geraniaceae,FRC lookup,3.0,genus,12,genus median (Geranium)
+5107,Geranium_pyrenaicum,habitat,Geranium,Geraniaceae,FRC lookup,3.0,genus,12,genus median (Geranium)
+5108,Geranium_spp_(ornamental),habitat,Geranium,Geraniaceae,FRC lookup,3.0,genus,12,genus median (Geranium)
+5109,Geum_quellyon,habitat,Geum,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+5110,Gladiolus_x_hortulanus,habitat,Gladiolus,Iridaceae,FRC lookup,5.0,carrier species,3,phenology carrier Solidago gigantea
+5112,Helianthus_annuus,habitat,Helianthus,Asteraceae,FRC lookup,7.4,genus,4,genus median (Helianthus)
+5113,Helleborus_spp,habitat,Helleborus,Ranunculaceae,FRC lookup,3.0,carrier species,3,phenology carrier Anemone nemorosa
+5114,Helminthotheca_echioides,habitat,Helminthotheca,Asteraceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5115,Hemerocallis_spp,habitat,Hemerocallis,Asphodelaceae,database,1.5,genus,2,genus median (Hemerocallis)
+5116,Hesperis_matronalis,habitat,Hesperis,Brassicaceae,FRC lookup,1.0,carrier species,4,phenology carrier Raphanus raphanistrum
+5117,Heuchera_sp,habitat,Heuchera,Saxifragaceae,GBIF backbone,3.5,carrier species,6,phenology carrier Echium vulgare
+5118,Hibiscus_syriacus,habitat,Hibiscus,Malvaceae,FRC lookup,5.0,carrier species,3,phenology carrier Solidago gigantea
+5119,Hosta_sp,habitat,Hosta,Asparagaceae,database,2.0,genus,1,genus median (Hosta)
+5120,Houttuynia_cordata,habitat,Houttuynia,,,3.0,overall,807,overall median of the database
+5121,Hyacinthus_orientalis,habitat,Hyacinthus,Asparagaceae,FRC lookup,10.0,species,3,Bożek 2019
+5122,Hydrangea_macrophylla,habitat,Hydrangea,Hydrangeaceae,GBIF backbone,5.0,family,3,family median (Hydrangeaceae)
+5123,Hydrangea_petiolaris,habitat,Hydrangea,Hydrangeaceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5126,Iberis_sempervirens,habitat,Iberis,Brassicaceae,FRC lookup,2.2,carrier species,3,phenology carrier Bunias orientalis
+5127,Iberis_umbellata,habitat,Iberis,Brassicaceae,FRC lookup,1.0,carrier species,4,phenology carrier Raphanus raphanistrum
+5128,Ilex_aquifolium,habitat,Ilex,Aquifoliaceae,FRC lookup,3.0,overall,807,overall median of the database
+5129,Impatiens_balsamina,habitat,Impatiens,Balsaminaceae,FRC lookup,3.0,overall,807,overall median of the database
+5130,Impatiens_neuguinea_hybrid,habitat,Impatiens,Balsaminaceae,FRC lookup,3.0,overall,807,overall median of the database
+5131,Impatiens_walleriana,habitat,Impatiens,Balsaminaceae,FRC lookup,3.0,overall,807,overall median of the database
+5132,Inula_hirta,habitat,Inula,Asteraceae,FRC lookup,5.0,carrier species,3,phenology carrier Solidago gigantea
+5133,Iris_spp_(ornamental),habitat,Iris,Iridaceae,FRC lookup,2.5,genus,4,genus median (Iris)
+5134,Ixia_sp,habitat,Ixia,,,3.0,overall,807,overall median of the database
+5135,Jasminum_nudiflorum,habitat,Jasminum,Oleaceae,database,3.0,overall,807,overall median of the database
+5136,Jasminum_officinale,habitat,Jasminum,Oleaceae,database,3.0,overall,807,overall median of the database
+5137,Kalanchoe_spp,habitat,Kalanchoe,Crassulaceae,GBIF backbone,3.0,overall,807,overall median of the database
+5138,Kerria_japonica,habitat,Kerria,,,3.0,overall,807,overall median of the database
+5139,Knautia_macedonica,habitat,Knautia,Dipsacaceae,FRC lookup,5.0,carrier species,3,phenology carrier Solidago gigantea
+5140,Laburnum_anagyroides,habitat,Laburnum,Fabaceae,FRC lookup,8.8,species,3,Stawiarz & Wróblewska 2013
+5141,Lamiastrum_galeobdolon,habitat,Lamiastrum,Lamiaceae,FRC lookup,2.8,species,2,Macukanovic-Jocic et al. 2004
+5142,Lamium_album,habitat,Lamium,Lamiaceae,FRC lookup,3.3,species,9,Demianowicz et al. 1960; Denisow & Bożek 2008; Jabłoński 1968
+5143,Lamium_maculatum,habitat,Lamium,Lamiaceae,FRC lookup,2.65,species,4,Demianowicz et al. 1960; Macukanovic-Jocic et al. 2004
+5144,Lamprocapnos_spectabilis,habitat,Lamprocapnos,Papaveraceae,GBIF backbone,4.25,family,12,family median (Papaveraceae)
+5145,Lapsana_communis,habitat,Lapsana,Asteraceae,FRC lookup,3.0,species,1,Hicks et al. 2016
+5146,Lathyrus_latifolius,habitat,Lathyrus,Fabaceae,FRC lookup,4.0,genus,3,genus median (Lathyrus)
+5147,Lathyrus_odoratus,habitat,Lathyrus,Fabaceae,FRC lookup,4.0,genus,3,genus median (Lathyrus)
+5148,Laurentia_sp,habitat,Laurentia,,,3.0,overall,807,overall median of the database
+5149,Lavandula_stoechas,habitat,Lavandula,Lamiaceae,FRC lookup,5.0,species,3,Devesa et al. 1985
+5150,Leontodon_saxatilis,habitat,Leontodon,Asteraceae,FRC lookup,6.7,genus,1,genus median (Leontodon)
+5151,Lepidium_ruderale,habitat,Lepidium,,,3.5,carrier species,2,phenology carrier Salvia pratensis
+5152,Leucanthemum_x_superbum,habitat,Leucanthemum,Asteraceae,FRC lookup,14.8,genus,1,genus median (Leucanthemum)
+5153,Leucojum_aestivum,habitat,Leucojum,Amaryllidaceae,FRC lookup,3.45,family,4,family median (Amaryllidaceae)
+5154,Lewisia_cotyledon,habitat,Lewisia,,,3.0,overall,807,overall median of the database
+5155,Ligustrum_ovalifolium,habitat,Ligustrum,Oleaceae,FRC lookup,3.0,overall,807,overall median of the database
+5156,Lilium_sp,habitat,Lilium,Liliaceae,FRC lookup,9.2,family,2,family median (Liliaceae)
+5157,Limnanthes_douglasii,habitat,Limnanthes,Limnanthaceae,GBIF backbone,3.5,carrier species,6,phenology carrier Echium vulgare
+5158,Linaria_bipartita_hybrid,habitat,Linaria,Plantaginaceae,FRC lookup,5.0,carrier species,3,phenology carrier Solidago gigantea
+5159,Linaria_maroccana,habitat,Linaria,Plantaginaceae,FRC lookup,2.5,family,8,family median (Plantaginaceae)
+5160,Linaria_purpurea,habitat,Linaria,Plantaginaceae,FRC lookup,2.5,family,8,family median (Plantaginaceae)
+5161,Lithodora_diffusa,habitat,Lithodora,Boraginaceae,database,1.5,family,46,family median (Boraginaceae)
+5162,Lobelia_erinus,habitat,Lobelia,Campanulaceae,database,5.1,genus,6,genus median (Lobelia)
+5163,Lobularia_maritima,habitat,Lobularia,Brassicaceae,database,2.6,species,1,Hicks et al. 2016
+5164,Lonicera_caprifolium-periclymenum_and_hybrids,habitat,Lonicera,Caprifoliaceae,FRC lookup,4.5,genus,4,genus median (Lonicera)
+5165,Lonicera_japonica,habitat,Lonicera,Caprifoliaceae,FRC lookup,4.5,genus,4,genus median (Lonicera)
+5166,Lonicera_nitida,habitat,Lonicera,Caprifoliaceae,FRC lookup,4.5,genus,4,genus median (Lonicera)
+5167,Lunaria_annua,habitat,Lunaria,Brassicaceae,FRC lookup,2.0,family,38,family median (Brassicaceae)
+5168,Lupinus_sp,habitat,Lupinus,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+5170,Lysimachia_ephemerum,habitat,Lysimachia,Primulaceae,FRC lookup,5.0,carrier species,3,phenology carrier Solidago gigantea
+5171,Lysimachia_nummularia,habitat,Lysimachia,Primulaceae,FRC lookup,1.2,family,3,family median (Primulaceae)
+5174,Malva_spp,habitat,Malva,Malvaceae,FRC lookup,2.2,genus,7,genus median (Malva)
+5175,Matricaria_chamomilla,habitat,Matricaria,Asteraceae,FRC lookup,1.2,species,1,Petanidou et al. 1995c
+5176,Matthiola_incana,habitat,Matthiola,Brassicaceae,GBIF backbone,1.0,carrier species,5,phenology carrier Sinapis arvensis
+5177,Meconopsis_cambrica,habitat,Meconopsis,Papaveraceae,GBIF backbone,4.25,family,12,family median (Papaveraceae)
+5178,Melissa_officinalis,habitat,Melissa,Lamiaceae,FRC lookup,3.0,species,1,Demianowicz et al. 1960
+5179,Mentha_spp,habitat,Mentha,Lamiaceae,FRC lookup,2.3,family,121,family median (Lamiaceae)
+5180,Mimulus_spp,habitat,Mimulus,,,3.0,overall,807,overall median of the database
+5181,Muscari_armeniacum,habitat,Muscari,Asparagaceae,FRC lookup,3.3,genus,3,genus median (Muscari)
+5182,Muscari_neglectum,habitat,Muscari,Asparagaceae,FRC lookup,2.8,species,1,Petanidou et al. 1995c
+5183,Myosotis_spp,habitat,Myosotis,Boraginaceae,FRC lookup,3.6,genus,1,genus median (Myosotis)
+5184,Myrrhis_odorata,habitat,Myrrhis,Apiaceae,GBIF backbone,3.0,family,9,family median (Apiaceae)
+5185,Narcissus_spp,habitat,Narcissus,Amaryllidaceae,FRC lookup,3.45,family,4,family median (Amaryllidaceae)
+5186,Nectaroscordum_siculum,habitat,Nectaroscordum,Amaryllidaceae,GBIF backbone,3.45,family,4,family median (Amaryllidaceae)
+5187,Nemesia_x_hybrida,habitat,Nemesia,,,3.0,overall,807,overall median of the database
+5188,Nepeta_cataria,habitat,Nepeta,Lamiaceae,FRC lookup,1.5,species,3,Demianowicz et al. 1960; Jabłoński 1968
+5189,Nicotiana_alata-forgetiana_and_hybrids,habitat,Nicotiana,Solanaceae,database,1.5,genus,2,genus median (Nicotiana)
+5190,Nigella_damascena,habitat,Nigella,Ranunculaceae,FRC lookup,5.8,species,1,Hicks et al. 2016
+5191,Ocimum_basilicum,habitat,Ocimum,Lamiaceae,database,2.0,species,5,Chwil 2003; Chwil 2007
+5192,Osteospermum_barberiae_and_hybrids,habitat,Osteospermum,Asteraceae,GBIF backbone,4.5,carrier species,1,phenology carrier Bellis perennis
+5193,Oxalis_spp,habitat,Oxalis,Oxalidaceae,FRC lookup,6.0,genus,1,genus median (Oxalis)
+5194,Pachysandra_terminalis ,habitat,Pachysandra,Buxaceae,GBIF backbone,3.0,overall,807,overall median of the database
+5195,Papaver_rhoeas,habitat,Papaver,Papaveraceae,FRC lookup,1.65,species,2,Hicks et al. 2016; Petanidou et al. 1995c
+5196,Parahebe_catarractae,habitat,Parahebe,Plantaginaceae,GBIF backbone,2.5,family,8,family median (Plantaginaceae)
+5197,Passiflora_caerulea,habitat,Passiflora,Passifloraceae,database,1.0,genus,1,genus median (Passiflora)
+5198,Pelargonium_spp,habitat,Pelargonium,Geraniaceae,GBIF backbone,1.0,carrier species,2,phenology carrier Geranium pratense
+5199,Penstemon_spp,habitat,Penstemon,Plantaginaceae,GBIF backbone,2.5,family,8,family median (Plantaginaceae)
+5200,Pentaglottis_sempervirens,habitat,Pentaglottis,Boraginaceae,GBIF backbone,3.6,carrier species,1,phenology carrier Myosotis arvensis
+5201,Pericallis_hybrida,habitat,Pericallis,Asteraceae,GBIF backbone,6.7,carrier species,1,phenology carrier Leontodon hispidus
+5202,Persicaria_affinis,habitat,Persicaria,Polygonaceae,FRC lookup,1.1,genus,1,genus median (Persicaria)
+5203,Persicaria_bistorta,habitat,Persicaria,Polygonaceae,FRC lookup,1.1,genus,1,genus median (Persicaria)
+5204,Persicaria_maculosa,habitat,Persicaria,Polygonaceae,FRC lookup,1.1,species,1,Hicks et al. 2016
+5205,Petroselinum_crispum,habitat,Petroselinum,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+5206,Petunia_x_hybrida,habitat,Petunia,Solanaceae,database,1.5,family,5,family median (Solanaceae)
+5207,Phaseolus_coccineus,habitat,Phaseolus,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+5208,Philadelphus_spp,habitat,Philadelphus,Hydrangeaceae,FRC lookup,6.55,genus,12,genus median (Philadelphus)
+5209,Phlox_bifida,habitat,Phlox,Polemoniaceae,GBIF backbone,2.5,family,10,family median (Polemoniaceae)
+5210,Phlox_paniculata,habitat,Phlox,Polemoniaceae,GBIF backbone,2.5,family,10,family median (Polemoniaceae)
+5211,Phlox_subulata,habitat,Phlox,Polemoniaceae,GBIF backbone,1.65,carrier species,2,phenology carrier Papaver rhoeas
+5212,Phygelius_aequalis,habitat,Phygelius,Scrophulariaceae,GBIF backbone,2.5,family,19,family median (Scrophulariaceae)
+5213,Pieris_spp,habitat,Pieris,,,3.0,overall,807,overall median of the database
+5214,Pilosella_aurantiaca,habitat,Pilosella,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+5215,Pisum_sativum,habitat,Pisum,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+5217,Polygonatum_multiflorum-odoratum_and_hybrids,habitat,Polygonatum,Asparagaceae,FRC lookup,3.3,family,11,family median (Asparagaceae)
+5218,Potentilla_recta,habitat,Potentilla,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+5219,Pratia_pedunculata,habitat,Pratia,Campanulaceae,database,6.8,genus,2,genus median (Pratia)
+5220,Primula_auricula,habitat,Primula,Primulaceae,FRC lookup,1.2,family,3,family median (Primulaceae)
+5221,Primula_denticulata,habitat,Primula,Primulaceae,FRC lookup,3.5,carrier species,2,phenology carrier Salvia pratensis
+5222,Primula_florindae,habitat,Primula,Primulaceae,FRC lookup,1.2,family,3,family median (Primulaceae)
+5223,Primula_japonica,habitat,Primula,Primulaceae,FRC lookup,1.2,family,3,family median (Primulaceae)
+5224,Primula_veris,habitat,Primula,Primulaceae,FRC lookup,1.2,family,3,family median (Primulaceae)
+5225,Primula_vulgaris_and_hybrids,habitat,Primula,Primulaceae,FRC lookup,1.2,family,3,family median (Primulaceae)
+5226,Prunus_spp,habitat,Prunus,Rosaceae,FRC lookup,3.6,genus,8,genus median (Prunus)
+5227,Pseudofumaria_lutea,habitat,Pseudofumaria,Papaveraceae,GBIF backbone,1.65,carrier species,2,phenology carrier Papaver rhoeas
+5228,Pulmonaria_spp,habitat,Pulmonaria,Boraginaceae,FRC lookup,3.15,genus,6,genus median (Pulmonaria)
+5229,Pyracantha_sp,habitat,Pyracantha,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+5230,Pyrus_spp,habitat,Pyrus,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+5231,Raphanus_sativus,habitat,Raphanus,Brassicaceae,FRC lookup,1.0,genus,4,genus median (Raphanus)
+5232,Rhododendron_sp,habitat,Rhododendron,Ericaceae,FRC lookup,10.4,genus,2,genus median (Rhododendron)
+5233,Ribes_rubrum,habitat,Ribes,Grossulariaceae,FRC lookup,5.5,genus,12,genus median (Ribes)
+5234,Romneya_coulteri,habitat,Romneya,Papaveraceae,GBIF backbone,4.25,family,12,family median (Papaveraceae)
+5235,Rosa_spp,habitat,Rosa,Rosaceae,FRC lookup,4.75,genus,4,genus median (Rosa)
+5236,Rosmarinus_officinalis,habitat,Rosmarinus,Lamiaceae,FRC lookup,2.3,family,121,family median (Lamiaceae)
+5237,Rudbeckia_fulgida,habitat,Rudbeckia,Asteraceae,GBIF backbone,3.0,family,69,family median (Asteraceae)
+5238,Rudbeckia_hirta,habitat,Rudbeckia,Asteraceae,GBIF backbone,3.0,family,69,family median (Asteraceae)
+5240,Salvia_nemorosa,habitat,Salvia,Lamiaceae,FRC lookup,2.0,species,3,Demianowicz et al. 1960; Jabłoński 1968
+5241,Salvia_officinalis,habitat,Salvia,Lamiaceae,FRC lookup,2.0,species,3,Demianowicz et al. 1960; Jabłoński 1968
+5242,Sambucus_nigra,habitat,Sambucus,Viburnaceae,FRC lookup,3.0,overall,807,overall median of the database
+5243,Santolina_chamaecyparissus,habitat,Santolina,Asteraceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5244,Saxifraga_spp,habitat,Saxifraga,Saxifragaceae,FRC lookup,6.55,family,12,family median (Saxifragaceae)
+5245,Scilla_siberica,habitat,Scilla,Asparagaceae,FRC lookup,3.3,family,11,family median (Asparagaceae)
+5246,Scorzoneroides_autumnalis,habitat,Scorzoneroides,Asteraceae,FRC lookup,3.0,family,69,family median (Asteraceae)
+5247,Sedum_spp,habitat,Sedum,Crassulaceae,FRC lookup,3.0,overall,807,overall median of the database
+5248,Sempervivum_sp,habitat,Sempervivum,Crassulaceae,FRC lookup,3.0,overall,807,overall median of the database
+5249,Senecio_cineraria,habitat,Senecio,Asteraceae,FRC lookup,4.05,genus,4,genus median (Senecio)
+5250,Senecio_vulgaris,habitat,Senecio,Asteraceae,FRC lookup,3.65,species,2,Hicks et al. 2016; Petanidou et al. 1995c
+5251,Sherardia_arvensis,habitat,Sherardia,Rubiaceae,FRC lookup,2.6,species,1,Petanidou et al. 1995c
+5252,Silene_coronaria,habitat,Silene,Caryophyllaceae,FRC lookup,2.05,genus,4,genus median (Silene)
+5253,Sinapis_spp,habitat,Sinapis,Brassicaceae,FRC lookup,1.8,genus,9,genus median (Sinapis)
+5254,Sisyrinchium_striatum,habitat,Sisyrinchium,Iridaceae,GBIF backbone,4.1,family,7,family median (Iridaceae)
+5255,Skimmia_japonica,habitat,Skimmia,Rutaceae,GBIF backbone,3.0,family,5,family median (Rutaceae)
+5258,Solanum_lycopersicum,habitat,Solanum,Solanaceae,FRC lookup,4.5,genus,2,genus median (Solanum)
+5259,Solanum_tuberosum,habitat,Solanum,Solanaceae,FRC lookup,4.5,genus,2,genus median (Solanum)
+5260,Solidago_gigantea,habitat,Solidago,Asteraceae,FRC lookup,5.0,species,3,Demianowicz & Jabłoński 1966
+5261,Sonchus_asper,habitat,Sonchus,Asteraceae,FRC lookup,7.8,species,1,Hicks et al. 2016
+5262,Spiraea_spp,habitat,Spiraea,Rosaceae,FRC lookup,3.8,family,24,family median (Rosaceae)
+5263,Stachys_officinalis,habitat,Stachys,Lamiaceae,FRC lookup,2.7,genus,5,genus median (Stachys)
+5264,Stachys_sylvatica_and_hybrids,habitat,Stachys,Lamiaceae,FRC lookup,2.7,genus,5,genus median (Stachys)
+5265,Streptocarpus_sp,habitat,Streptocarpus,,,3.0,overall,807,overall median of the database
+5266,Sutera_cordata,habitat,Sutera,Scrophulariaceae,GBIF backbone,5.0,carrier species,3,phenology carrier Solidago gigantea
+5267,Symphoricarpos_spp,habitat,Symphoricarpos,Caprifoliaceae,FRC lookup,4.5,family,12,family median (Caprifoliaceae)
+5268,Symphytum_spp,habitat,Symphytum,Boraginaceae,FRC lookup,3.5,carrier species,6,phenology carrier Echium vulgare
+5269,Tagetes_erecta,habitat,Tagetes,Asteraceae,FRC lookup,4.6,carrier species,1,phenology carrier Achillea millefolium
+5270,Tagetes_patula,habitat,Tagetes,Asteraceae,FRC lookup,4.5,carrier species,1,phenology carrier Bellis perennis
+5271,Tanacetum_parthenium,habitat,Tanacetum,Asteraceae,FRC lookup,6.7,carrier species,1,phenology carrier Leontodon hispidus
+5272,Thalictrum_aquilegifolium,habitat,Thalictrum,Ranunculaceae,FRC lookup,3.5,carrier species,2,phenology carrier Salvia pratensis
+5273,Thalictrum_speciosissimum,habitat,Thalictrum,Ranunculaceae,FRC lookup,5.3,family,47,family median (Ranunculaceae)
+5274,Tiarella_spp,habitat,Tiarella,,,3.5,carrier species,2,phenology carrier Salvia pratensis
+5275,Tropaeolum_majus,habitat,Tropaeolum,Tropaeolaceae,database,5.9,species,1,Lake & Hughes 1999
+5277,Valerianella_spp,habitat,Valerianella,Caprifoliaceae,GBIF backbone,4.5,family,12,family median (Caprifoliaceae)
+5279,Verbena_bonariensis,habitat,Verbena,Verbenaceae,GBIF backbone,1.0,family,3,family median (Verbenaceae)
+5280,Verbena_x_hybrida,habitat,Verbena,Verbenaceae,GBIF backbone,3.5,carrier species,6,phenology carrier Echium vulgare
+5281,Veronica_agrestis-polita-persica,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+5282,Veronica_arvensis,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+5283,Veronica_filiformis,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+5284,Veronica_hederifolia,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+5285,Veronica_longifolia,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+5286,Veronica_serpyllifolia,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+5287,Veronica_sp_(subgenus_PseudoVeronica),habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+5288,Veronica_spicata,habitat,Veronica,Plantaginaceae,FRC lookup,1.15,genus,2,genus median (Veronica)
+5289,Viburnum_grandiflorum_and_hybrids,habitat,Viburnum,Adoxaceae,FRC lookup,3.0,overall,807,overall median of the database
+5290,Viburnum_opulus,habitat,Viburnum,Adoxaceae,FRC lookup,6.4,carrier species,3,phenology carrier Weigela florida
+5291,Viburnum_plicatum,habitat,Viburnum,Adoxaceae,FRC lookup,6.4,carrier species,3,phenology carrier Weigela florida
+5292,Viburnum_tinus,habitat,Viburnum,Adoxaceae,FRC lookup,3.0,overall,807,overall median of the database
+5293,Vinca_major,habitat,Vinca,Apocynaceae,FRC lookup,3.5,carrier species,2,phenology carrier Salvia pratensis
+5294,Vinca_minor,habitat,Vinca,Apocynaceae,FRC lookup,5.0,family,7,family median (Apocynaceae)
+5295,Viola_spp,habitat,Viola,Violaceae,FRC lookup,7.0,genus,15,genus median (Viola)
+5296,Weigela_spp,habitat,Weigela,Caprifoliaceae,FRC lookup,6.4,genus,3,genus median (Weigela)
+5297,Wisteria_spp,habitat,Wisteria,Fabaceae,FRC lookup,3.1,family,53,family median (Fabaceae)
+5298,Zantedeschia_aethiopica,habitat,Zantedeschia,Araceae,GBIF backbone,3.5,carrier species,2,phenology carrier Salvia pratensis
+5299,Cirsium_vulgare,habitat,Cirsium,Asteraceae,FRC lookup,5.8,genus,1,genus median (Cirsium)
+5300,Claytonia_sibirica,habitat,Claytonia,Montiaceae,database,3.5,carrier species,2,phenology carrier Salvia pratensis
+5301,Clematis_vitalba,habitat,Clematis,Ranunculaceae,FRC lookup,5.0,carrier species,3,phenology carrier Solidago gigantea
+5302,Conopodium_majus,habitat,Conopodium,Apiaceae,FRC lookup,3.0,family,9,family median (Apiaceae)
+5303,Leontodon_hispidus,habitat,Leontodon,Asteraceae,FRC lookup,6.7,species,1,Hicks et al. 2016
+5304,Matricaria_discoidea,habitat,Matricaria,Asteraceae,FRC lookup,3.2,species,1,Hicks et al. 2016
+5305,Medicago_arabica,habitat,Medicago,Fabaceae,FRC lookup,2.0,genus,5,genus median (Medicago)
+5307,Polygonum_aviculare,habitat,Polygonum,Polygonaceae,FRC lookup,2.0,species,1,Hicks et al. 2016
+5308,Sisymbrium_officinale,habitat,Sisymbrium,Brassicaceae,FRC lookup,3.0,species,1,Hicks et al. 2016
+5309,Tilia_spp,habitat,Tilia,Malvaceae,FRC lookup,5.5,genus,18,genus median (Tilia)
+5310,Trifolium_arvense,habitat,Trifolium,Fabaceae,FRC lookup,2.0,genus,5,genus median (Trifolium)
+5311,Tripleurospermum_inodorum,habitat,Tripleurospermum,Asteraceae,FRC lookup,8.5,species,1,Hicks et al. 2016
+5312,Vicia_hirsuta,habitat,Vicia,Fabaceae,FRC lookup,1.0,species,1,Hicks et al. 2016
+5313,Vicia_sylvatica,habitat,Vicia,Fabaceae,FRC lookup,1.2,genus,2,genus median (Vicia)
+10001,Winter rape (Brassica napus),crop,Brassica,,,1.5,species,6,Demianowicz et al. 1960; Maksymiuk 1958; Nedic et al. 2013
+10004,Potato (Solanum tuberosum),crop,Solanum,,,4.5,genus,2,genus median (Solanum)
+10005,Maize (Zea mays),crop,Zea,,,3.0,overall,807,overall median of the database
+10008,Peas (Pisum sativum),crop,Pisum,,,3.1,family,53,family median (Fabaceae)
+10009,Field (faba) bean (Vicia faba),crop,Vicia,,,1.2,genus,2,genus median (Vicia)
+10010,Whole-crop legumes (Pisum sativum),crop,Pisum,,,3.1,family,53,family median (Fabaceae)
+10017,White clover seed (Trifolium repens),crop,Trifolium,,,2.0,species,3,Demianowicz et al. 1960; Hicks et al. 2016; Petanidou et al. 1995c

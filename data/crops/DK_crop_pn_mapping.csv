@@ -1,0 +1,58 @@
+# Danish crop type (tov) -> flower curve mapping for the ALMaSS flower resource model (tab-separated).
+# sowing_flag: < 0 degree-days from 1 January; >= 0 degree-days from sowing; H = habitat-table curve; HS = habitat-table
+#   curve of a sown crop (no flowers before sowing).
+# Clover-grass leys: habitat curve 42 (conventional) and 99 (organic); the autumn-sown clover-grass ley is HS.
+# Rotational set-aside (DK(O)SetAside, DK(O)SetAside_SummerMow): Danish fallow curve 75.
+# Sown flower set-aside (DKSetAside_AnnualFlower, DKOSetAside_AnnualFlower, DKOptimalFlowerMix1): flower-strip curve 59, HS.
+# White clover seed (DK(O)CloverSeed): crop curve 10017, degree-days from 1 March.
+# Spring and winter fodder grass are not mapped (no flowers): in 2024 the fodder-grass crop codes are 94 % grass without
+#   clover.
+# Permanent pastures take their curve (73) from the polygon file, not from this file.
+46
+tov	tovname	curve	sowing_flag
+1053	tov_DKOSetAside	75	H
+1067	tov_DKSetAside	75	H
+1068	tov_DKSetAside_SummerMow	75	H
+1123	tov_DKOSetAside_AnnualFlower	59	HS
+1144	tov_DKSetAside_AnnualFlower	59	HS
+1124	tov_DKOSetAside_PerennialFlower	22	H
+1125	tov_DKOSetAside_SummerMow	75	H
+1126	tov_DKOptimalFlowerMix1	59	HS
+1127	tov_DKOptimalFlowerMix2	62	H
+1128	tov_DKOptimalFlowerMix3	62	H
+1059	tov_DKOWinterRape	10001	-1
+1076	tov_DKWinterRape	10001	-1
+1048	tov_DKOPotato	10004	1
+1049	tov_DKOPotatoIndustry	10004	1
+1050	tov_DKOPotatoSeed	10004	1
+1062	tov_DKPotato	10004	1
+1063	tov_DKPotatoIndustry	10004	1
+1064	tov_DKPotatoSeed	10004	1
+1041	tov_DKMaize	10005	1
+1042	tov_DKMaizeSilage	10005	1
+1045	tov_DKOMaize	10005	1
+1046	tov_DKOMaizeSilage	10005	1
+1079	tov_DKOCloverGrassGrazed1	99	H
+1081	tov_DKCloverGrassGrazed1	42	H
+1080	tov_DKOCloverGrassGrazed2	99	H
+1083	tov_DKCloverGrassGrazed2	42	H
+1084	tov_DKCloverGrassGrazed3	42	H
+1085	tov_DKOCloverGrassGrazed3	99	H
+1078	tov_DKOWinterCloverGrassGrazedSown	99	HS
+1082	tov_DKWinterCloverGrassGrazedSown	42	HS
+1016	tov_DKOLegume_Peas	10008	1
+1025	tov_DKLegume_Peas	10008	1
+1119	tov_DKOLegume_Peas_CC	10008	1
+1092	tov_DKLegume_Beans	10009	1
+1103	tov_DKOLegume_Beans	10009	1
+1118	tov_DKOLegume_Beans_CC	10009	1
+1017	tov_DKOLegume_Whole	10010	1
+1024	tov_DKLegume_Whole	10010	1
+1120	tov_DKOLegume_Whole_CC	10010	1
+1091	tov_DKOLegumeCloverGrass_Whole	10015	1
+1030	tov_DKCerealLegume	10016	1
+1031	tov_DKOCerealLegume	10016	1
+1032	tov_DKCerealLegume_Whole	10016	1
+1033	tov_DKOCerealLegume_Whole	10016	1
+1142	tov_DKCloverSeed	10017	-1
+1143	tov_DKOCloverSeed	10017	-1

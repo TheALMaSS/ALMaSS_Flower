@@ -1,0 +1,10 @@
+Metric,Mean,SD_between_landscapes,SD_within_landscape,ShareBetweenLandscapes
+Sugar_g,1.283,0.1446,0.08187,0.8038
+Pollen_g,0.9092,0.1369,0.07169,0.8079
+CropShareSugar,0.6106,0.09079,0.02602,0.9197
+CropSharePollen,0.5559,0.1181,0.03278,0.9288
+AprJunShareSugar,0.5174,0.1175,0.0379,0.911
+Day50Sugar,171.1,23.41,7.683,0.9045
+PeakDaySugar,142.4,9.969,17.63,0.334
+LongestGapMarSep,51.77,6.79,8.176,0.4847
+LongestGapAprAug,24.13,2.982,5.111,0.3189

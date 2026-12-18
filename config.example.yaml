@@ -1,0 +1,45 @@
+# Copy to config.yaml and set the paths for your machine. Only the keys a script uses need to be set; the habitat
+# table generator needs none. Paths may use ~ and environment variables. Each folder's CONFIG_KEYS.md says which
+# script reads which key.
+
+# --- General ---
+work_dir:                     # scratch folder for intermediate files (each part writes to its own subfolder)
+output_dir:                   # outputs: habitat tables, built data files, figures
+
+# --- ALMaSS landscapes and weather ---
+era5_pre_dir:                 # ALMaSS weather files <landscape>_era5.pre (hourly ERA5-Land, 15-column format)
+landscape_dir:                # ALMaSS landscape files (<landscape>_polyref.txt, _farmref.txt, .lsb.gz, ...)
+era5_cache:                   # downloaded ERA5 point time series, one parquet per grid cell (build/weather)
+
+# --- Flowering phenology (phenology/scripts) ---
+frc_data_root:                # FRC data set root, holding Data_behind/ and Floral_resource_calculator_voila/Data/Input_data/
+weather_era5land_hourly_dir:  # hourly ERA5-Land per 0.1-degree observation cell (written by step 02, ~200 GB)
+weather_daily_dir:            # daily aggregates of the same cells (written by step 03)
+
+# --- Model inputs (build/) ---
+frc_dir:                      # FRC input-data folder Data/Input_data (species lookup, production, densities, habitats/)
+almass_habitat_stacks:        # earlier ALMaSS Danish habitat composition file habitat_stacks.csv (13 columns)
+orgp_habitat_stacks:          # ALMaSS ORGP 2024 habitat_stacks.csv (14 columns; garden curve 34)
+timberlake_xlsx:              # Timberlake et al. 2019 flowering phenology workbook
+pollen_scores_xlsx:           # pollen preference score workbook (sheet "FINAL SCORE - bees")
+uk_pollen:                    # Baude et al. 2025 agriland_pollen_perspecies.txt
+naturdata_dwca:               # Naturdatabasen Darwin Core archive from GBIF (zip)
+naturdata_plots:              # Naturdata export of the NOVANA sample plots with their habitat type (CSV or xlsx)
+sr260_fig512:                 # CSV typed from DCE Scientific Report 260, Fig. 5.12
+tew_baldock_dir:              # folder with the Tew et al. 2021 Dryad workbooks
+efsa_flowering_survey:        # Danish flowering survey records with ALMaSS polygon types (rpul_tole.csv)
+lpis_fields:                  # Danish field map (Marker) 2024
+protected_nature:             # section-3 protected nature types (BES_NATURTYPER)
+filipiak_db:                  # Filipiak et al. 2022 database CSV
+r1_annual_by_source:          # annual supply by source of the paper's R1 runs (workflows/sensitivity)
+
+# --- preprint (papers/preprint, see papers/preprint/CONFIG_KEYS.md) ---
+runs_dir:                     # run workspace (ALMaSS binary, inputs, run folders)
+results_dir:                  # analysis results, one folder per step
+phenology_tables_dir:         # phenology model tables (start/end species tables, best models, end fallback, termination)
+flower_tables_dir:            # habitat flower tables and their windows files
+almass_inputs_dir:            # ALMaSS working directory checkout (DK/ inputs, probe files)
+almass_source_dir:            # ALMaSS code checkout
+habitat_stacks_report:        # composition report of the habitat curves (written by build/habitats)
+inat_dk_flowering:            # Danish iNaturalist flowering percentiles (written by build/window_rules step 01)
+flowering_observations:       # FRC flowering observations CSV (optional: almass_flower.checks timing comparison)

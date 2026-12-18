@@ -1,0 +1,666 @@
+species_id,name,nectar_mg,sugar_mg,pollen_mg,qual_honeybee,qual_osmia,qual_bumblebee,score_species_name,frc_production_row,phenology_model_of
+1,Abies_alba,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+3,Acer_campestre,0.4768929999999999,0.2,0.04,2.0,0.0,1.0,Acer campestre,True,-1
+4,Acer_negundo,0.0,0.0,0.41,2.0,0.0,0.0,Acer negundo,True,-1
+5,Acer_platanoides,0.858563,0.1533,0.04,0.0,0.0,0.0,Acer platanoides,True,-1
+6,Acer_pseudoplatanus,0.858563,0.1533,1.08,1.0,1.0,1.0,Acer pseudoplatanus,True,-1
+10,Alliaria_petiolata,0.266132,0.11,0.06,2.0,1.0,1.0,Alliaria petiolata,True,-1
+11,Alnus_glutinosa,0.0,0.0,74.85,0.0,0.0,0.0,Alnus glutinosa,True,-1
+12,Alnus_incana,0.0,0.0,67.2,0.0,0.0,0.0,Alnus incana,True,-1
+13,Alopecurus_pratensis,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+19,Anemone_nemorosa,0.0,0.0,2.6523000000000003,2.0,0.0,2.0,Anemone nemorosa,True,-1
+20,Aquilegia_vulgaris,2.83775,1.5,3.275,2.0,0.0,2.0,Aquilegia vulgaris,True,-1
+24,Artemisia_vulgaris,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+29,Bellis_perennis,0.00378,0.0016004959913793,-1.0,-1.0,-1.0,-1.0,,True,-1
+30,Berberis_vulgaris,0.391629,0.262,0.836,0.0,0.0,0.0,Berberis vulgaris,True,-1
+32,Betula_pendula,0.0,0.0,0.0,1.0,1.0,0.0,Betula pendula,True,-1
+33,Betula_pubescens,0.0,0.0,0.0,0.0,0.0,0.0,Betula pubescens,True,-1
+34,Borago_officinalis,10.389333,3.81162,1.1333,1.0,1.0,1.0,Borago officinalis,True,-1
+39,Calluna_vulgaris,0.842271,0.31994,0.088853690212077,2.0,0.0,3.0,Calluna vulgaris,True,-1
+40,Caltha_palustris,0.023273,0.0123,3.82,2.0,0.0,0.0,Caltha palustris,True,-1
+42,Cardamine_pratensis,1.334078,0.5512699999999999,0.805,2.0,1.0,1.0,Cardamine pratensis,True,-1
+43,Carpinus_betulus,0.0,0.0,0.0,0.0,1.0,0.0,Carpinus betulus,True,-1
+44,Castanea_sativa,0.209269,0.0458299999999999,0.024084977219485,2.0,0.0,1.0,Castanea sativa,True,-1
+47,Centaurea_cyanus,5.571178,3.17,6.11,3.0,2.0,2.0,Centaurea cyanus,True,-1
+48,Centaurea_jacea,5.275186,2.77,1.12,3.0,0.0,2.0,Centaurea jacea,True,-1
+49,Centaurea_montana,5.165671000000001,3.17,6.97,3.0,0.0,2.0,Centaurea montana,True,-1
+51,Chelidonium_majus,0.0,0.0,1.172,2.0,2.0,2.0,Chelidonium majus,True,-1
+60,Convallaria_majalis,-1.0,-1.0,-1.0,0.0,0.0,0.0,Convallaria majalis,False,-1
+63,Cornus_sanguinea,1.8008,0.434,0.458,2.0,0.0,1.0,Cornus sanguinea,True,-1
+68,Corylus_avellana,0.0,0.0,40.32,1.0,0.0,0.0,Corylus avellana,True,-1
+72,Crataegus_monogyna,1.536251,0.75554,0.317,1.0,1.0,1.0,Crataegus monogyna,True,-1
+79,Cytisus_scoparius,0.1133499999999999,0.04112,1.0737233788696912,1.0,0.0,2.0,Cytisus scoparius,True,-1
+80,Dactylis_glomerata,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+85,Digitalis_purpurea,30.746848000000004,10.07313,5.3,1.0,0.0,1.0,Digitalis purpurea,True,-1
+89,Chamaenerion_angustifolium,1.94,0.91158,2.71,2.0,0.0,0.0,Epilobium angustifolium,True,-1
+91,Euonymus_europaeus,-1.0,-1.0,-1.0,0.0,0.0,0.0,Euonymus europaeus,False,-1
+93,Euphorbia_cyparissias,0.125581,0.027,0.6465,1.0,0.0,0.0,Euphorbia cyparissias,True,-1
+95,Fagus_sylvatica,0.0,0.0,-1.0,2.0,1.0,0.0,Fagus sylvatica,True,-1
+98,Filipendula_ulmaria,0.0,0.0,0.17,1.0,0.0,1.0,Filipendula ulmaria,True,-1
+99,Filipendula_vulgaris,0.0,0.0,0.17,1.0,0.0,0.0,Filipendula vulgaris,True,-1
+100,Foeniculum_vulgare,0.000435,0.00025,10.49875,2.0,0.0,2.0,Foeniculum vulgare,True,-1
+104,Fragaria_vesca,1.439229,0.59329,-1.0,1.0,0.0,1.0,Fragaria vesca,True,-1
+105,Frangula_alnus,2.995008,1.34,0.26,1.0,0.0,1.0,Frangula alnus,True,-1
+107,Fraxinus_excelsior,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+114,Geranium_molle,0.027699,0.01288,1.93198,2.0,1.0,1.0,Geranium molle,True,-1
+115,Geranium_robertianum,2.183209,1.01532,0.27188,2.0,1.0,1.0,Geranium robertianum,True,-1
+118,Geum_urbanum,0.1071449999999999,0.03694,3.7,1.0,0.0,1.0,Geum urbanum,True,-1
+119,Glechoma_hederacea,0.425403,0.18463,0.0235,2.0,3.0,2.0,Glechoma hederacea,True,-1
+120,Hedera_helix,2.9073,1.1127,0.311,1.0,1.0,1.0,Hedera helix,True,-1
+121,Helianthus_annuus,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+131,Hypericum_perforatum,0.0,0.0,0.307,1.0,0.0,1.0,Hypericum perforatum,True,-1
+133,Ilex_aquifolium,-1.0,-1.0,0.07618317711978,1.0,1.0,1.0,Ilex aquifolium,False,-1
+138,Juniperus_communis,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+142,Lamium_album,4.001186000000001,1.68618,0.18903,3.0,2.0,2.0,Lamium album,True,-1
+148,Leucanthemum_vulgare,10.612148,4.49,2.51,2.0,2.0,3.0,Leucanthemum vulgare,True,-1
+150,Ligustrum_vulgare,0.06675,0.0287399999999999,0.403297076628173,2.0,0.0,3.0,Ligustrum vulgare,True,-1
+156,Linum_usitatissimum,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+160,Lonicera_periclymenum,2.54964,1.17,1.63,1.0,0.0,1.0,Lonicera periclymenum,True,-1
+161,Lonicera_xylosteum,1.686135,0.83,0.04,0.0,0.0,1.0,Lonicera xylosteum,True,-1
+163,Malus_domestica,6.30843,2.03164,1.03835,2.0,1.0,1.0,Malus domestica,True,-1
+169,Medicago_lupulina,0.003749,0.00184,0.0482999999999999,2.0,0.0,3.0,Medicago lupulina,True,-1
+170,Medicago_sativa,1.198763,0.76121,0.032,3.0,0.0,2.0,Medicago sativa,True,-1
+173,Menyanthes_trifoliata,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+187,Oxalis_acetosella,0.09318,0.04165146,0.4166,-1.0,-1.0,-1.0,,True,-1
+190,Papaver_rhoeas,0.0,0.0,7.8135,3.0,2.0,2.0,Papaver rhoeas,True,-1
+194,Phleum_pratense,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+195,Picea_abies,0.0,0.0,-1.0,0.0,0.0,0.0,Picea abies,True,-1
+196,Pilosella_officinarum,2.59038,1.0971,0.79,2.0,0.0,2.0,Pilosella officinarum,True,-1
+198,Pinus_nigra,0.0,0.0,0.0,0.0,0.0,0.0,Pinus nigra,True,-1
+199,Pinus_sylvestris,0.0,0.0,0.0,1.0,0.0,0.0,Pinus sylvestris,True,-1
+208,Populus_nigra,0.0,0.0,0.0,0.0,0.0,0.0,Populus nigra,True,-1
+209,Populus_tremula,0.0,0.0,0.0,0.0,0.0,0.0,Populus tremula,True,-1
+210,Potentilla_reptans,0.12777,0.04405,0.436,1.0,0.0,1.0,Potentilla reptans,True,-1
+214,Primula_vulgaris,0.504269333333333,0.12480666,0.808212940185245,-1.0,-1.0,-1.0,,True,-1
+217,Prunus_avium,4.527281,1.43969,0.32,2.0,1.0,1.0,Prunus avium,True,-1
+223,Prunus_padus,0.7794,0.2296699999999999,0.282,1.0,1.0,2.0,Prunus padus,True,-1
+225,Prunus_spinosa,4.575253,0.62407,0.2585,2.0,0.0,1.0,Prunus spinosa,True,-1
+233,Quercus_robur,0.0,0.0,0.0,0.0,2.0,0.0,Quercus robur,True,-1
+234,Ranunculus_acris,0.656873,0.38401,0.645,2.0,3.0,2.0,Ranunculus acris,True,-1
+235,Ranunculus_bulbosus,0.189098,0.11055,0.455,2.0,2.0,2.0,Ranunculus bulbosus,True,-1
+237,Raphanus_raphanistrum,0.265016,0.16065,0.39,1.0,0.0,1.0,Raphanus raphanistrum,True,-1
+245,Ribes_nigrum,7.0408800000000005,2.18317,0.16615,1.0,0.0,2.0,Ribes nigrum,True,-1
+247,Ribes_sanguineum,2.651934,0.8,0.4,1.0,1.0,2.0,Ribes sanguineum,True,-1
+249,Ribes_uva-crispa,8.287293,2.5,0.4,1.0,0.0,2.0,Ribes uva-crispa,True,-1
+250,Robinia_pseudoacacia,4.858745,2.27039,0.247,1.0,1.0,0.0,Robinia pseudoacacia,True,-1
+252,Rosa_canina,0.0,0.0,3.32,1.0,1.0,1.0,Rosa canina,True,-1
+254,Rosmarinus_officinalis,-1.0,-1.0,-1.0,2.0,3.0,2.0,Rosmarinus officinalis,False,-1
+257,Rubus_chamaemorus,21.093565,8.274379999999999,1.039,0.0,0.0,0.0,Rubus chamaemorus,True,-1
+258,Rubus_idaeus,21.188339,9.04861,1.01235,2.0,0.0,2.0,Rubus idaeus,True,-1
+260,Rumex_acetosella,0.0,0.0,0.0,2.0,0.0,0.0,Rumex acetosella,True,-1
+265,Salix_caprea,0.1652143,0.04243,0.0865,2.0,0.0,1.0,Salix caprea,True,-1
+272,Sambucus_nigra,-1.0,-1.0,0.067658204790237,-1.0,-1.0,-1.0,,True,-1
+274,Saponaria_officinalis,1.23889968572052,0.441419958022222,0.097839077814937,-1.0,-1.0,-1.0,,True,-1
+282,Sedum_acre,2.142857,1.5,0.135,1.0,0.0,1.0,Sedum acre,True,-1
+283,Senecio_jacobaea,0.122902,0.052,0.023,2.0,0.0,1.0,Senecio jacobaea,True,-1
+284,Silene_dioica,1.410775,0.453,0.394,1.0,1.0,1.0,Silene dioica,True,-1
+289,Solanum_tuberosum,0.0,0.0,0.07,0.0,0.0,1.0,Solanum tuberosum,True,-1
+290,Solidago_virgaurea,0.087838,0.052,0.023,-1.0,-1.0,-1.0,,True,-1
+292,Sorbus_aucuparia,2.902758,0.8,0.611,1.0,1.0,1.0,Sorbus aucuparia,True,-1
+294,Symphoricarpos_albus,9.974323,3.89704,0.22,1.0,0.0,1.0,Symphoricarpos albus,True,-1
+300,Taraxacum_officinale,11.706667,4.71987,3.668,2.0,3.0,2.0,Taraxacum officinale,True,-1
+302,Thymus_vulgaris,0.27,0.11,0.01,2.0,0.0,2.0,Thymus vulgaris,True,-1
+304,Tilia_cordata,12.937219,2.63241,0.48697,2.0,0.0,1.0,Tilia cordata,True,-1
+306,Tilia_platyphyllos,26.061733,5.5628,1.27973,2.0,0.0,1.0,Tilia platyphyllos,True,-1
+310,Trifolium_pratense,0.2338009999999999,0.10715,0.0305,1.0,1.0,1.0,Trifolium pratense,True,-1
+311,Trifolium_repens,0.236413,0.11723,0.0275,1.0,1.0,1.0,Trifolium repens,True,-1
+316,Ulmus_glabra,-1.0,-1.0,-1.0,0.0,0.0,0.0,Ulmus glabra,False,-1
+318,Ulmus_minor,-1.0,-1.0,-1.0,0.0,0.0,1.0,Ulmus minor,False,-1
+319,Urtica_dioica,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+322,Vaccinium_myrtillus,14.655897,2.96896,0.10577,2.0,0.0,3.0,Vaccinium myrtillus,True,-1
+323,Vaccinium_oxycoccos,8.597762000000001,2.95337,0.10577,0.0,0.0,0.0,Vaccinium oxycoccos,True,-1
+324,Vaccinium_vitis-idaea,1.153429,0.4787,0.10577,2.0,0.0,3.0,Vaccinium vitis-idaea,True,-1
+327,Veronica_chamaedrys,0.1225,0.049,0.032,1.0,2.0,1.0,Veronica chamaedrys,True,-1
+330,Viburnum_tinus,-1.0,-1.0,-1.0,1.0,0.0,1.0,Viburnum tinus,False,-1
+331,Vicia_sativa,0.370204,0.16279,0.1,2.0,0.0,2.0,Vicia sativa,True,-1
+345,Aegopodium_podagraria,0.002152,0.00117,0.0376,2.0,0.0,2.0,Aegopodium podagraria,True,-1
+353,Anethum_graveolens,0.073584,0.04,0.063,2.0,0.0,0.0,Anethum graveolens,True,-1
+354,Angelica_sylvestris,0.766479,0.44686,0.0507,3.0,0.0,2.0,Angelica sylvestris,True,-1
+355,Anthriscus_sylvestris,0.039403,0.02142,0.0346,2.0,2.0,2.0,Anthriscus sylvestris,True,-1
+360,Arctium_tomentosum,0.827228,0.35,0.2996999999999999,0.0,0.0,2.0,Arctium tomentosum,True,-1
+365,Aubrieta_?_hybrida,1.01823,0.3803,0.2895,0.0,0.0,0.0,Aubrieta × hybrida,True,-1
+369,Calendula_officinalis,2.6986,1.4208,28.575,2.0,0.0,2.0,Calendula officinalis,True,-1
+374,Campanula_persicifolia,1.9,1.6,3.55,1.0,0.0,1.0,Campanula persicifolia,True,-1
+379,Centaurea_scabiosa,186.6072,103.5308,29.968,3.0,0.0,2.0,Centaurea scabiosa,True,-1
+380,Centaurea_stoebe,5.275186,2.77,1.12,3.0,0.0,0.0,Centaurea stoebe,True,-1
+384,Cirsium_oleraceum,254.43339,137.2461,5.99,3.0,0.0,2.0,Cirsium oleraceum,True,-1
+385,Cistus_ladanifer,4.470587999999999,1.52,2.07897,3.0,0.0,2.0,Cistus ladanifer,True,-1
+391,Cotoneaster_melanocarpus,25.07036,8.38033,0.1475,0.0,0.0,0.0,Cotoneaster melanocarpus,True,-1
+398,Dipsacus_fullonum,0.5327770000000001,0.2694,0.617,1.0,0.0,1.0,Dipsacus fullonum,True,-1
+409,Fagopyrum_esculentum,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+418,Helenium_autumnale,0.113333333333333,0.0716666666666666,-1.0,-1.0,-1.0,-1.0,,True,-1
+424,Knautia_arvensis,15.861456,8.93,6.1,1.0,1.0,1.0,Knautia arvensis,True,-1
+426,Lamium_purpureum,0.237779,0.1517,0.0306,2.0,3.0,2.0,Lamium purpureum,True,-1
+427,Lavandula_angustifolia,0.8825,0.40325,0.03226,2.0,0.0,2.0,Lavandula angustifolia,True,-1
+431,Levisticum_officinale,0.75,0.448,-1.0,-1.0,-1.0,-1.0,,True,-1
+451,Malva_alcea,7.236598,3.054,2.357,2.0,0.0,1.0,Malva alcea,True,-1
+477,Origanum_vulgare,0.2924,0.19627,0.02199,3.0,0.0,2.0,Origanum vulgare,True,-1
+479,Pastinaca_sativa,0.000435,0.0002399999999999,0.04144,2.0,0.0,2.0,Pastinaca sativa,True,-1
+483,Phacelia_tanacetifolia,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+488,Philadelphus_caucasicus,8.793333,2.54073,1.146,0.0,0.0,0.0,Philadelphus caucasicus,True,-1
+498,Potentilla_fruticosa,0.078402,0.02703,0.4,0.0,0.0,0.0,Potentilla fruticosa,True,-1
+499,Prunella_vulgaris,0.479476,0.22293,0.076,2.0,3.0,2.0,Prunella vulgaris,True,-1
+500,Prunus_serotina,0.54176,0.30225,0.2585,1.0,1.0,0.0,Prunus serotina,True,-1
+514,Rosa_x_damascena,0.06112,0.022,8.912,0.0,0.0,0.0,Rosa x damascena,True,-1
+515,Rubus_fruticosus,24.861167,6.976859999999999,1.039,2.0,3.0,2.0,Rubus fruticosus,True,-1
+522,Salix_pentandra,0.11559,0.042,0.0567,2.0,0.0,1.0,Salix pentandra,True,-1
+525,Salvia_glutinosa,6.22,2.78,0.09323,0.0,0.0,0.0,Salvia glutinosa,True,-1
+543,Sedum_telephium_,0.3714289999999999,0.26,-1.0,1.0,0.0,1.0,Sedum telephium,True,-1
+551,Solidago_canadensis,0.517512,0.33,0.09,2.0,0.0,0.0,Solidago canadensis,True,-1
+552,Solidago_gigantea,1.075596,0.53,0.08,2.0,0.0,0.0,Solidago gigantea,True,-1
+557,Symphytum_officinale,10.073739,3.72728,0.4935,2.0,0.0,1.0,Symphytum officinale,True,-1
+572,Trifolium_hybridum,0.342304,0.1763,0.03533,1.0,0.0,1.0,Trifolium hybridum,True,-1
+584,Viola_reichenbachiana,3.834227,0.81253,0.04468,0.0,0.0,0.0,Viola reichenbachiana,True,-1
+588,Weigela_florida,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+590,Andromeda_polifolia,12.28675,3.35405,0.09024,0.0,0.0,0.0,Andromeda polifolia,True,-1
+604,Teucrium_chamaedrys,0.578062,0.35273,0.09323,2.0,0.0,2.0,Teucrium chamaedrys,True,-1
+607,Achillea_millefolium,0.00214875,0.00091,0.00075,3.0,0.0,2.0,Achillea millefolium,True,-1
+609,Ballota_nigra,1.26,0.588,0.106,2.0,0.0,2.0,Ballota nigra,True,-1
+610,Berteroa_incana,0.3,0.14,0.0595,0.0,0.0,0.0,Berteroa incana,True,-1
+611,Bunias_orientalis,0.1533,0.0433,0.238,-1.0,-1.0,-1.0,,True,-1
+612,Capsella_bursa-pastoris,0.000875,0.0003599999999999,0.005,1.0,0.0,0.0,Capsella bursa-pastoris,True,-1
+618,Cichorium_intybus,2.67,1.11,1.23,2.0,0.0,2.0,Cichorium intybus,True,-1
+619,Cirsium_arvense,13.89,6.87,5.115,3.0,0.0,2.0,Cirsium arvense,True,-1
+621,Convolvulus_arvensis,0.5391,0.19748,1.0825,2.0,0.0,2.0,Convolvulus arvensis,True,-1
+622,Securigera_varia,0.0,0.0,0.08,1.0,0.0,0.0,Securigera varia,True,-1
+623,Daucus_carota,0.1811579999999999,0.09848,0.028,2.0,0.0,2.0,Daucus carota,True,-1
+624,Echium_vulgare,2.802956,1.19336,0.4963999999999999,2.0,1.0,1.0,Echium vulgare,True,-1
+626,Galium_mollugo,0.025776,0.0048974399999999,0.0285,2.0,0.0,1.0,Galium mollugo,True,-1
+628,Leontodon_hispidus,0.041808,0.0138,0.91,3.0,0.0,2.0,Leontodon hispidus,True,-1
+629,Linaria_vulgaris,6.337625,2.47167,0.484,1.0,0.0,1.0,Linaria vulgaris,True,-1
+630,Lotus_corniculatus,0.6092920000000001,0.16,0.069,1.0,1.0,2.0,Lotus corniculatus,True,-1
+632,Matricaria_maritima_ssp._Inodora,-1.0,-1.0,-1.0,0.0,0.0,0.0,Matricaria maritima,False,-1
+633,Medicago_falcata,0.591449,0.30685,0.081,0.0,0.0,0.0,Medicago falcata,True,-1
+634,Plantago_media,0.0,0.0,0.0,2.0,1.0,1.0,Plantago media,True,-1
+635,Argentina_anserina,0.024001,0.00827,0.532,1.0,0.0,0.0,Potentilla anserina,True,-1
+636,Prunus_divaricata,1.46,0.69,0.32,0.0,0.0,0.0,Prunus divaricata,True,-1
+637,Ranunculus_repens,1.035698,0.6054700000000001,0.29,2.0,2.0,2.0,Ranunculus repens,True,-1
+638,Rorippa_sylvestris,0.235892,0.15333,0.065,-1.0,-1.0,-1.0,,True,-1
+639,Rubus_caesius,3.43,1.29,1.9375,2.0,0.0,2.0,Rubus caesius,True,-1
+641,Silene_vulgaris,0.5720940000000001,0.18367,0.397,1.0,0.0,1.0,Silene vulgaris,True,-1
+642,Sinapis_arvensis,0.4666,0.3,0.56167,2.0,1.0,1.0,Sinapis arvensis,True,-1
+643,Sonchus_arvensis,7.1,3.04,1.11,1.0,0.0,1.0,Sonchus arvensis,True,-1
+644,Stachys_palustris,2.6363000000000003,1.592,0.12,2.0,0.0,2.0,Stachys palustris,True,-1
+645,Stellaria_graminea,0.160967,0.05735,0.013,1.0,0.0,1.0,Stellaria graminea,True,-1
+646,Stellaria_media,0.044621,0.0159,0.013,0.0,0.0,1.0,Stellaria media,True,-1
+647,Tanacetum_vulgare,-1.0,-1.0,0.68,2.0,0.0,2.0,Tanacetum vulgare,True,-1
+648,Thymus_serpyllum,0.34,0.12,0.01,2.0,3.0,2.0,Thymus serpyllum,True,-1
+649,Trifolium_medium,0.2235629999999999,0.10507,0.03533,1.0,1.0,1.0,Trifolium medium,True,-1
+650,Veronica_persica,0.1025,0.041,0.031,1.0,2.0,1.0,Veronica persica,True,-1
+651,Vicia_cracca,1.188484,0.33286,0.08,2.0,0.0,2.0,Vicia cracca,True,-1
+652,Vicia_hirsuta,0.109716,0.0395499999999999,0.008,0.0,0.0,0.0,Vicia hirsuta,True,-1
+653,Vicia_sepium,0.770242,0.42934,0.174,2.0,0.0,2.0,Vicia sepium,True,-1
+659,Maianthemum_bifolium,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+663,Luzula_pilosa,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+664,Eriophorum_vaginatum,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+665,Rhododendron_tomentosum,4.950399999999999,2.184,-1.0,0.0,0.0,0.0,Rhododendron tomentosum,True,-1
+666,Comarum_palustre,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+672,Stellaria_holostea,0.014404,0.00513,0.049,1.0,0.0,1.0,Stellaria holostea,True,-1
+673,Vaccinium_uliginosum,5.492667,1.18592,0.10577,2.0,0.0,3.0,Vaccinium uliginosum,True,-1
+674,Ficaria_verna,0.0462,0.0243999999999999,0.8633,2.0,2.0,0.0,Ficaria verna,True,-1
+681,Plantago_lanceolata,0.0,0.0,0.0,1.0,1.0,1.0,Plantago lanceolata,True,-1
+686,Geum_rivale,20.881671,7.2,3.7,1.0,0.0,1.0,Geum rivale,True,-1
+687,Melampyrum_pratense,12.709,5.52167,-1.0,-1.0,-1.0,-1.0,,True,-1
+688,Lythrum_salicaria,1.922283,1.22941,0.24,1.0,0.0,1.0,Lythrum salicaria,True,-1
+689,Lysimachia_vulgaris,0.021061,0.00521,-1.0,0.0,1.0,0.0,Lysimachia vulgaris,True,-1
+695,Anthoxanthum_odoratum,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+705,Hepatica_nobilis,0.0,0.0,1.006,2.0,0.0,0.0,Hepatica nobilis,True,-1
+707,Asarum_europaeum,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+708,Fragaria_viridis,1.3778,0.4908,-1.0,0.0,0.0,1.0,Fragaria viridis,True,-1
+711,Arrhenatherum_elatius,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+713,Polygonatum_multiflorum,-1.0,-1.0,-1.0,0.0,0.0,0.0,Polygonatum multiflorum,True,-1
+727,Delphinium_cuneatum_s.l.,-1.0,-1.0,-1.0,0.0,0.0,0.0,Delphinium cuneatum,False,-1
+733,Salvia_pratensis,4.067413,2.72517,0.02,2.0,2.0,2.0,Salvia pratensis,True,-1
+740,Galium_verum,0.0419859999999999,0.00798,0.0285,0.0,0.0,1.0,Galium verum,True,-1
+742,Briza_media,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+747,Thymus_pulegioides,0.288746,0.13,0.01,2.0,3.0,2.0,Thymus pulegioides,True,-1
+754,Anthyllis_vulneraria,0.265957,0.2,0.2,1.0,1.0,2.0,Anthyllis vulneraria,True,-1
+755,Trifolium_montanum,0.2235629999999999,0.10507,0.03533,1.0,0.0,1.0,Trifolium montanum,True,-1
+764,Avenula_pubescens,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+766,Malus_pumila,5.738298,1.85541,1.0117,2.0,0.0,1.0,Malus pumila,True,-1
+769,Chamaedaphne_calyculata,-1.0,-1.0,-1.0,0.0,0.0,0.0,Chamaedaphne calyculata,False,-1
+770,Lamium_galeobdolon,8.170486,2.76117,0.4562799999999999,2.0,0.0,2.0,Lamium galeobdolon,True,-1
+777,Viola_arvensis,0.292906,0.06881,0.04468,0.0,0.0,1.0,Viola arvensis,True,-1
+779,Silene_flos-cuculi,1.6005,0.5241,0.4,1.0,0.0,1.0,Silene flos-cuculi,True,-1
+781,Lysimachia_nummularia,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+782,Galium_odoratum,0.071675,0.0136199999999999,0.0285,0.0,0.0,1.0,Galium odoratum,True,-1
+785,Rhododendron_ponticum,13.071344,2.79544,6.373232372761094,2.0,2.0,3.0,Rhododendron ponticum,True,-1
+798,Rubus_saxatilis,21.093565,8.274379999999999,1.039,0.0,0.0,0.0,Rubus saxatilis,True,-1
+804,Fragaria_??_ananassa,1.3778,0.4908,1.0,1.0,1.0,1.0,Fragaria ananassa,True,-1
+807,Galium_palustre,0.071675,0.0136199999999999,0.0285,0.0,0.0,0.0,Galium palustre,True,-1
+812,Elymus_repens,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+816,Avenella_flexuosa,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+818,Betula_nana,0.0,0.0,0.0,0.0,0.0,0.0,Betula nana,True,-1
+821,Campanula_rotundifolia,1.9,1.6,3.55,2.0,0.0,1.0,Campanula rotundifolia,True,-1
+825,Galium_album,0.274968421052631,0.052244,0.0285,2.0,0.0,0.0,Galium album,True,-1
+826,Trifolium_campestre,0.2235629999999999,0.10507,0.03533,1.0,0.0,1.0,Trifolium campestre,True,-1
+827,Carex_nigra,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+828,Eriophorum_angustifolium,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+830,Drosera_rotundifolia,-1.0,-1.0,,-1.0,-1.0,-1.0,,True,-1
+831,Trichophorum_cespitosum,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+832,Lathyrus_pratensis,0.948485,0.313,0.258,2.0,0.0,1.0,Lathyrus pratensis,True,-1
+834,Molinia_caerulea,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+838,Empetrum_nigrum_aggr.,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+839,Deschampsia_cespitosa_aggr.,0.0,0.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+840,Rumex_acetosa,0.0,0.0,0.0,2.0,0.0,0.0,Rumex acetosa,True,-1
+841,Carex_acuta,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+853,Plantago_major,0.0,0.0,0.0,0.0,0.0,1.0,Plantago major,True,-1
+855,Festuca_pratensis,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+857,Potentilla_erecta,0.137834666666666,0.047521310573607,0.436,-1.0,-1.0,-1.0,,True,-1
+862,Quercus_petraea,0.0,0.0,0.0,0.0,0.0,0.0,Quercus petraea,True,-1
+871,Agrimonia_eupatoria,0.0037827222222222,0.0013,0.065,-1.0,-1.0,-1.0,,True,-1
+872,Allium_cepa,0.9845549738219896,0.5641499999999999,0.48,2.0,0.0,0.0,Allium cepa,True,-1
+875,Arabidopsis_thaliana,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+881,Atriplex_patula,0.0,0.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+884,Buddleja_davidii,0.113553421052631,0.0454420144976076,0.05563185167195,-1.0,-1.0,-1.0,,True,-1
+886,Cardamine_hirsuta,0.009379,0.0038799999999999,0.805,0.0,0.0,0.0,Cardamine hirsuta/flexuosa,True,-1
+887,Centaurea_nigra,5.275186,2.77,1.12,3.0,0.0,2.0,Centaurea nigra,True,-1
+888,Cerastium_fontanum,0.0288595892974085,0.0102826716666666,0.033,-1.0,-1.0,-1.0,,True,-1
+891,Circaea_lutetiana,0.020821,0.00746,0.025635369529809,2.0,0.0,0.0,Circaea lutetiana,True,-1
+893,Cirsium_palustre,119.117935,64.48219999999999,5.99,3.0,0.0,2.0,Cirsium palustre,True,-1
+894,Conopodium_majus,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+895,Crepis_capillaris,2.7325,1.1577,0.705,3.0,2.0,2.0,Crepis capillaris,True,-1
+900,Epilobium_hirsutum,0.632225,0.22653,1.52,2.0,0.0,1.0,Epilobium hirsutum,True,-1
+904,Erica_cinerea,0.612712,0.30329,0.0282,3.0,0.0,2.0,Erica cinerea,True,-1
+905,Erica_tetralix,0.53428,0.2643999999999999,0.0282,3.0,0.0,2.0,Erica tetralix,True,-1
+909,Galium_aparine,0.068256,0.01297,0.0285,0.0,0.0,0.0,Galium aparine,True,-1
+910,Galium_saxatile,0.006768,0.00129,0.0285,2.0,0.0,0.0,Galium saxatile,True,-1
+911,Geranium_pratense,0.955477,0.61919,1.93198,2.0,1.0,1.0,Geranium pratense,True,-1
+914,Helianthemum_nummularium,0.0,0.0,0.311144153108747,2.0,3.0,2.0,Helianthemum nummularium,True,-1
+915,Heracleum_sphondylium,0.341396,0.18559,0.104533273979286,3.0,0.0,2.0,Heracleum sphondylium,True,-1
+918,Hyacinthoides_non-scripta,0.483595848484848,0.191552315584848,2.4953072851245213,-1.0,-1.0,-1.0,,True,-1
+921,Hypochaeris_radicata,3.1491,1.3333,0.88,3.0,0.0,2.0,Hypochaeris radicata,True,-1
+923,Leontodon_saxatilis,0.041808,0.0138,0.91,0.0,0.0,2.0,Leontodon saxatilis,True,-1
+924,Lotus_pedunculatus,0.14144,0.03714,0.069,1.0,0.0,2.0,Lotus pedunculatus,True,-1
+929,Mentha_aquatica,0.243659,0.11479,0.0093499999999999,2.0,0.0,2.0,Mentha aquatica,True,-1
+931,Myosotis_arvensis,0.130968,0.04579,0.0038,2.0,1.0,0.0,Myosotis arvensis,True,-1
+932,Narthecium_ossifragum,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+939,Persicaria_maculosa,0.048548,0.02115,-1.0,2.0,0.0,1.0,Persicaria maculosa,True,-1
+947,Polygonum_aviculare_aggr.,0.0060999999999999,0.00271,0.07484,0.0,0.0,0.0,Polygonum aviculare agg.,True,-1
+955,Rhynchospora_alba,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,False,-1
+959,Salix_cinerea_subsp._cinerea,0.11559,0.042,0.06096,0.0,0.0,0.0,Salix cinerea subsp. oleifolia,True,-1
+962,Salix_repens,0.1652143,0.04243,0.0865,2.0,0.0,1.0,Salix repens,False,-1
+963,Sanguisorba_minor,0.000456,0.00016,-1.0,1.0,0.0,1.0,Sanguisorba minor,True,-1
+964,Scorzoneroides_autumnalis,0.091824,0.03888,0.0156923076923076,0.0,0.0,0.0,Leontodon autumnalis,True,-1
+969,Sorbus_torminalis,2.902758,0.8,0.611,0.0,0.0,0.0,Sorbus torminalis,True,-1
+973,Succisa_pratensis,0.228623,0.11153,0.9,1.0,0.0,1.0,Succisa pratensis,True,-1
+975,Teucrium_scorodonia,0.208332,0.12598,0.09323,2.0,0.0,2.0,Teucrium scorodonia,True,-1
+982,Ulex_europaeus,0.006625,0.00281,0.323322367212518,1.0,0.0,2.0,Ulex europaeus,True,-1
+983,Ulex_gallii,0.034345,0.01456,0.154294585740545,1.0,0.0,0.0,Ulex gallii,True,-1
+988,Agrostis_capillaris,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+989,Agrostis_stolonifera,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+994,Argyranthemum_frutescens,4.490683,1.90001,2.84999,2.0,0.0,0.0,Argyranthemum frutescens,True,-1
+995,Artemisia_campestris,-1.0,-1.0,0.0,-1.0,-1.0,-1.0,,True,-1
+998,Astilbe_rubra,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+1002,Betula_humilis,0.0,0.0,0.0,0.0,0.0,0.0,Betula humilis,True,-1
+1004,Bromus_hordeaceus,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1005,Bromus_inermis__,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1006,Bromus_tectorum,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1009,Carum_carvi,0.039367,0.02156,0.0346,3.0,0.0,0.0,Carum carvi,True,-1
+1014,Crepis_biennis,2.7325,1.1577,0.885,3.0,2.0,2.0,Crepis biennis,True,-1
+1020,Erica_scoparia,1.156148,0.57227,0.0282,3.0,0.0,0.0,Erica scoparia,True,-1
+1021,Erica_vagans,1.156148,0.57227,0.0282,3.0,0.0,2.0,Erica vagans,True,-1
+1022,Eryngium_campestre,0.006046,0.004,-1.0,2.0,0.0,0.0,Eryngium campestre,True,-1
+1024,Erysimum_diffusum,0.235892,0.11667,0.0715,0.0,0.0,0.0,Erysimum diffusum,True,-1
+1025,Euphorbia_amygdaloides,0.125581,0.027,0.6854,1.0,0.0,0.0,Euphorbia amygdaloides,True,-1
+1031,Euphorbia_helioscopia,0.125581,0.027,0.6854,1.0,0.0,0.0,Euphorbia helioscopia,True,-1
+1033,Euphorbia_peplus,0.125581,0.027,0.6854,0.0,0.0,0.0,Euphorbia peplus,True,-1
+1035,Festuca_arundinacea,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1036,Festuca_ovina,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1037,Festuca_rubra,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1038,Galium_boreale,0.071675,0.0136199999999999,0.0285,0.0,0.0,0.0,Galium boreale,True,-1
+1039,Galium_uliginosum,0.071675,0.0136199999999999,0.0285,0.0,0.0,0.0,Galium uliginosum,True,-1
+1051,Hieracium_murorum,-1.0,-1.0,-1.0,0.0,0.0,0.0,Hieracium murorum,True,-1
+1053,Holcus_lanatus,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1054,Juncus_effusus,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+1055,Lactuca_serriola,4.467029,1.89,0.97,0.0,0.0,0.0,Lactuca serriola,True,-1
+1056,Lathyrus_japonicus,0.948485,0.313,0.258,0.0,0.0,1.0,Lathyrus japonicus,True,-1
+1061,Lolium_perenne,0.0,0.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1068,Mercurialis_perennis,0.0,0.0,0.209913733205153,1.0,0.0,0.0,Mercurialis perennis,True,-1
+1069,Myosotis_scorpioides,0.1309531605994039,0.0457996774363636,-1.0,-1.0,-1.0,-1.0,,True,-1
+1070,Myrica_gale,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+1071,Narcissus_assoanus,-1.0,-1.0,-1.0,0.0,0.0,0.0,Narcissus assoanus,True,-1
+1075,Picea_sitchensis,0.0,0.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+1076,Pimpinella_saxifraga,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+1078,Pinus_pinaster,0.0,0.0,0.0,0.0,0.0,0.0,Pinus pinaster,True,-1
+1079,Poa_pratensis,-1.0,-1.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1080,Poa_trivialis,-1.0,-1.0,0.0,-1.0,-1.0,-1.0,,True,-1
+1082,Pseudotsuga_menziesii,0.0,0.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+1084,Quercus_pubescens,0.0,0.0,0.0,0.0,0.0,0.0,Quercus pubescens,True,-1
+1089,Rosa_arvensis,0.06112,0.022,3.32,1.0,0.0,1.0,Rosa arvensis,True,-1
+1090,Rubus_ulmifolius,12.957687,5.55,1.039,2.0,0.0,0.0,Rubus ulmifolius,True,-1
+1091,Rumex_crispus,0.0,0.0,0.0,0.0,0.0,0.0,Rumex crispus,True,-1
+1092,Rumex_obtusifolius,0.0,0.0,0.0,0.0,0.0,1.0,Rumex obtusifolius,True,-1
+1093,Ruscus_aculeatus,-1.0,-1.0,-1.0,0.0,0.0,0.0,Ruscus aculeatus,True,-1
+1099,Sanguisorba_officinalis,0.000456,0.00016,-1.0,0.0,0.0,1.0,Sanguisorba officinalis,True,-1
+1100,Senecio_vulgaris,0.04725,0.0203,0.6412,2.0,0.0,1.0,Senecio vulgaris,True,-1
+1104,Sonchus_oleraceus,4.468085,1.89,0.97,1.0,0.0,1.0,Sonchus oleraceus,True,-1
+1105,Stellaria_nemorum,0.085116,0.03033,0.013,0.0,0.0,1.0,Stellaria nemorum,True,-1
+1113,Ulex_minor,0.020485,0.00868,-1.0,1.0,0.0,2.0,Ulex minor,True,-1
+1115,Vaccinium_microcarpum,8.597762000000001,2.95337,0.10577,0.0,0.0,3.0,Vaccinium microcarpum,True,-1
+1117,Veronica_spicata,0.0925,0.037,0.028,1.0,2.0,1.0,Veronica spicata,True,-1
+1118,Vicia_angustifolia,0.66,0.175,0.065,0.0,0.0,0.0,Vicia angustifolia,True,-1
+5001,Abelia_x_grandiflora,0.6832893023255799,0.43207999999999996,0.2805600116262171,-1.0,-1.0,-1.0,,False,418
+5002,Acer_spp,0.17034617959999995,0.07144,0.018640574037834312,-1.0,-1.0,-1.0,,False,3
+5003,Aconitum_napellus,2.3149612500009646,1.27722,0.8293298880976602,-1.0,-1.0,-1.0,,False,479
+5004,Aethusa_cynapium,0.112344372,0.06107,0.03965423048975439,-1.0,-1.0,-1.0,,False,353
+5005,Agapanthus_sp,2.1533184536434913,1.16154,0.7542160616189507,-1.0,-1.0,-1.0,,False,384
+5006,Agrostemma_githago,1.2568189089127242,0.4035,0.26200232524342393,-1.0,-1.0,-1.0,,False,641
+5007,Ajuga_reptans,0.36973514289999987,0.15506,0.10068421450370585,-1.0,-1.0,-1.0,,False,3
+5008,Alcea_rosea,4.719414673776522,2.54574,1.65301065542799,-1.0,-1.0,-1.0,,False,384
+5009,Alchemilla_mollis,0.0037417321225879686,0.0012900000000000001,0.0008376282517076006,-1.0,-1.0,-1.0,,False,210
+5010,Alliaria_petiolata,0.050309307159353354,0.01421,0.00775090909090909,-1.0,-1.0,-1.0,,False,611
+5011,Allium_spp,0.41029668411867376,0.2351,0.20003190640787025,-1.0,-1.0,-1.0,,False,872
+5012,Aloysia_citrodora,0.03768644852830188,0.01857,0.012057950879232669,-1.0,-1.0,-1.0,,False,552
+5013,Alstroemeria_spp,5.525989561586658,2.37928,1.544924144746403,-1.0,-1.0,-1.0,,False,150
+5014,Anagallis_arvensis,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,624
+5015,Anemone_blanda,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,19
+5016,Anemone_coronaria,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,234
+5017,Anemone_hupehensis_and_hybrids,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,384
+5018,Antirrhinum_majus,2.696699227623797,1.07917,0.7007312251126289,-1.0,-1.0,-1.0,,False,884
+5019,Aquilegia_sp,4.6908576838363585,2.74229,1.7806353320738264,-1.0,-1.0,-1.0,,False,234
+5020,Arabidopsis_thaliana,0.011885714285714288,0.0041600000000000005,0.0027011887807004797,-1.0,-1.0,-1.0,,False,875
+5021,Argyranthemum_frutescens,0.4598830714285714,0.1671,0.2506478013273614,-1.0,-1.0,-1.0,,False,959
+5022,Armeria_maritima,0.10591567085427137,0.06396,0.04153077750326987,-1.0,-1.0,-1.0,,False,644
+5023,Armeria_pseudoarmeria,0.13997445753254806,0.06396,0.04153077750326987,-1.0,-1.0,-1.0,,False,427
+5024,Aster_spp,1.5363578828731743,0.82874,0.5381209591629124,-1.0,-1.0,-1.0,,False,384
+5025,Astilbe_sp,0.005061004682100256,0.00273,0.0017726551373346893,-1.0,-1.0,-1.0,,False,384
+5026,Astrantia_major,1.6565772282989382,0.90055,0.584748931841302,-1.0,-1.0,-1.0,,False,915
+5027,Aubrieta_spp,0.6078819444446133,0.2501,0.19038640546936625,-1.0,-1.0,-1.0,,False,612
+5028,Begonia_spp,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,644
+5029,Berberis_spp,3.3951244765648863,2.2713400000000004,1.4748360877779394,-1.0,-1.0,-1.0,,False,30
+5030,Bergenia_spp,2.057877583264972,0.8715700000000001,0.565931515768057,-1.0,-1.0,-1.0,,False,196
+5031,Bidens_ferulifolia,2.2274271201227074,1.23579,0.8024283854090974,-1.0,-1.0,-1.0,,False,379
+5032,Brachyglottis_spp,1.9230438824150942,0.9475800000000001,0.6152866501961924,-1.0,-1.0,-1.0,,False,552
+5033,Brachyscome_iberidifolia,2.1669809375094333,1.06778,0.693335422177009,-1.0,-1.0,-1.0,,False,552
+5034,Brassica_spp,0.43564886666666675,0.2801,0.18187571573899142,-1.0,-1.0,-1.0,,False,642
+5035,Brunnera_macrophylla,0.045782145967610904,0.019870000000000002,0.01290207237320157,-1.0,-1.0,-1.0,,False,119
+5036,Buphthalmum_salicifolium,1.9246005634651717,1.06778,0.693335422177009,-1.0,-1.0,-1.0,,False,379
+5037,Calendula_officinalis,1.1088972478278425,0.46952,0.3048707106525214,-1.0,-1.0,-1.0,,False,29
+5038,Calibrachoa_sp,0.9784571428571428,0.34246,0.22236757448045344,-1.0,-1.0,-1.0,,False,289
+5039,Calystegia_sepium,3.3383721653598895,1.80078,1.1692900799302426,-1.0,-1.0,-1.0,,False,384
+5040,Camellia_japonica,13.636906877768665,5.77562,3.7502499869205055,-1.0,-1.0,-1.0,,False,196
+5041,Campanula_portenschlagiana-poscharskyana,0.7105406249999999,0.59835,0.3885231507048394,-1.0,-1.0,-1.0,,False,821
+5042,Ceanothus_sp,7.907577434849997,3.31629,2.153347437872402,-1.0,-1.0,-1.0,,False,3
+5043,Centaurea_cyanus,1.7060180051913356,0.89583,0.3622128519855595,-1.0,-1.0,-1.0,,False,48
+5044,Centranthus_ruber,2.5948,0.90818,0.5897032756866734,-1.0,-1.0,-1.0,,False,190
+5045,Cerastium_fontanum,0.05865843390401374,0.0209,0.013570876326115387,-1.0,-1.0,-1.0,,False,888
+5046,Cerastium_tomentosum,0.13033960145944487,0.046439999999999995,0.030154617061473616,-1.0,-1.0,-1.0,,False,888
+5047,Ceratostigma_plumbaginoides,0.6286757148679244,0.30978,0.2011476587705275,-1.0,-1.0,-1.0,,False,552
+5048,Chaenomeles_japonica-speciosa_and_hybrids,0.574161,0.20146,0.13081285859613426,-1.0,-1.0,-1.0,,False,963
+5049,Chamaemelum_nobile,1.1735529109714284,0.49652999999999997,0.3224089580002906,-1.0,-1.0,-1.0,,False,360
+5050,Chamerion_angustifolium,1.975574045380303,0.70786,0.45963064670832726,-1.0,-1.0,-1.0,,False,900
+5051,Chionodoxa_sp,0.820386264285714,0.29808999999999997,0.1935570585670687,-1.0,-1.0,-1.0,,False,959
+5052,Choisya_ternata,0.7085235898277277,0.30007999999999996,0.19484921377706724,-1.0,-1.0,-1.0,,False,196
+5053,Chrysanthemum_x_grandiflorum,7.425870520148879,3.1441999999999997,2.0416052317977034,-1.0,-1.0,-1.0,,False,29
+5054,Cistus_sp,1.0565142857142857,0.36978,0.6482060942763157,-1.0,-1.0,-1.0,,False,914
+5055,Citrus_sp,0.9582211048999997,0.40186,0.2609374335125708,-1.0,-1.0,-1.0,,False,3
+5056,Clarkia_amoena,0.6534917395047014,0.23415,0.15203926754832145,-1.0,-1.0,-1.0,,False,900
+5057,Clematis_spp_(ornamental),0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,637
+5058,Clinopodium_sp.,0.215870551766894,0.09864,0.0640493416654556,-1.0,-1.0,-1.0,,False,427
+5059,Coreopsis_spp,2.9208002574857144,1.23579,0.8024283854090974,-1.0,-1.0,-1.0,,False,360
+5060,Cornus_alba-sericea,4.192031633793969,2.5314699999999997,2.6714591244239627,-1.0,-1.0,-1.0,,False,644
+5061,Cosmos_atrosanguineus,1.4227902710943394,0.70108,0.45522822845516636,-1.0,-1.0,-1.0,,False,552
+5062,Cosmos_bipinnatus,1.6554347802197804,0.70108,0.45522822845516636,-1.0,-1.0,-1.0,,False,607
+5063,Cotoneaster_spp,0.9649142857142858,0.33772,0.21928977764859758,-1.0,-1.0,-1.0,,False,252
+5064,Crepis_biennis,0.31793016325472917,0.1347,0.1029709769370303,-1.0,-1.0,-1.0,,False,895
+5065,Crocosmia_x_crocosmiiflora,7.710245979153506,4.159050000000001,2.7005719226856564,-1.0,-1.0,-1.0,,False,384
+5066,Cucumis_sativus,0.010529855895358773,0.005679999999999999,0.0036881616044179616,-1.0,-1.0,-1.0,,False,384
+5067,Cucurbita_pepo,0.0309169101758794,0.018670000000000003,0.012122883301845662,-1.0,-1.0,-1.0,,False,644
+5068,Cyclamen_hederifolium,0.04939062500002058,0.02725,0.0176940851620404,-1.0,-1.0,-1.0,,False,479
+5069,Cymbalaria_muralis,0.030611085870058948,0.01225,0.007954221770091556,-1.0,-1.0,-1.0,,False,884
+5070,Dahlia_x_hortensis,20.861739376797587,11.25321,7.3069818747275095,-1.0,-1.0,-1.0,,False,384
+5071,Delphinium_sp,0.13273062616243025,0.060649999999999996,0.03938151431477982,-1.0,-1.0,-1.0,,False,427
+5072,Dianthus_spp,1.8806062307044593,0.67006,0.4350861909606161,-1.0,-1.0,-1.0,,False,274
+5073,Diascia_barberae_and_hybrids,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,884
+5074,Dicentra_formosa,1.9333714285714285,0.67668,0.4393847173375962,-1.0,-1.0,-1.0,,False,190
+5075,Doronicum_spp,2.52370587782628,1.06778,0.693335422177009,-1.0,-1.0,-1.0,,False,148
+5076,Dorotheanthus_bellidiformis,1.6094756688757033,1.07835,0.7001987792472023,-1.0,-1.0,-1.0,,False,733
+5077,Echeveria_sp,0.12200911607547167,0.06012,0.03903737247493096,-1.0,-1.0,-1.0,,False,552
+5078,Echinacea_purpurea,4.768238833584905,2.3495500000000002,1.5256197355035606,-1.0,-1.0,-1.0,,False,552
+5079,Echinops_ritro,41.9395632611943,22.62298,14.689648981252722,-1.0,-1.0,-1.0,,False,384
+5080,Epilobium_spp,0.38121049198781626,0.13659000000000002,0.08869119604708617,-1.0,-1.0,-1.0,,False,900
+5081,Erica_carnea_and_hybrids,0.18577828029031035,0.08063,0.05235501235285568,-1.0,-1.0,-1.0,,False,119
+5082,Erigeron_karvinskianus,1.0076710978867922,0.49652999999999997,0.3224089580002906,-1.0,-1.0,-1.0,,False,552
+5083,Eruca_vesicaria,0.27970833333341105,0.11508,0.07472423194303153,-1.0,-1.0,-1.0,,False,612
+5084,Erysimum_spp,1.337583333333705,0.55032,0.3573361081238192,-1.0,-1.0,-1.0,,False,612
+5085,Escallonia_sp,0.45466562500018953,0.25085,0.16288298212469118,-1.0,-1.0,-1.0,,False,479
+5086,Eschscholzia_californica,0.02948571428571429,0.010320000000000001,0.006701026013660805,-1.0,-1.0,-1.0,,False,190
+5087,Eucomis_bicolor,3.5640380816603767,1.75618,1.1403302194448481,-1.0,-1.0,-1.0,,False,552
+5088,Euonymus_japonica,0.3396260438413373,0.14623,0.09495068158697863,-1.0,-1.0,-1.0,,False,150
+5089,Euphorbia_amygdaloides_and_hybrids,1.5359021414814815,0.33022,0.21464300000000003,-1.0,-1.0,-1.0,,False,1025
+5090,Euphorbia_characias,0.7873980322999997,0.33022,0.21441984595262314,-1.0,-1.0,-1.0,,False,3
+5091,Euphorbia_cyparissias,0.5597191681481481,0.12034,0.078221,-1.0,-1.0,-1.0,,False,93
+5092,Euphorbia_dulcis,0.2869465180999999,0.12034,0.07813967737247493,-1.0,-1.0,-1.0,,False,3
+5093,Euphorbia_helioscopia,0.5597191681481481,0.12034,0.078221,-1.0,-1.0,-1.0,,False,1031
+5094,Euphorbia_peplus,0.004279056296296296,0.00092,0.000598,-1.0,-1.0,-1.0,,False,1033
+5095,Euphorbia_pulcherrima,0.19030511627906938,0.12034,0.07813967737247493,-1.0,-1.0,-1.0,,False,418
+5096,Fallopia_baldschuanica,0.14242554246745195,0.06508,0.04225802063653538,-1.0,-1.0,-1.0,,False,427
+5097,Filipendula_ulmaria,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,98
+5098,Foeniculum_vulgare,0.7671225000003197,0.42324,0.2748199854672286,-1.0,-1.0,-1.0,,False,479
+5099,Forsythia_x_intermedia,0.010990479932838651,0.00477,0.003097276558639732,-1.0,-1.0,-1.0,,False,119
+5100,Francoa_sonchifolia,0.36090604651162717,0.22822,0.148188774887371,-1.0,-1.0,-1.0,,False,418
+5101,Fritillaria_meleagris,2.3930157357142856,0.86951,0.5645939078622293,-1.0,-1.0,-1.0,,False,959
+5102,Fuchsia_sp,23.021440877587956,8.248719999999999,5.356093730562417,-1.0,-1.0,-1.0,,False,900
+5103,Gazania_rigens_and_hybrids,7.431339808819597,3.1441999999999997,2.0416052317977034,-1.0,-1.0,-1.0,,False,148
+5104,Genista_tinctoria,0.09361298638132289,0.033960000000000004,0.022051050719372186,-1.0,-1.0,-1.0,,False,79
+5105,Geranium_dissectum,0.005784961956521739,0.00269,0.0017466821682894926,-1.0,-1.0,-1.0,,False,114
+5106,Geranium_lucidum,0.15090052460472553,0.09779,0.06349741607324516,-1.0,-1.0,-1.0,,False,911
+5107,Geranium_pyrenaicum,0.1770112336956522,0.08231000000000001,0.05344587705275396,-1.0,-1.0,-1.0,,False,114
+5108,Geranium_spp_(ornamental),0.6269264347826087,0.29152,0.18929099840139513,-1.0,-1.0,-1.0,,False,114
+5109,Geum_quellyon,0.36140408770979926,0.12459999999999999,0.08090579857578839,-1.0,-1.0,-1.0,,False,118
+5110,Gladiolus_x_hortulanus,1.8028003673207547,0.8883300000000001,0.5768141897979945,-1.0,-1.0,-1.0,,False,552
+5111,Helianthemum_sp_(ornamental),0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,914
+5112,Helianthus_annuus,13.175519266025043,7.10712,4.614825194012497,-1.0,-1.0,-1.0,,False,384
+5113,Helleborus_spp,13.220657142857142,4.62723,3.004572538875163,-1.0,-1.0,-1.0,,False,19
+5114,Helminthotheca_echioides,0.9205478218867923,0.4536,0.294533468972533,-1.0,-1.0,-1.0,,False,552
+5115,Hemerocallis_spp,3.947933125001646,2.17817,1.414338549629414,-1.0,-1.0,-1.0,,False,479
+5116,Hesperis_matronalis,0.10737560809212575,0.06509000000000001,0.042264513878796685,-1.0,-1.0,-1.0,,False,237
+5117,Heuchera_sp,0.4248027604075887,0.18086000000000002,0.11743677953785787,-1.0,-1.0,-1.0,,False,624
+5118,Hibiscus_syriacus,5.166392001962263,2.54574,1.65301065542799,-1.0,-1.0,-1.0,,False,552
+5119,Hosta_sp,1.7184312500007164,0.9481,0.61562429879378,-1.0,-1.0,-1.0,,False,479
+5120,Houttuynia_cordata,0.008710105393676379,0.00398,0.0025843104199970933,-1.0,-1.0,-1.0,,False,427
+5121,Hyacinthus_orientalis,0.10100364285714285,0.0367,0.023830199098968174,-1.0,-1.0,-1.0,,False,959
+5122,Hydrangea_macrophylla,0.0013162319869198466,0.0007099999999999999,0.0004610202005522452,-1.0,-1.0,-1.0,,False,384
+5123,Hydrangea_petiolaris,0.06960932603773583,0.0343,0.022271820956256353,-1.0,-1.0,-1.0,,False,552
+5124,Hypericum_androsaemum,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,131
+5125,Hypericum_spp_(ornamental),0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,131
+5126,Iberis_sempervirens,0.009098868360277136,0.00257,0.0016687632611539016,-1.0,-1.0,-1.0,,False,611
+5127,Iberis_umbellata,0.004239596140678493,0.00257,0.0016687632611539016,-1.0,-1.0,-1.0,,False,237
+5128,Ilex_aquifolium,0.3898361828499999,0.16349,0.1061580177299811,-1.0,-1.0,-1.0,,False,3
+5129,Impatiens_balsamina,0.10895813953488351,0.0689,0.04473843918035169,-1.0,-1.0,-1.0,,False,418
+5130,Impatiens_neuguinea_hybrid,0.2087879121405751,0.0689,0.04473843918035169,-1.0,-1.0,-1.0,,False,832
+5131,Impatiens_walleriana,0.1998482352941177,0.0689,0.04473843918035169,-1.0,-1.0,-1.0,,False,498
+5132,Inula_hirta,11.662261248452827,5.74658,3.7313936113936923,-1.0,-1.0,-1.0,,False,552
+5133,Iris_spp_(ornamental),7.504938935281864,3.2313400000000003,2.0981873448626653,-1.0,-1.0,-1.0,,False,150
+5134,Ixia_sp,0.4777864848109113,0.21832,0.14176046504868475,-1.0,-1.0,-1.0,,False,427
+5135,Jasminum_nudiflorum,1.525485092172524,0.50341,0.3268763086760645,-1.0,-1.0,-1.0,,False,832
+5136,Jasminum_officinale,3.3182,1.5162200000000001,0.9845183781427118,-1.0,-1.0,-1.0,,False,427
+5137,Kalanchoe_spp,0.13157073775573466,0.06012,0.03903737247493096,-1.0,-1.0,-1.0,,False,427
+5138,Kerria_japonica,0.08868909710833334,0.03058,0.019856334835053044,-1.0,-1.0,-1.0,,False,686
+5139,Knautia_macedonica,2.8323689762264146,1.39565,0.9533555431131019,-1.0,-1.0,-1.0,,False,552
+5140,Laburnum_anagyroides,0.2607711575875484,0.09459999999999999,0.0614260717918907,-1.0,-1.0,-1.0,,False,79
+5141,Lamiastrum_galeobdolon,1.0141655444943944,0.44016000000000005,0.28580655137334693,-1.0,-1.0,-1.0,,False,119
+5142,Lamium_album,1.6363803441661173,1.04399,0.6778879988373782,-1.0,-1.0,-1.0,,False,426
+5143,Lamium_maculatum,1.6363803441661173,1.04399,0.6778879988373782,-1.0,-1.0,-1.0,,False,426
+5144,Lamprocapnos_spectabilis,1.5977197506152585,0.67668,0.4393847173375962,-1.0,-1.0,-1.0,,False,196
+5145,Lapsana_communis,0.1277915934065934,0.054119999999999994,0.03514142711815142,-1.0,-1.0,-1.0,,False,607
+5146,Lathyrus_latifolius,2.8164785673962256,1.3878199999999998,1.1439538658146964,-1.0,-1.0,-1.0,,False,552
+5147,Lathyrus_odoratus,0.014400123992560446,0.00658,0.005423769968051118,-1.0,-1.0,-1.0,,False,427
+5148,Laurentia_sp,0.8993395348837193,0.5687000000000001,0.3692706874000872,-1.0,-1.0,-1.0,,False,418
+5149,Lavandula_stoechas,3.5785543845054764,2.16398,1.4051246388606307,-1.0,-1.0,-1.0,,False,975
+5150,Leontodon_saxatilis,3.802740556521739,1.25521,0.8158865,-1.0,-1.0,-1.0,,False,923
+5151,Lepidium_ruderale,0.0062089477280316465,0.0041600000000000005,0.0027011887807004797,-1.0,-1.0,-1.0,,False,733
+5152,Leucanthemum_x_superbum,6.821101157891697,3.58176,2.0022756347438753,-1.0,-1.0,-1.0,,False,48
+5153,Leucojum_aestivum,0.9167552585499997,0.38447000000000003,0.24964568522017147,-1.0,-1.0,-1.0,,False,3
+5154,Lewisia_cotyledon,0.8721896076999996,0.36578,0.2375098154338032,-1.0,-1.0,-1.0,,False,3
+5155,Ligustrum_ovalifolium,0.1550300104384139,0.06675,0.04334239209417236,-1.0,-1.0,-1.0,,False,150
+5156,Lilium_sp,0.03229875000001346,0.01782,0.011570957709635225,-1.0,-1.0,-1.0,,False,479
+5157,Limnanthes_douglasii,0.5445442440168934,0.23184,0.15053932858596134,-1.0,-1.0,-1.0,,False,624
+5158,Linaria_bipartita_hybrid,0.3655605801509433,0.18012999999999998,0.116962772852783,-1.0,-1.0,-1.0,,False,552
+5159,Linaria_maroccana,0.46187249562037,0.18012999999999998,0.116962772852783,-1.0,-1.0,-1.0,,False,629
+5160,Linaria_purpurea,0.46187249562037,0.18012999999999998,0.116962772852783,-1.0,-1.0,-1.0,,False,629
+5161,Lithodora_diffusa,0.7852439658571398,0.29054,0.1886546606597878,-1.0,-1.0,-1.0,,False,557
+5162,Lobelia_erinus,0.10767062499999998,0.09067,0.05887422758320011,-1.0,-1.0,-1.0,,False,821
+5163,Lobularia_maritima,0.12444946803610332,0.07544,0.04898501961924138,-1.0,-1.0,-1.0,,False,237
+5164,Lonicera_caprifolium-periclymenum_and_hybrids,3.763094305641026,1.72684,1.2444948759139118,-1.0,-1.0,-1.0,,False,160
+5165,Lonicera_japonica,3.763094305641026,1.72684,1.244494875913912,-1.0,-1.0,-1.0,,False,160
+5166,Lonicera_nitida,0.6804786216999998,0.28538,0.20566696838636597,-1.0,-1.0,-1.0,,False,3
+5167,Lunaria_annua,0.2356352886597999,0.09748,0.06329612556314489,-1.0,-1.0,-1.0,,False,886
+5168,Lupinus_sp,0.012404799562196627,0.00583,0.003785560238337451,-1.0,-1.0,-1.0,,False,649
+5169,Lysimachia_ciliata,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,418
+5170,Lysimachia_ephemerum,5.627863274490565,2.77313,1.8006604912076731,-1.0,-1.0,-1.0,,False,552
+5171,Lysimachia_nummularia,0.013013750000005424,0.00718,0.004662147943612846,-1.0,-1.0,-1.0,,False,479
+5172,Lysimachia_punctata,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,644
+5173,Lysimachia_vulgaris,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,479
+5174,Malva_spp,0.8952987405778894,0.54065,0.4172600032743943,-1.0,-1.0,-1.0,,False,644
+5175,Matricaria_chamomilla,0.1996692041142857,0.08448,0.054854910623455884,-1.0,-1.0,-1.0,,False,360
+5176,Matthiola_incana,0.5345991733333334,0.34372,0.22318572300537712,-1.0,-1.0,-1.0,,False,642
+5177,Meconopsis_cambrica,0.009255573420836752,0.00392,0.0025453509664292977,-1.0,-1.0,-1.0,,False,196
+5178,Melissa_officinalis,0.18946697674418567,0.11981,0.07779553553262607,-1.0,-1.0,-1.0,,False,418
+5179,Mentha_spp,0.03572420045300112,0.016829999999999998,0.010928126725766601,-1.0,-1.0,-1.0,,False,929
+5180,Mimulus_spp,1.136233530213535,0.4547,0.29524772562127594,-1.0,-1.0,-1.0,,False,884
+5181,Muscari_armeniacum,0.3747592371228945,0.16265000000000002,0.10561258538003197,-1.0,-1.0,-1.0,,False,119
+5182,Muscari_neglectum,0.3878332322499999,0.16265000000000002,0.10561258538003197,-1.0,-1.0,-1.0,,False,3
+5183,Myosotis_spp,0.06592732911115966,0.02305,0.014966923412294724,-1.0,-1.0,-1.0,,False,931
+5184,Myrrhis_odorata,0.5631428571428572,0.1971,0.1279818049702078,-1.0,-1.0,-1.0,,False,894
+5185,Narcissus_spp,2.110126065428154,0.9158200000000001,0.5946641127743061,-1.0,-1.0,-1.0,,False,119
+5186,Nectaroscordum_siculum,1.657337921246924,0.7019299999999999,0.45578015404737676,-1.0,-1.0,-1.0,,False,196
+5187,Nemesia_x_hybrida,0.1358106250000566,0.07493000000000001,0.04865386426391513,-1.0,-1.0,-1.0,,False,479
+5188,Nepeta_cataria,0.490894929747502,0.32889999999999997,0.21356273797413164,-1.0,-1.0,-1.0,,False,733
+5189,Nicotiana_alata-forgetiana_and_hybrids,13.098697674418577,8.283,5.3783525650341515,-1.0,-1.0,-1.0,,False,418
+5190,Nigella_damascena,0.4110496463904074,0.2403,0.15603261153902048,-1.0,-1.0,-1.0,,False,637
+5191,Ocimum_basilicum,0.2743404651162785,0.17348,0.11264476674901902,-1.0,-1.0,-1.0,,False,418
+5192,Osteospermum_barberiae_and_hybrids,3.0695424583764064,1.2996800000000002,0.8439137102165383,-1.0,-1.0,-1.0,,False,29
+5193,Oxalis_spp,0.1588857142857143,0.05561,0.036108920215085015,-1.0,-1.0,-1.0,,False,190
+5194,Pachysandra_terminalis ,0.0018598826999999994,0.00078,0.0005064728963813398,-1.0,-1.0,-1.0,,False,3
+5195,Papaver_rhoeas,0.0112,0.00392,0.0025453509664292977,-1.0,-1.0,-1.0,,False,190
+5196,Parahebe_catarractae,0.04812442653440793,0.02199,0.014278639732597005,-1.0,-1.0,-1.0,,False,427
+5197,Passiflora_caerulea,5.166392001962263,2.54574,1.65301065542799,-1.0,-1.0,-1.0,,False,552
+5198,Pelargonium_spp,0.013100986336988647,0.008490000000000001,0.0055127626798430465,-1.0,-1.0,-1.0,,False,911
+5199,Penstemon_spp,6.9108087500028805,3.81286,2.4757823688417377,-1.0,-1.0,-1.0,,False,479
+5200,Pentaglottis_sempervirens,1.54295691810439,0.53946,0.35028444702804823,-1.0,-1.0,-1.0,,False,931
+5201,Pericallis_hybrida,3.234909147826087,1.06778,0.693335422177009,-1.0,-1.0,-1.0,,False,628
+5202,Persicaria_affinis,0.054119337648660455,0.03626,0.023544496439471,-1.0,-1.0,-1.0,,False,733
+5203,Persicaria_bistorta,21.39660103429144,14.33574,9.30854328149978,-1.0,-1.0,-1.0,,False,733
+5204,Persicaria_maculosa,0.05670073800737914,0.02519,0.016356477256212757,-1.0,-1.0,-1.0,,False,947
+5205,Petroselinum_crispum,0.11703683035714285,0.06991,0.04539425664874291,-1.0,-1.0,-1.0,,False,431
+5206,Petunia_x_hybrida,0.1938,0.06783,0.04404366225839267,-1.0,-1.0,-1.0,,False,289
+5207,Phaseolus_coccineus,0.15268571428571429,0.053439999999999994,0.034699886644383074,-1.0,-1.0,-1.0,,False,622
+5208,Philadelphus_spp,7.209455697124601,2.37912,1.0731055720206397,-1.0,-1.0,-1.0,,False,832
+5209,Phlox_bifida,0.32237966799999984,0.1352,0.08778863537276557,-1.0,-1.0,-1.0,,False,3
+5210,Phlox_paniculata,0.2506402318754412,0.1352,0.08778863537276557,-1.0,-1.0,-1.0,,False,384
+5211,Phlox_subulata,0.38628571428571423,0.1352,0.08778863537276557,-1.0,-1.0,-1.0,,False,190
+5212,Phygelius_aequalis,0.36393187500015167,0.20079,0.13037781136462723,-1.0,-1.0,-1.0,,False,479
+5213,Pieris_spp,2.741703903199344,1.16119,0.753988798139805,-1.0,-1.0,-1.0,,False,196
+5214,Pilosella_aurantiaca,0.8768380449142857,0.37099,0.2671425576519916,-1.0,-1.0,-1.0,,False,360
+5215,Pisum_sativum,0.06121213099041534,0.0202,0.013116349367824442,-1.0,-1.0,-1.0,,False,832
+5216,Plantago_lanceolata,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,681
+5217,Polygonatum_multiflorum-odoratum_and_hybrids,8.144485714285715,2.8505700000000003,1.8509441592791744,-1.0,-1.0,-1.0,,False,713
+5218,Potentilla_recta,0.08948250851305337,0.030850000000000002,0.020031652376108124,-1.0,-1.0,-1.0,,False,210
+5219,Pratia_pedunculata,1.244582145071296,0.5687000000000001,0.3692706874000872,-1.0,-1.0,-1.0,,False,427
+5220,Primula_auricula,0.43671002857142854,0.15868000000000002,0.10303476820229618,-1.0,-1.0,-1.0,,False,959
+5221,Primula_denticulata,0.23683553497213022,0.15868000000000002,0.10303476820229618,-1.0,-1.0,-1.0,,False,733
+5222,Primula_florindae,0.34726621202727836,0.15868000000000002,0.10303476820229618,-1.0,-1.0,-1.0,,False,427
+5223,Primula_japonica,0.34726621202727836,0.15868000000000002,0.10303476820229618,-1.0,-1.0,-1.0,,False,427
+5224,Primula_veris,0.36561202426474576,0.15868000000000002,0.10303476820229618,-1.0,-1.0,-1.0,,False,119
+5225,Primula_vulgaris_and_hybrids,0.29405551497060156,0.17191,0.11162532771399505,-1.0,-1.0,-1.0,,False,235
+5226,Prunus_spp,0.9133679869600652,0.32536000000000004,0.15089159420289858,-1.0,-1.0,-1.0,,False,708
+5227,Pseudofumaria_lutea,1.2387142857142857,0.43355,0.2815145182386281,-1.0,-1.0,-1.0,,False,190
+5228,Pulmonaria_spp,3.9169322785714282,1.42323,0.9241377183548902,-1.0,-1.0,-1.0,,False,959
+5229,Pyracantha_sp,0.2643758914728682,0.09943,0.06456230780409823,-1.0,-1.0,-1.0,,False,639
+5230,Pyrus_spp,0.10359131782945737,0.03896,0.025297671850021797,-1.0,-1.0,-1.0,,False,639
+5231,Raphanus_sativus,0.1852884974789916,0.11231999999999999,0.07293209707891293,-1.0,-1.0,-1.0,,False,237
+5232,Rhododendron_sp,2.9675918392124694,1.2568599999999999,0.8161096468536548,-1.0,-1.0,-1.0,,False,196
+5233,Ribes_rubrum,1.4312989608999995,0.60026,0.38976335997674755,-1.0,-1.0,-1.0,,False,3
+5234,Romneya_coulteri,0.07265464854999998,0.03047,0.019784909170178753,-1.0,-1.0,-1.0,,False,3
+5235,Rosa_spp,0.01905672871736663,0.00657,0.004266060165673594,-1.0,-1.0,-1.0,,False,210
+5236,Rosmarinus_officinalis,0.5001892230499999,0.20977,0.13620874291527393,-1.0,-1.0,-1.0,,False,3
+5237,Rudbeckia_fulgida,0.7135572093023241,0.45122,0.29298807731434384,-1.0,-1.0,-1.0,,False,418
+5238,Rudbeckia_hirta,0.7135572093023241,0.45122,0.29298807731434384,-1.0,-1.0,-1.0,,False,418
+5239,Sagina_spp,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,274
+5240,Salvia_nemorosa,0.10828369074456264,0.06548000000000001,0.042517750326987354,-1.0,-1.0,-1.0,,False,975
+5241,Salvia_officinalis,4.774342230215827,2.13387,1.3855734864118585,-1.0,-1.0,-1.0,,False,525
+5242,Sambucus_nigra,5.915457142857143,2.07041,1.3443673710216537,-1.0,-1.0,-1.0,,False,272
+5243,Santolina_chamaecyparissus,1.2243326619622639,0.60329,0.3917308123819212,-1.0,-1.0,-1.0,,False,552
+5244,Saxifraga_spp,0.27897690463918245,0.11541,0.0749385089376544,-1.0,-1.0,-1.0,,False,886
+5245,Scilla_siberica,0.6523606323620582,0.29808999999999997,0.1935570585670687,-1.0,-1.0,-1.0,,False,427
+5246,Scorzoneroides_autumnalis,0.9561405768644791,0.51576,0.2081652421652421,-1.0,-1.0,-1.0,,False,384
+5247,Sedum_spp,0.17281569833896918,0.09322,0.06053000435983141,-1.0,-1.0,-1.0,,False,384
+5248,Sempervivum_sp,0.30765375000012823,0.16974,0.11021629414329312,-1.0,-1.0,-1.0,,False,479
+5249,Senecio_cineraria,2.415296744186042,1.52732,0.6755453846153847,-1.0,-1.0,-1.0,,False,418
+5250,Senecio_vulgaris,0.018222585,0.00771,0.0034101923076923077,-1.0,-1.0,-1.0,,False,283
+5251,Sherardia_arvensis,0.004946849653045489,0.00094,0.0006103647725621275,-1.0,-1.0,-1.0,,False,909
+5252,Silene_coronaria,0.30353656176838906,0.09745000000000001,0.08475783664459162,-1.0,-1.0,-1.0,,False,641
+5253,Sinapis_spp,0.058931580000000004,0.03789,0.070938921,-1.0,-1.0,-1.0,,False,642
+5254,Sisyrinchium_striatum,0.0047569100998890125,0.00164,0.0010648917308530735,-1.0,-1.0,-1.0,,False,498
+5255,Skimmia_japonica,0.7745869064615719,0.33618000000000003,0.21828981834035752,-1.0,-1.0,-1.0,,False,119
+5256,Solanum_crispum,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,289
+5257,Solanum_jasminoides,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,832
+5258,Solanum_lycopersicum,0.07797142857142857,0.02729,0.017720058131085594,-1.0,-1.0,-1.0,,False,289
+5259,Solanum_tuberosum,0.07797142857142857,0.02729,0.017720058131085594,-1.0,-1.0,-1.0,,False,289
+5260,Solidago_gigantea,2.1000707486037733,1.03481,0.2822209090909091,-1.0,-1.0,-1.0,,False,552
+5261,Sonchus_asper,0.8221331130434782,0.27137,0.09908575657894737,-1.0,-1.0,-1.0,,False,628
+5262,Spiraea_spp,2.1096069720422452,0.72733,0.47227298939107687,-1.0,-1.0,-1.0,,False,857
+5263,Stachys_officinalis,0.5151879981155779,0.31111,0.2020112599912803,-1.0,-1.0,-1.0,,False,644
+5264,Stachys_sylvatica_and_hybrids,0.5151879981155779,0.31111,0.2020112599912803,-1.0,-1.0,-1.0,,False,644
+5265,Streptocarpus_sp,1.244582145071296,0.5687000000000001,0.3692706874000872,-1.0,-1.0,-1.0,,False,427
+5266,Sutera_cordata,0.4074885298867924,0.20079,0.13037781136462723,-1.0,-1.0,-1.0,,False,552
+5267,Symphoricarpos_spp,3.15842641298524,1.23402,0.8012790815288474,-1.0,-1.0,-1.0,,False,294
+5268,Symphytum_spp,4.62585449802239,1.96946,1.278818090393838,-1.0,-1.0,-1.0,,False,624
+5269,Tagetes_erecta,2.898262335164836,1.2274200000000002,0.7969935416363901,-1.0,-1.0,-1.0,,False,607
+5270,Tagetes_patula,2.8988811124741236,1.2274200000000002,0.7969935416363901,-1.0,-1.0,-1.0,,False,29
+5271,Tanacetum_parthenium,0.13645161739130435,0.04504,0.029245563144891726,-1.0,-1.0,-1.0,,False,628
+5272,Thalictrum_aquilegifolium,0.021388033880455168,0.01433,0.009304816160441796,-1.0,-1.0,-1.0,,False,733
+5273,Thalictrum_speciosissimum,0.03136075635461873,0.01433,0.009304816160441796,-1.0,-1.0,-1.0,,False,427
+5274,Tiarella_spp,0.08973123495414966,0.06012,0.03903737247493096,-1.0,-1.0,-1.0,,False,733
+5275,Tropaeolum_majus,1.9564094905778895,1.18143,0.7671311204766749,-1.0,-1.0,-1.0,,False,644
+5276,Tulipa_sp,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,119
+5277,Valerianella_spp,0.21560720640569395,0.09145,0.05938070047958145,-1.0,-1.0,-1.0,,False,982
+5278,Verbascum_phoeniceum_and_hybrids,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,884
+5279,Verbena_bonariensis,0.03442595492549515,0.01857,0.012057950879232669,-1.0,-1.0,-1.0,,False,384
+5280,Verbena_x_hybrida,0.018696394851511696,0.00796,0.005168620839994187,-1.0,-1.0,-1.0,,False,624
+5281,Veronica_agrestis-polita-persica,0.07016810540663307,0.028079999999999997,0.02123121951219512,-1.0,-1.0,-1.0,,False,884
+5282,Veronica_arvensis,0.007071785552021781,0.00283,0.0029715,-1.0,-1.0,-1.0,,False,884
+5283,Veronica_filiformis,0.0646986743216162,0.028079999999999997,0.02123121951219512,-1.0,-1.0,-1.0,,False,119
+5284,Veronica_hederifolia,0.006520557276715594,0.00283,0.0021416216216216216,-1.0,-1.0,-1.0,,False,119
+5285,Veronica_longifolia,0.6174545567265964,0.28214,0.21332536585365855,-1.0,-1.0,-1.0,,False,427
+5286,Veronica_serpyllifolia,0.007071785552021781,0.00283,0.002139756097560976,-1.0,-1.0,-1.0,,False,884
+5287,Veronica_sp_(subgenus_PseudoVeronica),3.6523398455247476,1.4616,1.1051121951219511,-1.0,-1.0,-1.0,,False,884
+5288,Veronica_spicata,0.7589040079245282,0.37395,0.2829891891891892,-1.0,-1.0,-1.0,,False,552
+5289,Viburnum_grandiflorum_and_hybrids,0.02725156367284753,0.0147,0.009545066124109866,-1.0,-1.0,-1.0,,False,384
+5290,Viburnum_opulus,0.04882857142857143,0.01709,0.011096951024560384,-1.0,-1.0,-1.0,,False,588
+5291,Viburnum_plicatum,0.04882857142857143,0.01709,0.011096951024560384,-1.0,-1.0,-1.0,,False,588
+5292,Viburnum_tinus,0.12277497230769233,0.05634,0.03658292690015986,-1.0,-1.0,-1.0,,False,160
+5293,Vinca_major,1.2746253268603427,0.854,0.5545228891149542,-1.0,-1.0,-1.0,,False,733
+5294,Vinca_minor,1.0205271753499996,0.42799,0.27790427554134567,-1.0,-1.0,-1.0,,False,3
+5295,Viola_spp,0.48284155762243863,0.11343,0.07365284696991715,-1.0,-1.0,-1.0,,False,777
+5296,Weigela_spp,2.3641264502564105,1.08487,0.7044323732015695,-1.0,-1.0,-1.0,,False,160
+5297,Wisteria_spp,0.8554176070038902,0.31032,0.20149829385263768,-1.0,-1.0,-1.0,,False,79
+5298,Zantedeschia_aethiopica,0.10964165867817421,0.07346,0.04769935765150413,-1.0,-1.0,-1.0,,False,733
+5299,Cirsium_vulgare,22.212464752150986,12.02429,7.807662799011771,-1.0,-1.0,-1.0,,False,893
+5300,Claytonia_sibirica,0.08973123495414966,0.06012,0.03903737247493096,-1.0,-1.0,-1.0,,False,733
+5301,Clematis_vitalba,0.30386601713207545,0.14973,0.09722331637843336,-1.0,-1.0,-1.0,,False,552
+5302,Conopodium_majus,0.19974285714285714,0.06991,0.04539425664874291,-1.0,-1.0,-1.0,,False,894
+5303,Leontodon_hispidus,3.802740556521739,1.25521,0.8158865,-1.0,-1.0,-1.0,,False,628
+5304,Matricaria_discoidea,0.14840542582417585,0.06285,0.040810027612265654,-1.0,-1.0,-1.0,,False,607
+5305,Medicago_arabica,0.06021308173584905,0.029670000000000002,0.007832067785562979,-1.0,-1.0,-1.0,,False,552
+5306,Plantago_major,0.0,0.0,0.0,-1.0,-1.0,-1.0,,False,853
+5307,Polygonum_aviculare,0.006865313653136418,0.0030499999999999998,0.0019804388896962647,-1.0,-1.0,-1.0,,False,947
+5308,Sisymbrium_officinale,0.003447757031671419,0.00231,0.0014999389623601219,-1.0,-1.0,-1.0,,False,733
+5309,Tilia_spp,0.10710354603798299,0.045200000000000004,0.009379940003124983,-1.0,-1.0,-1.0,,False,451
+5310,Trifolium_arvense,0.27275491018867926,0.13440000000000002,0.041724460687741854,-1.0,-1.0,-1.0,,False,552
+5311,Tripleurospermum_inodorum,3.343053585164835,1.4157899999999999,0.9193067461124835,-1.0,-1.0,-1.0,,False,607
+5312,Vicia_hirsuta,0.09554717250495706,0.026760000000000003,0.0054128950695322385,-1.0,-1.0,-1.0,,False,651
+5313,Vicia_sylvatica,1.1701714285714286,0.40956,0.16598369590534306,-1.0,-1.0,-1.0,,False,622
+991,Angelica_archangelica,0.449843,0.2,0.0507,-1.0,-1.0,-1.0,,True,-1
+135,Iris_pseudacorus,16.133652,3.38,16.66,-1.0,-1.0,-1.0,,True,-1
+455,Mentha_arvensis,0.1854,0.06933,0.009349999999999999,-1.0,-1.0,-1.0,,True,-1
+314,Tussilago_farfara,14.91,6.5,1.95,-1.0,-1.0,-1.0,,True,-1
+950,Ranunculus_flammula,0.045368000000000006,0.02652,0.4633,-1.0,-1.0,-1.0,,True,-1
+1000,Atriplex_prostrata,0.0,0.0,-1.0,-1.0,-1.0,-1.0,,True,-1
+287,Solanum_dulcamara,0.0,0.0,0.07,-1.0,-1.0,-1.0,,True,-1
+277,Scabiosa_columbaria,15.749559,8.93,6.3,-1.0,-1.0,-1.0,,True,-1
+58,Clematis_vitalba,0.988536574468085,0.52252837793975,-1.0,-1.0,-1.0,-1.0,,True,-1
+985,Veronica_arvensis,0.05,0.02,0.021,-1.0,-1.0,-1.0,,True,-1
+523,Salix_purpurea,1.1559000000000001,0.042,0.05,-1.0,-1.0,-1.0,,True,-1

@@ -1,0 +1,10 @@
+DK_ID300, species with >= 30 iNaturalist flowering records: 74
+model start - iNat p10: median -5.8 d (IQR -12.9 to +1.5)
+model end - iNat p90:   median +12.5 d (IQR +2.0 to +23.8)
+|start - p10| > 21 d: 14; |end - p90| > 21 d: 22
+end > 21 d later than p90: 21; earlier: 1; start > 21 d earlier than p10: 12; later: 2
+off by > 21 d: Bellis_perennis (start -14, end +42); Borago_officinalis (start -35, end +7); Centaurea_jacea (start +2, end +23); Dactylis_glomerata (start +2, end +27); Filipendula_ulmaria (start -12, end +44); Geranium_molle (start -19, end +46); Glechoma_hederacea (start -27, end +10); Hedera_helix (start +3, end +31); Lamium_album (start +11, end +116); Leucanthemum_vulgare (start +2, end +23); Lonicera_periclymenum (start -22, end +5); Medicago_lupulina (start +14, end +26); Medicago_sativa (start -23, end -10); Papaver_rhoeas (start -32, end +34); Saponaria_officinalis (start -26, end +16); Senecio_jacobaea (start -31, end -3); Silene_dioica (start -26, end +16); Trifolium_pratense (start -3, end +25); Trifolium_repens (start -2, end +61); Veronica_chamaedrys (start +6, end +24); Cirsium_oleraceum (start +22, end +18); Lamium_purpureum (start -10, end +25); Symphytum_officinale (start +15, end +43); Achillea_millefolium (start -21, end -2); Cirsium_arvense (start -8, end +32); Convolvulus_arvensis (start -11, end +32); Daucus_carota (start -23, end +26); Linaria_vulgaris (start -5, end +30); Argentina_anserina (start -6, end +30); Prunus_divaricata (start +28, end +21); Thymus_serpyllum (start -3, end -25); Vicia_cracca (start -10, end +28); Geum_rivale (start -24, end +2); Erica_tetralix (start -24, end +18)
+Trifolium_pratense: model 155-295, iNat p10-p90 158-270
+Trifolium_repens: model 156-296, iNat p10-p90 158-235
+Taraxacum_officinale: model 109-146, iNat p10-p90 109-144
+national (653 landscapes, 488 species with windows everywhere): mean start relative to the national mean -4.1 to +7.9 d; r with latitude 0.56 (land >= 50 km2: 0.56); Bornholm (lon > 14.5, n=13) +7.6 d

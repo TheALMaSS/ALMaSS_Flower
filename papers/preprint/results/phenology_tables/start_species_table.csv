@@ -1,0 +1,248 @@
+species_id,species,tier,n_start,MAE_start_days,RELIABILITY_start,n,mae_elastic_net,mae_lstm_mb64,mae_climate,mae_thermal,rmse_elastic_net,rmse_lstm_mb64,rmse_climate,rmse_thermal,r2_elastic_net,r2_lstm_mb64,r2_climate,r2_thermal,thermal_never_reached,modelled,start_source,frc_SGDD,frc_Tbase_start,survey_date_only,survey_date_partial,best_mae,best_rmse,best_r2
+3,Acer campestre,Tier 1,29,21.625,unreliable_poor_fit,29.0,9.034,11.326,9.261,42.276,15.413,17.273,15.489,56.814,-0.015,-0.201,-0.026,-12.798,0.0,True,elastic_net,990.0,-10.0,False,False,elastic_net,elastic_net,elastic_net
+5,Acer platanoides,Tier 1,124596,8.921703881593514,unreliable_unstable_selection,120813.0,8.484,7.397,8.919,10.285,11.368,10.527,11.716,16.243,0.411,0.495,0.375,-0.202,0.0,True,lstm_mb64,1037.9,-7.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+6,Acer pseudoplatanus,Tier 3,1170,10.347322720694644,reliable,1122.0,10.349,10.555,11.203,16.696,14.868,15.056,15.675,22.925,0.391,0.376,0.323,-0.448,0.0,True,elastic_net,43.1,10.0,False,False,elastic_net,elastic_net,elastic_net
+607,Achillea millefolium,Tier 1,89,7.746835443037975,unreliable_poor_fit,89.0,9.812,9.738,8.498,9.933,12.448,12.431,11.225,15.071,-0.04,-0.037,0.154,-0.525,0.0,True,climate,404.9,7.0,False,False,climate,climate,climate
+345,Aegopodium podagraria,Tier 1,137,4.222222222222222,reliable,137.0,4.006,5.546,5.273,3.912,6.249,7.66,6.504,5.699,0.764,0.646,0.745,0.804,0.0,True,thermal,438.7,5.0,False,False,thermal,thermal,thermal
+8,Aesculus hippocastanum,Tier 1,196378,6.186529601757579,reliable,191294.0,5.771,4.911,7.333,8.461,8.057,7.226,9.626,17.378,0.512,0.606,0.303,-1.271,24.0,True,lstm_mb64,109.6,7.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+871,Agrimonia eupatoria,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+872,Allium cepa,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+11,Alnus glutinosa,Tier 1,120938,12.00636082234429,reliable,111385.0,12.48,11.047,15.116,14.579,16.414,15.262,19.2,20.331,0.41,0.49,0.193,0.095,0.0,True,lstm_mb64,377.7,-4.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+12,Alnus incana,Tier 1,1106,11.05986394557823,reliable,1091.0,9.987,8.99,13.096,15.789,14.222,13.545,17.632,23.254,0.615,0.652,0.408,-0.029,0.0,True,lstm_mb64,35.3,2.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+19,Anemone nemorosa,Tier 1,165704,9.848401459993502,reliable,160789.0,8.328,7.422,9.68,13.851,11.183,10.406,12.601,20.049,0.39,0.47,0.225,-0.961,0.0,True,lstm_mb64,987.6,-9.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+353,Anethum graveolens,Tier 3,2,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),958.3,5.0,False,False,,,
+354,Angelica sylvestris,Tier 2,41,6.55,reliable,41.0,6.058,5.907,6.346,7.0,8.243,8.537,8.617,9.254,0.331,0.282,0.268,0.156,0.0,True,elastic_net,400.2,7.0,False,False,lstm_mb64,elastic_net,elastic_net
+355,Anthriscus sylvestris,Tier 1,70,4.279411764705882,unreliable_unstable_selection,70.0,4.998,6.16,5.118,5.029,8.694,9.823,6.118,8.083,0.119,-0.125,0.564,0.238,0.0,True,climate,390.1,4.0,False,False,elastic_net,climate,climate
+754,Anthyllis vulneraria,Tier 1,54,2.888888888888889,reliable,54.0,2.223,4.818,4.148,2.13,2.868,6.154,5.125,2.718,0.802,0.087,0.367,0.822,0.0,True,thermal,386.4,5.0,False,False,thermal,thermal,thermal
+20,Aquilegia vulgaris,Tier 3,2,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),256.4,5.0,False,False,,,
+875,Arabidopsis thaliana,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),62.2,5.0,True,False,,,
+360,Arctium tomentosum,Tier 2,10,6.333333333333333,unreliable_poor_fit,10.0,1.437,3.867,3.014,6.3,3.113,4.625,3.552,7.88,0.361,-0.411,0.168,-3.096,0.0,True,elastic_net,776.4,5.0,False,False,elastic_net,elastic_net,elastic_net
+24,Artemisia vulgaris,Tier 3,39959,12.366586069729353,unreliable_poor_fit,38351.0,11.223,10.88,11.129,14.829,14.617,14.617,14.5,26.902,0.041,0.045,0.056,-2.254,45.0,True,climate,789.1,7.0,False,False,lstm_mb64,climate,climate
+881,Atriplex patula,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+609,Ballota nigra,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),784.7,5.0,False,False,,,
+29,Bellis perennis,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),170.6,5.0,False,False,,,
+30,Berberis vulgaris,Tier 2,116,,unreliable_no_valid_fit,28.0,7.521,8.322,8.374,11.821,9.671,10.403,10.905,27.444,0.682,0.642,0.596,-1.56,0.0,True,elastic_net,201.2,5.0,False,False,elastic_net,elastic_net,elastic_net
+610,Berteroa incana,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),255.1,5.0,False,False,,,
+32,Betula pendula,Tier 1,57285,8.166296544956877,reliable,56156.0,7.271,6.608,8.152,10.919,10.252,9.74,11.027,18.774,0.34,0.403,0.236,-1.215,4.0,True,lstm_mb64,25.1,9.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+33,Betula pubescens,Tier 3,704,9.440643863179076,reliable,625.0,8.983,8.5,9.351,16.002,12.026,11.642,12.079,29.156,0.486,0.517,0.481,-2.023,0.0,True,lstm_mb64,46.0,8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+34,Borago officinalis,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),654.4,5.0,False,False,,,
+884,Buddleja davidii,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+611,Bunias orientalis,Tier 1,59,2.456140350877193,reliable,59.0,2.795,5.438,4.483,2.525,3.512,7.325,5.33,3.352,0.786,0.07,0.508,0.805,0.0,True,thermal,379.3,3.0,False,False,thermal,thermal,thermal
+39,Calluna vulgaris,Tier 1,122106,12.779799125085672,unreliable_poor_fit,117662.0,9.57,9.445,9.59,15.557,13.536,13.457,13.536,26.27,0.03,0.042,0.03,-2.708,1380.0,True,lstm_mb64,3667.6,-8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+40,Caltha palustris,Tier 1,607,6.449131513647643,reliable,519.0,6.093,6.663,7.478,9.549,8.596,8.573,10.546,20.331,0.773,0.765,0.659,-0.268,0.0,True,lstm_mb64,36.7,6.0,False,False,elastic_net,lstm_mb64,elastic_net
+374,Campanula persicifolia,Tier 1,58,2.203703703703704,reliable,58.0,3.193,6.161,3.908,2.741,5.087,7.988,5.828,4.911,0.574,-0.051,0.44,0.603,0.0,True,thermal,455.4,6.0,False,False,thermal,thermal,thermal
+821,Campanula rotundifolia,Tier 3,22,4.095238095238095,reliable,22.0,3.858,5.557,10.486,4.545,4.838,6.873,26.014,6.216,0.356,-0.299,-17.614,-0.063,0.0,True,elastic_net,306.6,6.0,False,False,elastic_net,elastic_net,elastic_net
+612,Capsella bursa-pastoris,Tier 3,10,6.5,unreliable_poor_fit,10.0,12.441,16.672,13.054,13.1,15.504,18.523,15.642,15.534,-0.355,-0.934,-0.379,-0.36,0.0,True,elastic_net,29.6,10.0,False,False,elastic_net,elastic_net,elastic_net
+886,Cardamine hirsuta/flexuosa,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),62.2,5.0,True,False,,,
+42,Cardamine pratensis,Tier 3,9,9.4,low_confidence,9.0,12.201,22.124,11.402,10.556,14.301,25.541,14.373,13.412,0.453,-0.743,0.448,0.519,0.0,True,thermal,57.0,10.0,False,False,thermal,thermal,thermal
+43,Carpinus betulus,Tier 1,252,12.174496644295305,unreliable_poor_fit,183.0,8.311,7.562,7.835,30.866,10.546,9.813,9.919,44.532,0.157,0.093,0.254,-14.039,0.0,True,lstm_mb64,896.2,-10.0,False,False,lstm_mb64,lstm_mb64,climate
+44,Castanea sativa,Tier 1,1180,18.64609450337512,unreliable_poor_fit,1161.0,10.784,10.724,10.746,20.906,14.936,15.433,15.01,25.993,0.114,0.055,0.106,-1.682,1.0,True,elastic_net,136.0,10.0,False,False,lstm_mb64,elastic_net,elastic_net
+47,Centaurea cyanus (= Cyanus segetum),Tier 2,10,7.9,unreliable_poor_fit,10.0,7.347,4.206,4.253,7.0,7.961,4.978,4.769,9.077,-0.944,0.24,0.302,-1.528,0.0,True,climate,529.3,6.0,False,False,lstm_mb64,climate,climate
+48,Centaurea jacea,Tier 2,31,10.25,reliable,31.0,9.31,11.831,9.921,12.645,11.786,14.398,13.178,17.98,0.35,0.03,0.187,-0.513,0.0,True,elastic_net,2041.1,-7.0,False,False,elastic_net,elastic_net,elastic_net
+49,Centaurea montana,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),241.9,5.0,False,False,,,
+887,Centaurea nigra,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+379,Centaurea scabiosa,Tier 1,65,3.180327868852459,reliable,65.0,4.56,6.458,4.722,3.723,5.923,7.924,6.189,5.572,0.49,0.086,0.443,0.548,0.0,True,thermal,558.2,6.0,False,False,thermal,thermal,thermal
+380,Centaurea stoebe,Tier 3,2,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),626.9,5.0,False,False,,,
+888,Cerastium fontanum aggr.,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),62.2,5.0,True,False,,,
+51,Chelidonium majus,Tier 1,76,5.434782608695652,reliable,74.0,5.611,7.007,6.657,5.527,7.604,9.741,8.639,7.335,0.495,0.171,0.348,0.53,0.0,True,thermal,44.1,10.0,False,False,thermal,thermal,thermal
+618,Cichorium intybus,Tier 1,66,6.15625,reliable,58.0,6.561,8.048,7.404,5.948,7.929,9.824,8.528,7.181,0.475,0.194,0.393,0.57,0.0,True,thermal,475.1,7.0,False,False,thermal,thermal,thermal
+891,Circaea lutetiana,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+892,Cirsium acaulon,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+619,Cirsium arvense,Tier 2,20,2.8125,reliable,20.0,8.969,9.952,8.903,5.55,12.737,12.906,12.103,9.801,0.656,0.647,0.69,0.796,0.0,True,thermal,687.7,4.0,False,False,thermal,thermal,thermal
+384,Cirsium oleraceum,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),1067.1,5.0,False,False,,,
+893,Cirsium palustre,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),580.6,5.0,True,False,,,
+385,Cistus ladanifer,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),408.6,5.0,False,False,,,
+58,Clematis vitalba,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),580.6,5.0,True,False,,,
+894,Conopodium majus,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+621,Convolvulus arvensis,Tier 2,14,5.428571428571429,low_confidence,14.0,6.83,7.377,8.031,4.286,8.277,8.649,10.181,6.579,-0.203,-0.314,-0.82,0.24,0.0,True,thermal,649.8,2.0,False,False,thermal,thermal,thermal
+63,Cornus sanguinea,Tier 1,37,2.0294117647058822,reliable,37.0,4.585,5.936,11.703,3.297,6.24,7.851,26.796,5.083,0.47,0.161,-8.777,0.648,0.0,True,thermal,321.7,7.0,False,False,thermal,thermal,thermal
+68,Corylus avellana,Tier 1,189609,12.004632970255072,reliable,183733.0,14.129,11.486,18.859,15.118,24.681,23.802,28.158,27.79,0.303,0.35,0.093,0.116,0.0,True,lstm_mb64,98.3,0.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+391,Cotoneaster melanocarpus,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),277.7,5.0,False,False,,,
+72,Crataegus monogyna,Tier 1,184,,unreliable_no_valid_fit,80.0,6.717,8.108,6.954,15.05,8.44,9.946,8.766,18.956,0.387,0.148,0.338,-2.094,0.0,True,elastic_net,134.2,5.0,False,False,elastic_net,elastic_net,elastic_net
+895,Crepis capillaris,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+79,Cytisus scoparius,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+80,Dactylis glomerata,Tier 3,10387,13.857111307420494,unreliable_poor_fit,10103.0,10.053,9.71,10.025,17.879,13.287,13.026,13.005,28.477,0.361,0.381,0.388,-1.956,152.0,True,climate,98.7,10.0,False,False,lstm_mb64,climate,climate
+623,Daucus carota,Tier 2,5,6.8,unreliable_poor_fit,5.0,10.383,,7.321,8.8,12.533,,9.053,16.661,-1.318,,-0.21,-3.097,0.0,True,climate,2420.9,-8.0,False,False,climate,climate,climate
+85,Digitalis purpurea,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+398,Dipsacus fullonum,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),745.4,5.0,False,False,,,
+830,Drosera rotundifolia,Tier 3,21,5.111111111111111,reliable,21.0,13.678,12.371,16.236,9.19,16.501,20.14,31.904,13.848,0.334,0.008,-1.489,0.531,0.0,True,thermal,363.4,7.0,False,False,thermal,thermal,thermal
+624,Echium vulgare,Tier 2,5,1.2,low_confidence,5.0,4.374,,3.935,3.8,5.463,,4.933,4.837,-1.096,,-0.709,-0.643,0.0,True,thermal,1155.7,-2.0,False,False,thermal,thermal,thermal
+838,Empetrum nigrum aggr.,Tier 3,27,4.592592592592593,unreliable_unstable_selection,27.0,6.537,6.225,8.169,4.185,12.542,13.373,16.135,7.084,0.364,0.277,-0.053,0.797,0.0,True,thermal,244.5,-3.0,False,False,thermal,thermal,thermal
+89,Epilobium angustifolium = Chamaenerion angustifolium,Tier 2,1872,8.199508901166359,reliable,1678.0,7.209,7.704,7.789,11.676,10.778,11.188,11.029,25.421,0.398,0.348,0.37,-2.35,0.0,True,elastic_net,410.0,6.0,False,False,elastic_net,elastic_net,elastic_net
+900,Epilobium hirsutum,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),580.6,5.0,True,False,,,
+809,Epilobium palustre,Tier 3,7,4.428571428571429,low_confidence,7.0,11.957,11.241,93.893,3.571,13.187,13.406,224.269,4.551,-0.231,-0.272,-355.043,0.853,0.0,True,thermal,299.9,8.0,False,False,thermal,thermal,thermal
+904,Erica cinerea,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+905,Erica tetralix,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+93,Euphorbia cyparissias,Tier 2,5,6.0,unreliable_unstable_selection,5.0,11.276,,6.374,4.4,12.288,,8.41,5.831,-0.942,,0.09,0.563,0.0,True,thermal,1157.1,-9.0,False,False,thermal,thermal,thermal
+95,Fagus sylvatica,Tier 3,42237,9.432043323206974,unreliable_poor_fit,42049.0,7.815,7.569,8.087,10.235,10.368,10.156,10.733,15.515,0.184,0.218,0.126,-0.826,0.0,True,lstm_mb64,40.7,10.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+907,Fallopia convolvulus,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),580.6,5.0,True,False,,,
+674,Ficaria verna,Tier 1,64,6.408163265306122,reliable,64.0,8.516,8.582,8.419,7.062,11.421,12.446,11.017,9.621,0.263,0.125,0.315,0.477,0.0,True,thermal,32.4,6.0,False,False,thermal,thermal,thermal
+98,Filipendula ulmaria,Tier 1,244,6.744588744588745,reliable,235.0,5.247,6.199,5.778,6.553,8.217,9.217,8.528,9.642,0.525,0.402,0.488,0.346,0.0,True,elastic_net,415.3,6.0,False,False,elastic_net,elastic_net,elastic_net
+99,Filipendula vulgaris,Tier 1,66,2.259259259259259,reliable,66.0,5.868,5.888,6.565,6.758,7.458,7.612,8.029,12.693,0.075,0.036,-0.072,-1.68,0.0,True,elastic_net,349.8,6.0,False,False,elastic_net,elastic_net,elastic_net
+104,Fragaria vesca,Tier 1,4248,9.32776717557252,reliable,3042.0,10.421,10.024,10.772,15.825,15.26,14.74,15.457,23.053,0.382,0.424,0.366,-0.411,0.0,True,lstm_mb64,50.7,9.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+708,Fragaria viridis,Tier 1,124,4.669491525423729,reliable,115.0,4.633,5.501,5.235,4.578,6.193,7.466,6.814,6.124,0.496,0.267,0.39,0.507,0.0,True,thermal,184.6,5.0,False,False,thermal,thermal,thermal
+105,Frangula alnus,Tier 1,103,7.721649484536083,unreliable_unstable_selection,84.0,8.053,8.493,9.08,8.0,11.029,11.464,12.259,10.861,0.002,-0.079,-0.233,0.032,0.0,True,thermal,274.3,5.0,False,False,thermal,thermal,thermal
+107,Fraxinus excelsior,Tier 1,94737,9.540047801678616,reliable,92724.0,9.571,8.552,10.013,11.518,12.37,11.291,12.769,17.948,0.315,0.43,0.27,-0.442,0.0,True,lstm_mb64,28.1,10.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+909,Galium aparine,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+626,Galium mollugo,Tier 2,15,8.142857142857142,low_confidence,15.0,8.9,8.183,6.993,9.333,10.954,10.792,8.863,12.209,0.478,0.493,0.658,0.351,0.0,True,climate,290.8,7.0,False,False,climate,climate,climate
+807,Galium palustre,Tier 3,19,4.052631578947368,low_confidence,19.0,10.302,10.346,10.054,3.789,24.514,13.073,12.658,5.468,-2.531,-0.004,0.058,0.824,0.0,True,thermal,297.3,6.0,False,False,thermal,thermal,thermal
+910,Galium saxatile,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+740,Galium verum,Tier 1,60,2.732142857142857,reliable,60.0,3.748,5.787,4.044,3.233,5.496,7.436,5.743,5.538,0.471,0.031,0.422,0.463,0.0,True,elastic_net,488.1,6.0,False,False,thermal,elastic_net,elastic_net
+114,Geranium molle,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),62.2,5.0,True,False,,,
+911,Geranium pratense,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+115,Geranium robertianum,Tier 2,11,4.545454545454546,unreliable_poor_fit,11.0,8.1,2.755,7.878,4.545,15.28,4.097,14.744,6.045,-15.387,-0.178,-14.258,-1.565,0.0,True,lstm_mb64,259.9,4.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+117,Geranium sylvaticum aggr.,Tier 1,439,7.620786516853933,unreliable_unstable_selection,352.0,5.275,5.527,6.629,8.628,8.331,8.591,9.413,16.243,0.732,0.716,0.658,-0.018,0.0,True,elastic_net,48.0,10.0,False,False,elastic_net,elastic_net,elastic_net
+686,Geum rivale,Tier 1,38,3.864864864864865,reliable,38.0,3.446,4.183,3.771,3.421,5.481,6.483,5.293,4.779,0.315,0.042,0.361,0.479,0.0,True,thermal,87.1,7.0,False,False,thermal,thermal,thermal
+118,Geum urbanum,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+119,Glechoma hederacea,Tier 1,67,3.925373134328358,reliable,67.0,4.349,7.373,9.869,3.537,6.658,11.965,38.021,4.827,0.706,0.051,-8.585,0.846,0.0,True,thermal,215.9,1.0,False,False,thermal,thermal,thermal
+120,Hedera helix,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),1564.9,5.0,False,True,,,
+418,Helenium autumnale,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),1185.4,5.0,False,False,,,
+914,Helianthemum nummularium,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+705,Hepatica nobilis,Tier 1,62,4.5,reliable,62.0,5.046,5.405,6.112,5.194,7.43,7.557,7.649,8.47,0.339,0.316,0.299,0.141,0.0,True,elastic_net,27.2,3.0,False,False,elastic_net,elastic_net,elastic_net
+915,Heracleum sphondylium,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+917,Honckenya peploides,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+918,Hyacinthoides non-scripta,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),187.3,5.0,False,False,,,
+131,Hypericum perforatum,Tier 1,177,4.811764705882353,reliable,169.0,5.004,6.93,5.32,5.358,6.939,9.772,6.989,7.193,0.604,0.215,0.599,0.575,0.0,True,elastic_net,483.5,7.0,False,False,elastic_net,elastic_net,elastic_net
+921,Hypochaeris radicata,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+135,Iris pseudacorus,Tier 3,14,11.0,unreliable_poor_fit,14.0,14.671,12.93,14.089,12.714,21.504,18.864,20.262,18.012,-0.42,-0.093,-0.261,0.004,0.0,True,thermal,386.6,4.0,False,False,thermal,thermal,thermal
+424,Knautia arvensis,Tier 1,64,3.421052631578948,reliable,64.0,4.411,5.969,4.769,4.906,6.152,7.549,6.864,7.818,0.381,0.069,0.23,0.001,0.0,True,elastic_net,358.3,7.0,False,False,elastic_net,elastic_net,elastic_net
+142,Lamium album,Tier 2,5,3.8,low_confidence,5.0,5.578,,7.121,3.4,6.398,,9.057,3.873,-0.227,,-1.459,0.55,0.0,True,thermal,66.0,7.0,False,False,thermal,thermal,thermal
+426,Lamium purpureum,Tier 2,6,5.8,unreliable_unstable_selection,6.0,10.961,10.106,7.545,6.833,14.069,15.936,11.086,7.757,0.149,-0.092,0.472,0.741,0.0,True,thermal,220.7,0.0,False,False,thermal,thermal,thermal
+832,Lathyrus pratensis,Tier 3,17,4.2,low_confidence,17.0,10.527,16.383,9.782,5.706,16.941,20.466,12.83,7.408,0.316,0.001,0.607,0.869,0.0,True,thermal,236.9,7.0,False,False,thermal,thermal,thermal
+427,Lavandula angustifolia,Tier 2,7,2.7142857142857144,low_confidence,7.0,13.091,5.61,4.052,2.286,21.545,6.724,5.066,2.828,-18.146,-0.865,-0.059,0.67,0.0,True,thermal,507.2,7.0,False,False,thermal,thermal,thermal
+628,Leontodon hispidus,Tier 1,59,3.092592592592593,reliable,59.0,6.613,6.347,13.643,5.186,9.061,8.943,53.526,9.156,-0.121,-0.092,-38.137,-0.145,0.0,True,lstm_mb64,421.4,4.0,False,False,thermal,lstm_mb64,lstm_mb64
+923,Leontodon saxatilis,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+148,Leucanthemum vulgare,Tier 1,456,8.36281179138322,unreliable_unstable_selection,398.0,6.847,7.36,8.036,9.859,10.317,10.962,11.687,20.278,0.549,0.492,0.421,-0.744,0.0,True,elastic_net,499.3,2.0,False,False,elastic_net,elastic_net,elastic_net
+431,Levisticum officinale,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),611.1,5.0,False,False,,,
+150,Ligustrum vulgare,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),353.0,5.0,False,True,,,
+629,Linaria vulgaris,Tier 2,5,2.6,low_confidence,5.0,4.219,,7.31,2.2,6.528,,9.049,2.49,-0.055,,-1.027,0.847,0.0,True,thermal,1250.6,0.0,False,False,thermal,thermal,thermal
+160,Lonicera periclymenum,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),316.1,5.0,False,True,,,
+161,Lonicera xylosteum,Tier 1,132,4.015625,reliable,123.0,3.686,5.07,6.838,4.236,5.734,7.166,11.972,5.847,0.635,0.43,-0.59,0.621,0.0,True,elastic_net,79.0,8.0,False,False,elastic_net,elastic_net,elastic_net
+630,Lotus corniculatus,Tier 2,5,10.6,unreliable_poor_fit,5.0,16.642,,11.739,10.4,20.684,,16.118,21.062,-1.181,,-0.324,-1.261,0.0,True,climate,1821.8,-7.0,False,False,thermal,climate,climate
+924,Lotus pedunculatus,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+689,Lysimachia vulgaris,Tier 2,14,8.428571428571429,unreliable_poor_fit,14.0,10.192,9.153,7.137,7.571,13.517,10.036,8.295,8.976,-1.944,-0.623,-0.109,-0.298,0.0,True,climate,590.5,7.0,False,False,climate,climate,climate
+688,Lythrum salicaria,Tier 2,19,4.285714285714286,low_confidence,19.0,23.708,11.14,11.806,9.263,38.068,14.516,16.855,13.719,-7.723,-0.268,-0.71,-0.133,0.0,True,thermal,583.3,7.0,False,False,thermal,thermal,thermal
+163,Malus domestica,Tier 1,207124,6.093197285894659,reliable,170542.0,5.279,4.329,6.616,7.965,7.193,6.159,8.616,16.026,0.617,0.719,0.451,-0.899,3.0,True,lstm_mb64,118.7,6.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+766,Malus pumila,Tier 3,84,4.52054794520548,reliable,82.0,4.67,9.614,5.29,5.866,6.127,12.168,6.538,8.031,0.815,0.269,0.789,0.682,0.0,True,elastic_net,149.7,5.0,False,False,elastic_net,elastic_net,elastic_net
+451,Malva alcea,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),817.1,5.0,False,False,,,
+633,Medicago falcata,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),581.3,5.0,False,False,,,
+169,Medicago lupulina,Tier 2,5,25.0,unreliable_poor_fit,5.0,33.797,,22.295,21.6,40.443,,32.399,41.771,-0.79,,-0.148,-0.909,0.0,True,climate,1965.4,-7.0,False,False,thermal,climate,climate
+170,Medicago sativa,Tier 2,10,12.8,unreliable_unstable_selection,10.0,13.485,22.409,15.59,15.7,16.435,23.817,18.221,21.501,0.63,0.224,0.546,0.367,0.0,True,elastic_net,1912.2,-6.0,False,False,elastic_net,elastic_net,elastic_net
+687,Melampyrum pratense,Tier 3,37,9.783783783783784,unreliable_poor_fit,37.0,5.74,6.628,7.369,10.108,7.666,8.673,8.98,13.595,0.528,0.396,0.352,-0.485,0.0,True,elastic_net,1676.5,-9.0,False,False,elastic_net,elastic_net,elastic_net
+929,Mentha aquatica,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),580.6,5.0,True,False,,,
+455,Mentha arvensis,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),1087.6,5.0,False,False,,,
+173,Menyanthes trifoliata,Tier 2,78,3.418918918918919,reliable,78.0,4.764,5.735,6.439,3.615,6.733,8.071,10.591,5.25,0.621,0.456,0.063,0.77,0.0,True,thermal,97.9,7.0,False,False,thermal,thermal,thermal
+931,Myosotis arvensis,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),62.2,5.0,True,False,,,
+477,Origanum vulgare,Tier 2,45,5.512195121951219,reliable,45.0,7.148,7.934,7.685,7.222,9.937,10.862,11.362,9.894,0.138,-0.029,-0.126,0.146,0.0,True,thermal,849.8,5.0,False,False,elastic_net,thermal,thermal
+187,Oxalis acetosella,Tier 3,134,4.43298969072165,reliable,133.0,4.393,5.434,5.541,7.041,6.054,7.975,7.922,16.404,0.712,0.497,0.507,-1.115,0.0,True,elastic_net,27.8,7.0,False,False,elastic_net,elastic_net,elastic_net
+190,Papaver rhoeas,Tier 2,190,14.566473988439306,reliable,190.0,12.161,11.861,12.672,16.384,14.958,15.461,15.533,22.832,0.622,0.597,0.593,0.12,0.0,True,elastic_net,142.6,8.0,False,False,lstm_mb64,elastic_net,elastic_net
+479,Pastinaca sativa,Tier 2,8,15.125,unreliable_poor_fit,8.0,5.985,3.675,5.603,25.375,7.336,3.945,6.946,27.539,-0.538,0.555,-0.378,-20.668,0.0,True,lstm_mb64,3046.9,-10.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+938,Persicaria lapathifolia,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+939,Persicaria maculosa,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+488,Philadelphus caucasicus,Tier 3,25,9.944444444444445,unreliable_poor_fit,25.0,9.665,8.347,8.579,41.32,13.316,10.255,12.303,69.589,0.095,-0.185,0.228,-23.706,0.0,True,lstm_mb64,110.1,8.0,False,False,lstm_mb64,lstm_mb64,climate
+194,Phleum pratense,Tier 2,90,11.337078651685394,reliable,90.0,8.35,10.285,12.16,11.589,11.076,18.494,26.521,15.57,0.713,0.201,-0.643,0.434,0.0,True,elastic_net,914.3,-1.0,False,False,elastic_net,elastic_net,elastic_net
+195,Picea abies,Tier 1,49622,11.077028528209128,unreliable_poor_fit,48393.0,9.379,8.951,9.341,12.498,11.964,11.57,12.048,18.358,0.187,0.239,0.176,-0.915,37.0,True,lstm_mb64,55.4,10.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+196,Pilosella officinarum,Tier 2,17,2.466666666666667,unreliable_unstable_selection,17.0,7.546,4.639,7.011,3.941,10.803,9.009,9.195,6.283,-0.762,-0.225,-0.276,0.404,0.0,True,thermal,370.8,4.0,False,False,thermal,thermal,thermal
+199,Pinus sylvestris,Tier 1,96449,7.80833147942158,reliable,95844.0,7.377,7.036,7.532,9.38,9.987,9.72,10.196,17.111,0.277,0.315,0.247,-1.122,0.0,True,lstm_mb64,157.8,7.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+944,Plantago coronopus aggr.,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),62.2,5.0,True,False,,,
+681,Plantago lanceolata,Tier 1,70,4.0,reliable,70.0,6.183,6.777,7.135,5.329,10.254,11.342,10.219,8.697,0.213,0.037,0.219,0.434,0.0,True,thermal,218.4,7.0,False,False,thermal,thermal,thermal
+853,Plantago major,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),418.6,5.0,False,True,,,
+634,Plantago media,Tier 1,59,2.660377358490566,reliable,59.0,4.316,4.948,5.693,3.525,5.785,6.686,7.002,5.675,0.341,0.12,0.035,0.366,0.0,True,thermal,154.9,7.0,False,False,thermal,thermal,thermal
+713,Polygonatum multiflorum,Tier 1,108,22.59259259259259,unreliable_bimodal,108.0,22.572,25.409,26.337,25.269,23.78,27.819,27.728,28.841,-0.021,-0.397,-0.388,-0.501,0.0,True,elastic_net,354.7,8.0,False,False,elastic_net,elastic_net,elastic_net
+947,Polygonum aviculare aggr.,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),580.6,5.0,True,False,,,
+209,Populus tremula,Tier 1,442,10.197368421052632,reliable,355.0,13.826,13.137,15.182,15.804,24.979,25.95,26.832,29.479,0.239,0.183,0.122,-0.06,0.0,True,elastic_net,34.8,6.0,False,False,lstm_mb64,elastic_net,elastic_net
+635,Potentilla anserina,Tier 2,5,7.0,low_confidence,5.0,14.785,,16.061,5.6,18.818,,19.709,6.164,-0.514,,-0.661,0.837,0.0,True,thermal,48.9,9.0,False,False,thermal,thermal,thermal
+857,Potentilla erecta,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),253.0,5.0,False,True,,,
+498,Potentilla fruticosa,Tier 3,8,19.5,unreliable_poor_fit,5.0,9.177,,9.41,10.8,10.484,,11.117,12.373,-1.397,,-1.695,-2.338,0.0,True,elastic_net,1395.6,-4.0,False,False,elastic_net,elastic_net,elastic_net
+210,Potentilla reptans,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+499,Prunella vulgaris,Tier 2,19,14.333333333333334,unreliable_unstable_selection,19.0,24.564,18.339,26.05,20.0,34.561,26.828,34.101,28.696,-0.472,0.113,-0.433,-0.015,0.0,True,lstm_mb64,193.8,10.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+217,Prunus avium = Cerasus avium,Tier 1,58222,7.28481046592676,reliable,53158.0,5.838,4.659,6.704,11.564,8.042,6.862,8.913,19.864,0.545,0.666,0.441,-1.779,3.0,True,lstm_mb64,23.5,9.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+636,Prunus divaricata,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),72.9,5.0,False,False,,,
+223,Prunus padus,Tier 1,46878,8.816449658373083,reliable,45376.0,8.579,8.008,9.549,10.445,11.584,11.462,12.502,16.222,0.339,0.353,0.23,-0.297,0.0,True,lstm_mb64,43.0,9.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+500,Prunus serotina = Padus serotina,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),322.1,5.0,False,False,,,
+225,Prunus spinosa,Tier 1,163793,8.197388387769058,reliable,160983.0,7.68,6.129,10.133,9.399,10.659,9.119,13.234,15.83,0.626,0.722,0.423,0.174,0.0,True,lstm_mb64,69.0,6.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+862,Quercus petraea,Tier 2,16,4.1875,low_confidence,16.0,4.994,6.689,6.162,4.625,5.786,7.568,7.09,5.916,0.101,-0.538,-0.35,0.06,0.0,True,elastic_net,1351.3,-8.0,False,False,thermal,elastic_net,elastic_net
+233,Quercus robur,Tier 1,67286,7.802750288764711,reliable,66942.0,7.213,6.671,8.067,8.856,9.599,9.034,10.472,15.543,0.319,0.396,0.19,-0.784,0.0,True,lstm_mb64,80.4,8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+234,Ranunculus acris,Tier 2,74,6.463768115942029,reliable,74.0,6.274,7.733,6.749,7.743,8.131,10.061,8.576,10.521,0.705,0.549,0.672,0.507,0.0,True,elastic_net,112.3,6.0,False,False,elastic_net,elastic_net,elastic_net
+235,Ranunculus bulbosus,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),47.4,5.0,True,False,,,
+950,Ranunculus flammula,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+637,Ranunculus repens,Tier 1,30,3.5384615384615383,reliable,30.0,10.891,7.719,12.458,7.367,17.784,9.958,32.233,11.834,-2.509,-0.1,-10.526,-0.554,0.0,True,lstm_mb64,411.5,2.0,False,False,thermal,lstm_mb64,lstm_mb64
+237,Raphanus raphanistrum,Tier 2,88,,unreliable_no_valid_fit,5.0,16.825,,12.909,12.6,19.8,,16.448,22.195,-0.86,,-0.283,-1.337,0.0,True,climate,461.1,5.0,False,False,thermal,climate,climate
+785,Rhododendron ponticum,Tier 3,22,9.571428571428571,reliable,20.0,15.066,12.061,11.57,9.65,23.818,22.475,21.937,10.902,-0.243,-0.107,-0.055,0.74,0.0,True,thermal,150.0,1.0,False,False,thermal,thermal,thermal
+665,Rhododendron tomentosum = Ledum palustre,Tier 1,186,4.908108108108108,reliable,186.0,3.899,4.307,5.492,5.086,5.558,5.998,7.128,6.663,0.693,0.643,0.495,0.559,0.0,True,elastic_net,96.4,8.0,False,False,elastic_net,elastic_net,elastic_net
+245,Ribes nigrum,Tier 1,424,5.429878048780488,reliable,382.0,5.336,5.385,6.807,6.212,7.254,7.935,9.314,9.261,0.791,0.75,0.656,0.66,0.0,True,elastic_net,39.2,9.0,False,False,elastic_net,elastic_net,elastic_net
+250,Robinia pseudoacacia,Tier 2,121526,6.172223943350299,reliable,118318.0,6.737,6.074,7.762,8.267,9.448,8.933,10.415,17.013,0.481,0.53,0.369,-0.686,93.0,True,lstm_mb64,203.0,8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+638,Rorippa sylvestris,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),301.7,5.0,False,False,,,
+252,Rosa canina,Tier 1,136609,6.537939192149303,reliable,136347.0,6.702,6.157,7.398,8.191,9.042,8.567,9.751,17.136,0.501,0.552,0.42,-0.792,0.0,True,lstm_mb64,270.5,7.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+514,Rosa x damascena,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),532.1,5.0,False,False,,,
+639,Rubus caesius,Tier 2,46,9.457142857142856,reliable,42.0,8.795,10.373,10.564,36.262,10.646,13.335,12.92,67.558,0.586,0.391,0.391,-15.654,0.0,True,elastic_net,355.7,5.0,False,False,elastic_net,elastic_net,elastic_net
+257,Rubus chamaemorus,Tier 2,323,5.920245398773006,reliable,272.0,4.276,5.156,5.42,8.796,5.624,7.003,6.873,11.698,0.686,0.513,0.531,-0.358,0.0,True,elastic_net,40.0,10.0,False,False,elastic_net,elastic_net,elastic_net
+515,Rubus fruticosus,Tier 2,7,4.5,unreliable_unstable_selection,7.0,26.931,10.237,8.007,8.0,38.122,14.14,10.831,12.513,-6.698,-0.059,0.379,0.171,0.0,True,climate,288.1,7.0,False,False,thermal,climate,climate
+258,Rubus idaeus,Tier 1,60648,9.223007646559047,reliable,58975.0,8.83,8.468,8.961,9.764,11.559,11.295,11.672,15.858,0.296,0.328,0.283,-0.325,1.0,True,lstm_mb64,195.6,7.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+798,Rubus saxatilis,Tier 1,115,5.813084112149533,reliable,107.0,5.862,6.542,7.907,6.126,7.639,8.503,10.299,8.898,0.547,0.438,0.176,0.385,0.0,True,elastic_net,229.9,5.0,False,False,elastic_net,elastic_net,elastic_net
+265,Salix caprea,Tier 1,187789,9.85723677353665,unreliable_unstable_selection,180324.0,8.628,7.318,11.068,12.616,11.658,10.779,14.209,18.77,0.518,0.587,0.284,-0.249,0.0,True,lstm_mb64,25.1,6.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+959,Salix cinerea subsp. cinerea,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),47.4,5.0,True,False,,,
+518,Salix eleagnos,Tier 3,2,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),90.1,5.0,False,False,,,
+522,Salix pentandra,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),264.5,5.0,False,False,,,
+523,Salix purpurea,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),67.3,5.0,False,False,,,
+524,Salix triandra,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),86.9,5.0,False,False,,,
+525,Salvia glutinosa,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),677.8,5.0,False,False,,,
+733,Salvia pratensis,Tier 1,64,3.344262295081968,reliable,64.0,3.4,4.47,5.124,3.297,4.269,5.323,6.054,4.618,0.589,0.362,0.175,0.52,0.0,True,elastic_net,142.1,8.0,False,False,thermal,elastic_net,elastic_net
+272,Sambucus nigra,Tier 1,201689,6.535778604234823,reliable,196530.0,6.833,6.079,7.554,9.25,9.413,8.684,10.155,19.842,0.533,0.6,0.457,-1.08,235.0,True,lstm_mb64,318.1,6.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+963,Sanguisorba minor,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+274,Saponaria officinalis,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),580.6,5.0,True,False,,,
+964,Schorzoneroides autumnalis = Leontodon autumnalis,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+622,Securigera varia,Tier 1,59,3.4363636363636365,reliable,59.0,3.87,7.138,4.461,3.39,4.756,8.524,5.762,4.43,0.694,0.018,0.551,0.735,0.0,True,thermal,417.9,7.0,False,False,thermal,thermal,thermal
+282,Sedum acre,Tier 2,16,4.0625,low_confidence,15.0,4.452,4.837,4.892,4.567,5.641,6.185,6.827,5.343,0.582,0.497,0.388,0.625,0.0,True,thermal,478.5,5.0,False,False,elastic_net,thermal,thermal
+543,Sedum telephium,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),1448.4,5.0,False,False,,,
+283,Senecio jacobaea,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+284,Silene dioica,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),62.2,5.0,True,False,,,
+641,Silene vulgaris,Tier 2,5,5.2,unreliable_poor_fit,5.0,9.632,,7.637,6.6,10.861,,9.594,13.454,-1.967,,-1.315,-3.552,0.0,True,climate,2308.6,-8.0,False,False,thermal,climate,climate
+642,Sinapis arvensis,Tier 2,5,4.0,low_confidence,5.0,10.619,,8.657,6.8,10.881,,9.246,9.359,-1.657,,-0.918,-0.966,0.0,True,climate,1325.5,-6.0,False,False,thermal,climate,climate
+287,Solanum dulcamara,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+289,Solanum tuberosum,Tier 3,114435,10.07821454442091,reliable,81079.0,9.083,8.561,9.097,10.888,13.055,12.555,13.022,19.573,0.188,0.249,0.192,-0.828,75.0,True,lstm_mb64,389.5,8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+551,Solidago canadensis,Tier 2,8,3.4285714285714284,unreliable_poor_fit,8.0,14.991,12.651,13.029,11.875,24.868,25.408,23.951,14.27,-0.177,-0.229,-0.092,0.612,0.0,True,thermal,2711.2,-4.0,False,False,thermal,thermal,thermal
+552,Solidago gigantea = Solidago serotina,Tier 2,7,5.142857142857143,low_confidence,7.0,7.173,8.864,8.593,4.429,8.435,10.171,9.635,5.745,-0.362,-0.98,-0.777,0.368,0.0,True,thermal,917.3,7.0,False,False,thermal,thermal,thermal
+290,Solidago virgaurea,Tier 2,228,14.343373493975903,unreliable_bimodal,216.0,6.062,7.86,6.876,14.743,8.673,10.832,9.699,19.947,0.292,-0.104,0.114,-2.246,45.0,True,elastic_net,208.8,10.0,False,False,elastic_net,elastic_net,elastic_net
+643,Sonchus arvensis,Tier 2,5,4.8,unreliable_poor_fit,5.0,4.822,,4.307,7.8,5.709,,5.093,12.124,-0.349,,-0.074,-5.084,0.0,True,climate,2989.7,-8.0,False,False,climate,climate,climate
+292,Sorbus aucuparia,Tier 1,140644,6.323502110033776,reliable,138499.0,6.468,5.711,7.749,9.175,9.141,8.451,10.398,18.133,0.466,0.543,0.309,-1.105,104.0,True,lstm_mb64,133.3,7.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+969,Sorbus torminalis,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+644,Stachys palustris,Tier 2,5,2.2,low_confidence,5.0,4.582,,3.203,4.4,6.002,,3.819,5.831,-1.286,,0.074,-1.157,0.0,True,climate,1700.8,-2.0,False,False,climate,climate,climate
+645,Stellaria graminea,Tier 2,40,8.575,unreliable_bimodal,40.0,6.068,10.119,6.785,9.6,7.344,13.768,8.205,11.382,0.817,0.356,0.771,0.56,0.0,True,elastic_net,1571.0,-8.0,False,False,elastic_net,elastic_net,elastic_net
+672,Stellaria holostea,Tier 1,156,4.15483870967742,unreliable_unstable_selection,148.0,3.419,5.526,6.639,4.064,4.542,8.289,23.985,5.171,0.719,0.063,-6.845,0.635,0.0,True,elastic_net,205.8,3.0,False,False,elastic_net,elastic_net,elastic_net
+646,Stellaria media,Tier 3,11,25.625,unreliable_poor_fit,11.0,64.726,29.998,22.388,27.909,147.906,32.832,25.378,38.323,-36.409,-0.843,-0.101,-1.511,0.0,True,climate,141.0,5.0,False,False,climate,climate,climate
+973,Succisa pratensis,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+294,Symphoricarpos albus,Tier 3,49320,9.438666582112583,reliable,49255.0,9.7,9.576,10.102,11.179,13.248,13.221,13.494,19.275,0.186,0.188,0.156,-0.723,0.0,True,lstm_mb64,279.9,7.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+557,Symphytum officinale,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),277.1,5.0,False,True,,,
+647,Tanacetum vulgare,Tier 1,131,12.768,unreliable_poor_fit,124.0,8.657,8.241,9.016,14.661,16.248,15.907,16.163,21.91,0.007,0.048,0.017,-0.806,0.0,True,lstm_mb64,649.5,8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+300,Taraxacum officinale,Tier 1,188409,8.751809220082505,reliable,185222.0,7.367,6.308,7.566,10.233,9.952,8.858,10.224,16.987,0.499,0.601,0.471,-0.459,0.0,True,lstm_mb64,32.9,8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+975,Teucrium scorodonia,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,True,False,,,
+747,Thymus pulegioides,Tier 1,54,2.423076923076923,reliable,54.0,3.374,6.022,6.699,2.759,5.296,7.964,10.969,4.684,0.533,-0.057,-1.004,0.634,0.0,True,thermal,360.4,6.0,False,False,thermal,thermal,thermal
+648,Thymus serpyllum,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),597.3,5.0,False,False,,,
+304,Tilia cordata,Tier 1,83600,8.678681639499597,reliable,82206.0,8.894,8.551,9.271,10.634,12.17,11.789,12.633,19.048,0.297,0.338,0.243,-0.733,417.0,True,lstm_mb64,420.2,8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+306,Tilia platyphyllos,Tier 3,158273,7.356325685911577,reliable,152405.0,8.262,7.517,8.323,9.826,11.243,10.518,11.289,19.62,0.342,0.424,0.337,-1.008,645.0,True,lstm_mb64,356.1,8.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+572,Trifolium hybridum,Tier 2,8,3.7142857142857135,unreliable_poor_fit,8.0,17.171,12.511,16.73,8.75,26.395,22.98,25.212,15.516,-0.413,-0.071,-0.289,0.512,0.0,True,thermal,706.3,1.0,False,False,thermal,thermal,thermal
+649,Trifolium medium,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),400.1,5.0,False,False,,,
+755,Trifolium montanum,Tier 1,54,3.388888888888889,reliable,54.0,3.524,4.937,5.847,2.981,4.446,6.357,7.036,3.832,0.643,0.271,0.107,0.735,0.0,True,thermal,183.3,8.0,False,False,thermal,thermal,thermal
+310,Trifolium pratense,Tier 1,6860,14.402271034996277,unreliable_bimodal,6501.0,11.576,11.586,11.9,20.228,14.876,15.066,15.194,27.003,0.166,0.145,0.13,-1.748,0.0,True,elastic_net,102.1,10.0,False,False,elastic_net,elastic_net,elastic_net
+311,Trifolium repens,Tier 2,262,11.208163265306125,unreliable_poor_fit,262.0,9.281,9.724,9.215,11.931,12.432,13.041,12.617,16.61,0.239,0.162,0.216,-0.361,1.0,True,elastic_net,118.1,10.0,False,False,climate,elastic_net,elastic_net
+314,Tussilago farfara,Tier 1,185306,11.657892183442254,reliable,178090.0,10.076,9.03,12.407,15.793,13.081,12.09,15.689,22.396,0.407,0.491,0.147,-0.738,0.0,True,lstm_mb64,767.2,-9.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+982,Ulex europaeus,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),47.4,5.0,True,False,,,
+983,Ulex gallii,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),580.6,5.0,True,False,,,
+319,Urtica dioica,Tier 1,94,8.548387096774194,unreliable_poor_fit,86.0,7.198,7.73,7.163,7.587,9.312,9.94,9.346,10.053,-0.022,-0.164,-0.029,-0.191,0.0,True,elastic_net,530.2,5.0,False,False,climate,elastic_net,elastic_net
+322,Vaccinium myrtillus,Tier 1,1195,6.884882108183079,reliable,1062.0,6.864,7.326,8.349,10.745,9.864,10.564,11.168,20.072,0.634,0.58,0.531,-0.514,0.0,True,elastic_net,37.7,9.0,False,False,elastic_net,elastic_net,elastic_net
+323,Vaccinium oxycoccos,Tier 3,7,9.2,low_confidence,6.0,14.237,14.624,8.325,10.083,19.271,16.87,10.344,15.563,-0.618,-0.24,0.534,-0.055,0.0,True,climate,91.3,9.0,False,False,climate,climate,climate
+673,Vaccinium uliginosum,Tier 2,108,5.451219512195122,reliable,88.0,5.064,7.193,9.997,5.966,6.611,9.146,26.683,8.738,0.64,0.311,-4.863,0.371,0.0,True,elastic_net,162.7,5.0,False,False,elastic_net,elastic_net,elastic_net
+324,Vaccinium vitis-idaea,Tier 1,828,8.39569536423841,reliable,654.0,7.528,7.319,8.825,11.93,13.229,11.306,13.916,27.534,0.45,0.514,0.392,-1.381,0.0,True,lstm_mb64,65.8,10.0,False,False,lstm_mb64,lstm_mb64,lstm_mb64
+985,Veronica arvensis,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),47.4,5.0,True,False,,,
+327,Veronica chamaedrys,Tier 2,116,5.682692307692308,reliable,116.0,6.824,7.65,10.464,6.319,12.441,12.987,38.596,10.941,0.517,0.474,-3.649,0.626,0.0,True,thermal,45.5,10.0,False,False,thermal,thermal,thermal
+650,Veronica persica,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),273.2,5.0,False,False,,,
+651,Vicia cracca,Tier 2,29,6.576923076923077,reliable,29.0,10.916,9.037,9.145,8.483,13.366,11.907,11.266,11.744,0.418,0.538,0.587,0.551,0.0,True,climate,164.4,8.0,False,False,thermal,climate,climate
+652,Vicia hirsuta,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),302.9,5.0,False,False,,,
+331,Vicia sativa,Tier 3,1,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),141.2,5.0,True,False,,,
+653,Vicia sepium,Tier 2,27,6.6923076923076925,reliable,27.0,7.65,9.287,6.42,6.778,10.285,13.08,7.855,8.316,0.578,0.318,0.754,0.724,0.0,True,climate,172.1,6.0,False,False,climate,climate,climate
+654,Vicia tetrasperma,Tier 3,4,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),303.8,5.0,False,False,,,
+777,Viola arvensis,Tier 3,8,3.2,low_confidence,8.0,7.204,7.594,6.325,6.5,9.846,9.442,9.147,8.185,-0.398,-0.285,-0.206,0.034,0.0,True,thermal,28.6,10.0,False,False,climate,thermal,thermal
+815,Viola palustris,Tier 3,20,4.75,reliable,20.0,5.522,8.029,9.453,5.45,6.572,12.815,13.412,6.867,0.819,0.313,0.248,0.803,0.0,True,elastic_net,93.4,4.0,False,False,thermal,elastic_net,elastic_net
+584,Viola reichenbachiana,Tier 2,6,6.0,low_confidence,6.0,7.59,12.544,8.185,4.833,9.321,13.063,9.54,7.106,0.242,-0.488,0.206,0.56,0.0,True,thermal,1073.3,-7.0,False,False,thermal,thermal,thermal
+588,Weigela florida,Tier 3,3,,assumed_default,,,,,,,,,,,,,,,False,FRC fallback (unvalidated),232.4,5.0,False,False,,,

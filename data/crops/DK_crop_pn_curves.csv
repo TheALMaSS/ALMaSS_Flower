@@ -1,0 +1,34 @@
+# Danish crop flower curves for the ALMaSS flower resource model (one row per crop curve, tab-separated).
+# Columns: curve; threshold, MaxDDeg; nectar, sugar, pollen (mg per flower); honeybee_q, osmia_q, bumblebee_q (pollen
+# preference score 0-3 of Apis mellifera, Osmia bicornis, Bombus terrestris); start_DD, end_DD (degree-day window, used
+# where no BBCH timing is given); flower_num (flowers per m2 per season); bbch_basis (sow = degree-days from sowing,
+# mar1 = from 1 March); dd_bbch60, dd_bbch65, dd_bbch69 (ALMaSS development degree-days, daily mean > 0 C, at BBCH 60,
+# 65 and 69, fitted to C2D2 crop phenology and ERA5-Land); longevity (days a flower stays open). Rows without BBCH
+# timing carry "- -1 -1 -1".
+# 10001 winter rape: 9,630 flowers m-2 (Koltowski 2007: 10,300), 1.05 mg sugar per flower (Koltowski 2007 field mean;
+#   Harris et al. 2024: about 1.1 mg per flower and day); longevity 1.5 d.
+# 10004 potato: Solanum tuberosum (FRC), 0.07 mg pollen and no nectar per flower, 95 flowers m-2; longevity 4.5 d (Solanum).
+# 10005 maize: pollen only (0.024 mg per flower), 42.5 flowers m-2, degree-day window; longevity 3.0 d (overall median).
+# 10008 peas, 10010 whole-crop legumes: 470 flowers m-2 (Danish field-pea yields 3.76 t ha-1, about 250 g per 1,000 seeds,
+#   4.5 seeds per pod, 70 % pod set; range 300-700); per-flower values of Lathyrus pratensis (FRC 832); longevity 3.1 d
+#   (Fabaceae).
+# 10009 field (faba) bean: BBCH 60/65/69 at 750/980/1,210 degree-days from sowing (Villacampa et al. 2009; Ghaouti et al.
+#   2008; about four weeks of flowering, Brandes and Beyer 2025); 3,000 flowers m-2 (75 per plant x 40 plants m-2;
+#   Bishop et al. 2016; Osborne et al. 1997; Brandes and Beyer 2025); per-flower amounts of Vicia faba (FRC 694); pollen
+#   quality of the congener Vicia sativa; longevity 1.2 d (Vicia).
+# 10017 white clover seed: Trifolium repens (FRC 311) per floret; 50,000 florets m-2 per season (800-1,000 heads m-2 with
+#   60-70 florets; Boelt 2015); degree-days from 1 March; longevity 2.0 d.
+# Rape, maize and pea are not in the pollen preference scores and keep 1/1/1. 10013, 10015 and 10016 have no resource data.
+# Longevity: database of Filipiak et al. 2022 (species median, else genus, family or overall median).
+10
+curve	threshold	MaxDDeg	nectar	sugar	pollen	honeybee_q	osmia_q	bumblebee_q	start_DD	end_DD	flower_num	bbch_basis	dd_bbch60	dd_bbch65	dd_bbch69	longevity
+10001	3	28	2.82745	1.05	0.976836	1	1	1	550	805	9630.0	mar1	334.6	485.5	663.3	1.5
+10004	0	28	0	0	0.07	0	0	1	724	902	95.0	sow	1017.8	1164.9	1349.8	4.5
+10005	0	28	0	0	0.024326	1	1	1	1281	2308	42.5	-	-1	-1	-1	3.0
+10008	0	28	0.948485	0.313	0.258	1	1	1	246	1718	470.0	sow	767.3	938.7	1020.3	3.1
+10009	0	28	2.3047	0.8631	0.5405	2	0	2	746	2218	3000.0	sow	750.0	980.0	1210.0	1.2
+10010	0	28	0.948485	0.313	0.258	1	1	1	446	1918	470.0	sow	810.6	945.9	1020.3	3.1
+10013	0	28	-1	-1	-1	1	1	1	-1	-1	-1.0	-	-1	-1	-1	-1
+10015	0	28	-1	-1	-1	1	1	1	-1	-1	-1.0	-	-1	-1	-1	-1
+10016	0	28	-1	-1	-1	1	1	1	-1	-1	-1.0	-	-1	-1	-1	-1
+10017	0	28	0.236413	0.11723	0.0275	1	1	1	782	1661	50000.0	mar1	782.0	1233.0	1661.0	2.0

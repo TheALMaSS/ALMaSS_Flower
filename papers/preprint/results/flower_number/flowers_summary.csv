@@ -1,0 +1,86 @@
+Landscape,Source,Kind,MeanOpen_m2,PeakOpen_m2,AprJunShare,Share
+DK_ID300,Forest,habitat,2.3515,22.673,0.63464,0.044977
+DK_ID300,Verges and margins,habitat,0.65259,6.8759,0.11645,0.012482
+DK_ID300,Gardens and urban,habitat,14.14,51.587,0.531,0.27046
+DK_ID300,Set-aside (habitat),habitat,0.019966,0.17387,0.11116,0.00038188
+DK_ID300,Wetland and heath,habitat,5.2357,65.095,0.4409,0.10014
+DK_ID300,"Hedges, copses and trees",habitat,0.87685,7.5545,0.55029,0.016771
+DK_ID300,"Orchards, berries and willow",habitat,2.9674,91.872,0.80066,0.056757
+DK_ID300,Permanent pasture,habitat,1.4341,5.4617,0.51092,0.02743
+DK_ID300,Natural grassland,habitat,1.4646,12.443,0.21747,0.028012
+DK_ID300,Set-aside (crop),crop,1.3152,7.497,0.080794,0.025155
+DK_ID300,Winter rape,crop,1.895,45.274,1,0.036245
+DK_ID300,Flower set-aside,crop,6.2275,39.093,0.079973,0.11911
+DK_ID300,Clover-grass leys,crop,13.234,63.855,0.065184,0.25312
+DK_ID300,Peas and beans,crop,0.051788,1.2901,0.8781,0.00099052
+DK_ID300,Clover seed,crop,0.38686,4.8908,0.42102,0.0073994
+DK_ID300,Potatoes,crop,0.018118,0.51431,0.085,0.00034654
+DK_ID300,Maize,crop,0.011484,0.10866,3.1203e-06,0.00021966
+DK_ID479,Forest,habitat,0.98781,9.2673,0.61774,0.036724
+DK_ID479,Verges and margins,habitat,0.45009,4.5752,0.10367,0.016733
+DK_ID479,Gardens and urban,habitat,14.769,53.783,0.5327,0.54907
+DK_ID479,Set-aside (habitat),habitat,0.0027256,0.021905,0.055058,0.00010133
+DK_ID479,Wetland and heath,habitat,0.97217,6.69,0.38774,0.036142
+DK_ID479,"Hedges, copses and trees",habitat,0.79205,7.8695,0.55344,0.029446
+DK_ID479,"Orchards, berries and willow",habitat,0.0023461,0.096649,1,8.7221e-05
+DK_ID479,Permanent pasture,habitat,0.5123,1.8961,0.51292,0.019046
+DK_ID479,Natural grassland,habitat,0.15971,1.3095,0.21049,0.0059374
+DK_ID479,Set-aside (crop),crop,1.1785,7.5099,0.043756,0.043814
+DK_ID479,Winter rape,crop,1.1494,25.362,1,0.042732
+DK_ID479,Flower set-aside,crop,2.5215,16.826,0.053868,0.093742
+DK_ID479,Clover seed,crop,1.079,13.492,0.46534,0.040115
+DK_ID479,Peas and beans,crop,0.026892,0.85408,0.94657,0.00099974
+DK_ID479,Clover-grass leys,crop,2.288,13.179,0.068748,0.08506
+DK_ID479,Potatoes,crop,0.0012063,0.033534,0.035688,4.4848e-05
+DK_ID479,Maize,crop,0.0055709,0.056253,4.8041e-05,0.00020711
+DK_ID018,Forest,habitat,4.9016,37.636,0.35367,0.078421
+DK_ID018,Verges and margins,habitat,0.61788,6.7018,0.10649,0.0098855
+DK_ID018,Gardens and urban,habitat,8.823,31.699,0.53073,0.14116
+DK_ID018,Set-aside (habitat),habitat,0.073528,0.57824,0.12778,0.0011764
+DK_ID018,Wetland and heath,habitat,7.1862,64.711,0.27229,0.11497
+DK_ID018,"Hedges, copses and trees",habitat,1.3425,12.588,0.5325,0.021479
+DK_ID018,Permanent pasture,habitat,1.2799,4.3691,0.5092,0.020477
+DK_ID018,"Orchards, berries and willow",habitat,0.41221,12.187,0.63525,0.0065951
+DK_ID018,Natural grassland,habitat,2.6678,22.531,0.17907,0.042683
+DK_ID018,Set-aside (crop),crop,1.3833,7.2775,0.08775,0.022131
+DK_ID018,Winter rape,crop,0.7508,16.118,1,0.012012
+DK_ID018,Flower set-aside,crop,6.1907,38.652,0.10356,0.099045
+DK_ID018,Clover-grass leys,crop,26.704,136.81,0.060944,0.42724
+DK_ID018,Peas and beans,crop,0.051736,1.1277,0.67015,0.00082773
+DK_ID018,Potatoes,crop,0.0047091,0.12786,0.019031,7.5341e-05
+DK_ID018,Maize,crop,0.031027,0.29404,0,0.00049641
+DK_ID018,Clover seed,crop,0.082501,1.0776,0.31333,0.00132
+DK_ID018,Other crops,crop,0.00016909,0.002716,0,2.7053e-06
+DK_ID296,Forest,habitat,12.696,90.37,0.42477,0.25075
+DK_ID296,Verges and margins,habitat,0.37598,3.9324,0.10637,0.0074258
+DK_ID296,Gardens and urban,habitat,8.1532,29.607,0.52598,0.16103
+DK_ID296,Set-aside (habitat),habitat,0.076251,0.68929,0.098662,0.001506
+DK_ID296,Wetland and heath,habitat,4.3111,54.286,0.43678,0.085146
+DK_ID296,"Hedges, copses and trees",habitat,0.59958,6.8037,0.60017,0.011842
+DK_ID296,"Orchards, berries and willow",habitat,0.0027479,0.1119,1,5.4273e-05
+DK_ID296,Permanent pasture,habitat,0.79731,3.0262,0.507,0.015747
+DK_ID296,Natural grassland,habitat,1.8674,14.065,0.22591,0.036882
+DK_ID296,Set-aside (crop),crop,0.68382,4.1747,0.075107,0.013506
+DK_ID296,Winter rape,crop,0.66894,16.02,1,0.013212
+DK_ID296,Flower set-aside,crop,1.709,10.959,0.062284,0.033754
+DK_ID296,Clover seed,crop,0.031527,0.38013,0.44871,0.00062267
+DK_ID296,Clover-grass leys,crop,18.594,93.289,0.05584,0.36723
+DK_ID296,Peas and beans,crop,0.051887,1.1687,0.83257,0.0010248
+DK_ID296,Potatoes,crop,0.0033363,0.094245,0.069961,6.5894e-05
+DK_ID296,Maize,crop,0.010203,0.093849,0,0.00020152
+DK_ID648,Forest,habitat,4.7792,32.682,0.47072,0.11648
+DK_ID648,Verges and margins,habitat,0.65373,7.3617,0.082005,0.015933
+DK_ID648,Gardens and urban,habitat,9.5372,33.288,0.5039,0.23245
+DK_ID648,Wetland and heath,habitat,1.593,8.9971,0.31016,0.038827
+DK_ID648,"Hedges, copses and trees",habitat,0.96977,9.9909,0.66722,0.023636
+DK_ID648,"Orchards, berries and willow",habitat,0.004669,0.18457,1,0.0001138
+DK_ID648,Permanent pasture,habitat,0.92215,3.3306,0.48427,0.022476
+DK_ID648,Natural grassland,habitat,3.7971,46.48,0.093078,0.092547
+DK_ID648,Set-aside (crop),crop,1.2782,8.1012,0.02976,0.031154
+DK_ID648,Winter rape,crop,2.6624,56.619,1,0.064892
+DK_ID648,Flower set-aside,crop,9.351,60.598,0.04606,0.22791
+DK_ID648,Clover-grass leys,crop,5.1758,28.639,0.029778,0.12615
+DK_ID648,Clover seed,crop,0.23471,2.9344,0.21721,0.0057206
+DK_ID648,Peas and beans,crop,0.052698,1.2547,0.61986,0.0012844
+DK_ID648,Potatoes,crop,0.0082496,0.2429,0.0001308,0.00020107
+DK_ID648,Maize,crop,0.0086459,0.087208,0,0.00021073

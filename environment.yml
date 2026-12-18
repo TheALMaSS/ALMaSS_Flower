@@ -1,0 +1,18 @@
+name: almass_flower
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy>=2.4
+  - pandas>=3.0
+  - scipy>=1.17
+  - scikit-learn=1.8.0       # the fitted phenology models are pickled with this version
+  - joblib>=1.5
+  - pyarrow
+  - matplotlib
+  - pytest
+  - pip
+  - pip:
+      - torch>=2.14        # LSTM phenology models; the CPU build is enough
+      - cdsapi             # ERA5 downloads (phenology/scripts/02, build/weather)
+      - -e .

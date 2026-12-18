@@ -1,0 +1,226 @@
+species_id,species,start_method,end_method,start_fitted,end_fitted,cap_end_doy,start_base,start_threshold,end_tbase,end_r0,end_k,end_clamp_hi,file
+104,Fragaria vesca,lstm_mb64,bounded,True,True,365,,,,,,96.0,104.joblib
+105,Frangula alnus,thermal,lstm_mb64,True,True,365,5.0,308.14431524276733,,,,66.0,105.joblib
+107,Fraxinus excelsior,lstm_mb64,bounded,True,True,365,,,,,,40.8,107.joblib
+11,Alnus glutinosa,lstm_mb64,lstm_mb64,True,True,365,,,,,,34.8,11.joblib
+114,Geranium molle,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,62.19999999999999,10.0,0.0036630036630036,0.0004530822465678,,114.joblib
+115,Geranium robertianum,lstm_mb64,thermal_floor,True,True,365,,,10.0,0.0078125,0.01514775429279457,,115.joblib
+118,Geum urbanum,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0073260073260073,0.0005666517360297,,118.joblib
+119,Glechoma hederacea,thermal,climate,True,True,365,0.0,255.84162025153637,,,,109.2,119.joblib
+12,Alnus incana,lstm_mb64,thermal_floor,True,True,365,,,2.0,0.017241379310344827,0.027275213972041044,,12.joblib
+120,Hedera helix,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,1564.8875,10.0,0.0199004975124378,0.0040849960356507,,120.joblib
+131,Hypericum perforatum,elastic_net,thermal_floor,True,True,365,,,2.0,0.011494252873563218,0.00036553384799766793,,131.joblib
+142,Lamium album,thermal,fixed_median_duration,True,True,291,7.0,61.4866681098938,,,,,142.joblib
+148,Leucanthemum vulgare,elastic_net,bounded,True,True,365,,,,,,109.2,148.joblib
+150,Ligustrum vulgare,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,353.00000000000006,10.0,0.0111111111111111,0.0008676163316277,,150.joblib
+160,Lonicera periclymenum,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,316.125,10.0,0.0055096418732782,0.0004725368935111,,160.joblib
+161,Lonicera xylosteum,elastic_net,thermal_floor,True,True,365,,,0.0,0.028985507246376812,0.0036658564487520983,,161.joblib
+163,Malus domestica,lstm_mb64,lstm_mb64,True,True,365,,,,,,202.79999999999998,163.joblib
+169,Medicago lupulina,climate,thermal_floor,True,True,365,,,5.0,0.0031746031746031746,0.000444755570655818,,169.joblib
+170,Medicago sativa,elastic_net,thermal_floor,True,True,365,,,0.0,0.008421052631578947,0.0001139829629420405,,170.joblib
+173,Menyanthes trifoliata,thermal,elastic_net,True,True,365,5.0,159.4301860332489,,,,16.8,173.joblib
+187,Oxalis acetosella,elastic_net,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0074074074074074,0.0062719336019821,,187.joblib
+19,Anemone nemorosa,lstm_mb64,thermal_floor,True,True,365,,,5.0,0.003289473684210526,0.006894496130883948,,19.joblib
+190,Papaver rhoeas,elastic_net,thermal_floor,True,True,365,,,10.0,0.003003003003003003,0.0006857151340529438,,190.joblib
+194,Phleum pratense,elastic_net,lstm_mb64,True,True,365,,,,,,42.0,194.joblib
+195,Picea abies,lstm_mb64,climate,True,True,365,,,,,,40.8,195.joblib
+196,Pilosella officinarum,thermal,thermal_floor,True,True,365,0.0,638.8213451355696,10.0,0.003424657534246575,0.002967761392175944,,196.joblib
+199,Pinus sylvestris,lstm_mb64,thermal_floor,True,True,365,,,7.0,0.018518518518518517,0.013383359042663037,,199.joblib
+20,Aquilegia vulgaris,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,256.35,10.0,0.0086580086580086,0.0005639689870188,,20.joblib
+209,Populus tremula,elastic_net,climate,True,True,365,,,,,,60.0,209.joblib
+210,Potentilla reptans,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,210.joblib
+217,Prunus avium = Cerasus avium,lstm_mb64,climate,True,True,365,,,,,,220.79999999999998,217.joblib
+223,Prunus padus,lstm_mb64,thermal_floor,True,True,365,,,7.0,0.009615384615384616,0.011168434505317739,,223.joblib
+225,Prunus spinosa,lstm_mb64,thermal_floor,True,True,365,,,5.0,0.02857142857142857,0.005744656788096018,,225.joblib
+233,Quercus robur,lstm_mb64,bounded,True,True,365,,,,,,182.4,233.joblib
+234,Ranunculus acris,elastic_net,lstm_mb64,True,True,365,,,,,,219.6,234.joblib
+235,Ranunculus bulbosus,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,47.4,10.0,0.0031298904538341,0.0004530822465678,,235.joblib
+237,Raphanus raphanistrum,climate,bounded,True,True,365,,,,,,170.4,237.joblib
+24,Artemisia vulgaris,climate,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0317460317460317,0.002244774782838,,24.joblib
+245,Ribes nigrum,elastic_net,elastic_net,True,True,365,,,,,,48.0,245.joblib
+250,Robinia pseudoacacia,lstm_mb64,bounded,True,True,365,,,,,,34.8,250.joblib
+252,Rosa canina,lstm_mb64,bounded,True,True,365,,,,,,57.599999999999994,252.joblib
+257,Rubus chamaemorus,elastic_net,lstm_mb64,True,True,365,,,,,,109.2,257.joblib
+258,Rubus idaeus,lstm_mb64,thermal_floor,True,True,365,,,10.0,0.006944444444444444,0.007210254785217602,,258.joblib
+265,Salix caprea,lstm_mb64,thermal_floor,True,True,365,,,5.0,0.011363636363636364,0.022051541144847895,,265.joblib
+272,Sambucus nigra,lstm_mb64,bounded,True,True,365,,,,,,98.39999999999999,272.joblib
+274,Saponaria officinalis,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,580.6,10.0,0.0073260073260073,0.0005663391239642,,274.joblib
+282,Sedum acre,thermal,thermal_floor,True,True,365,2.0,708.7768507003784,0.0,0.03137254901960784,0.0004506687869384791,,282.joblib
+283,Senecio jacobaea,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0043859649122807,0.0004205214358004,,283.joblib
+284,Silene dioica,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,62.19999999999999,10.0,0.0036630036630036,0.0004530822465678,,284.joblib
+289,Solanum tuberosum,lstm_mb64,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0054644808743169,0.0005440754766579,,289.joblib
+29,Bellis perennis,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,170.5625,10.0,0.0045977011494252,0.000282150739061,,29.joblib
+290,Solidago virgaurea,elastic_net,bounded,True,True,365,,,,,,92.39999999999999,290.joblib
+292,Sorbus aucuparia,lstm_mb64,climate,True,True,365,,,,,,117.6,292.joblib
+294,Symphoricarpos albus,lstm_mb64,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0096618357487922,0.0005259816102909,,294.joblib
+3,Acer campestre,elastic_net,climate,True,True,365,,,,,,72.0,3.joblib
+30,Berberis vulgaris,elastic_net,thermal_floor,True,True,365,,,5.0,0.044444444444444446,0.0013435582724162275,,30.joblib
+300,Taraxacum officinale,lstm_mb64,thermal_floor,True,True,365,,,5.0,0.006172839506172839,0.0037310812596268728,,300.joblib
+304,Tilia cordata,lstm_mb64,climate,True,True,365,,,,,,80.39999999999999,304.joblib
+306,Tilia platyphyllos,lstm_mb64,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0512820512820512,0.0036537597948622,,306.joblib
+310,Trifolium pratense,elastic_net,lstm_mb64,True,True,365,,,,,,182.4,310.joblib
+311,Trifolium repens,elastic_net,bounded,True,True,365,,,,,,168.0,311.joblib
+319,Urtica dioica,elastic_net,climate,True,True,365,,,,,,111.6,319.joblib
+32,Betula pendula,lstm_mb64,climate,True,True,365,,,,,,38.4,32.joblib
+322,Vaccinium myrtillus,elastic_net,climate,True,True,365,,,,,,108.0,322.joblib
+323,Vaccinium oxycoccos,climate,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0073260073260073,0.0005666517360297,,323.joblib
+324,Vaccinium vitis-idaea,lstm_mb64,thermal_floor,True,True,365,,,10.0,0.013888888888888888,0.006527685774599658,,324.joblib
+327,Veronica chamaedrys,frc_gdd,thermal_floor,True,True,365,10.0,45.470673076923084,10.0,0.005319148936170213,0.0023586476549326122,,327.joblib
+33,Betula pubescens,lstm_mb64,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0256410256410256,0.0223945082607855,,33.joblib
+331,Vicia sativa,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,141.2,10.0,0.0043859649122807,0.0004567326261169,,331.joblib
+34,Borago officinalis,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,654.3666666666667,10.0,0.0114942528735632,0.0006530583871426,,34.joblib
+345,Aegopodium podagraria,thermal,thermal_floor,True,True,365,0.0,822.6515500620008,7.0,0.005208333333333333,0.002266717520394891,,345.joblib
+353,Anethum graveolens,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,958.3,10.0,0.017094017094017,0.0021141614548015,,353.joblib
+354,Angelica sylvestris,elastic_net,climate,True,True,365,,,,,,109.2,354.joblib
+355,Anthriscus sylvestris,climate,climate,True,True,365,,,,,,108.0,355.joblib
+360,Arctium tomentosum,elastic_net,elastic_net,True,True,365,,,,,,106.8,360.joblib
+374,Campanula persicifolia,thermal,thermal_floor,True,True,365,5.0,547.6695070266724,10.0,0.005208333333333333,0.004456496917826633,,374.joblib
+379,Centaurea scabiosa,thermal,thermal_floor,True,True,365,5.0,661.6799011230469,0.0,0.007326007326007326,0.0007438532859486799,,379.joblib
+380,Centaurea stoebe,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,626.925,10.0,0.0105820105820105,0.0005824395633582,,380.joblib
+384,Cirsium oleraceum,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,1067.133333333333,10.0,0.0123456790123456,0.0008157626210437,,384.joblib
+385,Cistus ladanifer,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,408.6,10.0,0.010752688172043,0.0011104440810514,,385.joblib
+39,Calluna vulgaris,lstm_mb64,climate,True,True,365,,,,,,120.0,39.joblib
+391,Cotoneaster melanocarpus,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,277.68333333333334,10.0,0.0266666666666666,0.0019541165130263,,391.joblib
+398,Dipsacus fullonum,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,745.4125000000001,10.0,0.0185185185185185,0.0011950663520312,,398.joblib
+40,Caltha palustris,lstm_mb64,thermal_floor,True,True,365,,,10.0,0.00625,0.015904767145995865,,40.joblib
+418,Helenium autumnale,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,1185.4166666666663,10.0,0.0133333333333333,0.0008829846476325,,418.joblib
+42,Cardamine pratensis,thermal,"thermal_floor (fallback, unvalidated)",True,True,365,5.0,124.92619800567627,10.0,0.0055096418732782,0.0008042133633421,,42.joblib
+424,Knautia arvensis,elastic_net,elastic_net,True,True,365,,,,,,109.2,424.joblib
+426,Lamium purpureum,thermal,climate,True,True,365,2.0,128.58116817474365,,,,292.8,426.joblib
+427,Lavandula angustifolia,thermal,climate,True,True,365,5.0,683.4312219619751,,,,64.8,427.joblib
+43,Carpinus betulus,lstm_mb64,thermal_floor,True,True,365,,,0.0,0.030303030303030304,0.010044739616598315,,43.joblib
+431,Levisticum officinale,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,611.0500000000001,10.0,0.0277777777777777,0.0016269152796578,,431.joblib
+44,Castanea sativa,elastic_net,elastic_net,True,True,365,,,,,,138.0,44.joblib
+451,Malva alcea,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,817.0666666666667,10.0,0.0185185185185185,0.001100950856931,,451.joblib
+47,Centaurea cyanus (= Cyanus segetum),climate,climate,True,True,365,,,,,,91.2,47.joblib
+477,Origanum vulgare,thermal,thermal_floor,True,True,365,0.0,1418.6700549088418,0.0,0.005813953488372093,0.0009027894742663068,,477.joblib
+479,Pastinaca sativa,lstm_mb64,elastic_net,True,True,365,,,,,,73.2,479.joblib
+48,Centaurea jacea,elastic_net,climate,True,True,365,,,,,,115.19999999999999,48.joblib
+488,Philadelphus caucasicus,lstm_mb64,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0350877192982456,0.0025093893418496,,488.joblib
+49,Centaurea montana,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,241.8666666666667,10.0,0.0208333333333333,0.0016272070932881,,49.joblib
+498,Potentilla fruticosa,elastic_net,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.007366482504604,0.0004903693532,,498.joblib
+499,Prunella vulgaris,lstm_mb64,climate,True,True,365,,,,,,145.2,499.joblib
+5,Acer platanoides,lstm_mb64,thermal_floor,True,True,365,,,7.0,0.013888888888888888,0.01315934696631568,,5.joblib
+500,Prunus serotina = Padus serotina,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,322.1125,10.0,0.0666666666666666,0.008817361801459,,500.joblib
+51,Chelidonium majus,thermal,elastic_net,True,True,365,2.0,300.83981680870056,,,,184.79999999999998,51.joblib
+514,Rosa x damascena,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,532.1000000000001,10.0,0.0266666666666666,0.0015714683349705,,514.joblib
+515,Rubus fruticosus,climate,thermal_floor,True,True,365,,,10.0,0.006097560975609756,0.00566659529660417,,515.joblib
+522,Salix pentandra,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,264.46666666666675,10.0,0.0444444444444444,0.0028700651950531,,522.joblib
+525,Salvia glutinosa,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,677.75,10.0,0.0062305295950155,0.0005078853037261,,525.joblib
+543,Sedum telephium,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,1448.45,10.0,0.0144927536231884,0.0012573151854497,,543.joblib
+551,Solidago canadensis,thermal,lstm_mb64,True,True,365,10.0,661.4748268127441,,,,74.39999999999999,551.joblib
+552,Solidago gigantea = Solidago serotina,thermal,bounded,True,True,365,2.0,1616.0038259029388,,,,73.2,552.joblib
+557,Symphytum officinale,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,277.075,10.0,0.0111111111111111,0.0012020714266548,,557.joblib
+572,Trifolium hybridum,thermal,climate,True,True,365,0.0,847.3066987786442,,,,145.2,572.joblib
+584,Viola reichenbachiana,thermal,thermal_floor,True,True,365,7.0,41.189828634262085,10.0,0.02666666666666667,0.005472372718732113,,584.joblib
+588,Weigela florida,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,232.36666666666665,10.0,0.0166666666666666,0.0016192536613389,,588.joblib
+6,Acer pseudoplatanus,elastic_net,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0229885057471264,0.0026601973437518,,6.joblib
+607,Achillea millefolium,climate,elastic_net,True,True,365,,,,,,151.2,607.joblib
+609,Ballota nigra,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,784.6875000000001,10.0,0.0074906367041198,0.000416498030135,,609.joblib
+610,Berteroa incana,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,255.0875,10.0,0.0043572984749455,0.0002859065152709,,610.joblib
+611,Bunias orientalis,thermal,bounded,True,True,365,0.0,581.2859206870198,,,,52.8,611.joblib
+612,Capsella bursa-pastoris,elastic_net,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0040650406504065,0.0002802355718915,,612.joblib
+618,Cichorium intybus,thermal,lstm_mb64,True,True,365,2.0,883.5210896730423,,,,127.19999999999999,618.joblib
+619,Cirsium arvense,thermal,elastic_net,True,True,365,2.0,903.0855296850204,,,,136.79999999999998,619.joblib
+621,Convolvulus arvensis,thermal,thermal_floor,True,True,365,0.0,838.117648050189,7.0,0.006006006006006006,0.00025577512614545625,,621.joblib
+622,Securigera varia,thermal,elastic_net,True,True,365,5.0,572.2771415710449,,,,116.39999999999999,622.joblib
+623,Daucus carota,climate,thermal_floor,True,True,365,,,0.0,0.008791208791208791,0.00013244231508189542,,623.joblib
+624,Echium vulgare,thermal,climate,True,True,365,0.0,924.4755659177899,,,,160.79999999999998,624.joblib
+626,Galium mollugo,climate,bounded,True,True,365,,,,,,145.2,626.joblib
+628,Leontodon hispidus,lstm_mb64,climate,True,True,365,,,,,,145.2,628.joblib
+629,Linaria vulgaris,thermal,climate,True,True,365,0.0,1249.2759835608304,,,,146.4,629.joblib
+63,Cornus sanguinea,thermal,climate,True,True,365,5.0,450.8445887565613,,,,21.599999999999998,63.joblib
+630,Lotus corniculatus,climate,climate,True,True,365,,,,,,219.6,630.joblib
+633,Medicago falcata,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,581.3125000000001,10.0,0.0056737588652482,0.0003513009320933,,633.joblib
+634,Plantago media,thermal,elastic_net,True,True,365,5.0,246.21293258666992,,,,154.79999999999998,634.joblib
+635,Potentilla anserina,thermal,climate,True,True,365,10.0,31.222171783447266,,,,129.6,635.joblib
+636,Prunus divaricata,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,72.9,10.0,0.0404040404040404,0.0141547365950929,,636.joblib
+637,Ranunculus repens,lstm_mb64,elastic_net,True,True,365,,,,,,219.6,637.joblib
+638,Rorippa sylvestris,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,301.7375,10.0,0.0053763440860215,0.0003021370120919,,638.joblib
+639,Rubus caesius,elastic_net,lstm_mb64,True,True,365,,,,,,112.8,639.joblib
+641,Silene vulgaris,climate,thermal_floor,True,True,365,,,0.0,0.013333333333333334,0.00019488141713315435,,641.joblib
+642,Sinapis arvensis,climate,bounded,True,True,365,,,,,,156.0,642.joblib
+643,Sonchus arvensis,climate,bounded,True,True,365,,,,,,146.4,643.joblib
+644,Stachys palustris,climate,elastic_net,True,True,365,,,,,,110.39999999999999,644.joblib
+645,Stellaria graminea,elastic_net,thermal_floor,True,True,365,,,10.0,0.0030581039755351682,0.0016456747723029965,,645.joblib
+646,Stellaria media,climate,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0049019607843137,0.0002883382350249,,646.joblib
+647,Tanacetum vulgare,lstm_mb64,elastic_net,True,True,365,,,,,,114.0,647.joblib
+648,Thymus serpyllum,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,597.2875000000001,10.0,0.0218579234972677,0.0010734045016886,,648.joblib
+649,Trifolium medium,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,400.1,10.0,0.0058737151248164,0.0003194803903968,,649.joblib
+651,Vicia cracca,climate,bounded,True,True,365,,,,,,123.6,651.joblib
+652,Vicia hirsuta,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.8625,10.0,0.010752688172043,0.0006647316884226,,652.joblib
+653,Vicia sepium,climate,thermal_floor,True,True,365,,,0.0,0.006666666666666667,0.00010159923638215978,,653.joblib
+665,Rhododendron tomentosum = Ledum palustre,elastic_net,elastic_net,True,True,365,,,,,,44.4,665.joblib
+672,Stellaria holostea,elastic_net,climate,True,True,365,,,,,,108.0,672.joblib
+673,Vaccinium uliginosum,elastic_net,climate,True,True,365,,,,,,31.2,673.joblib
+674,Ficaria verna,climate,thermal_floor,True,True,365,,,7.0,0.004807692307692308,0.008131357269204295,,674.joblib
+68,Corylus avellana,lstm_mb64,climate,True,True,365,,,,,,110.39999999999999,68.joblib
+681,Plantago lanceolata,thermal,thermal_floor,True,True,365,0.0,616.6360479965806,10.0,0.004629629629629629,0.004494884698546021,,681.joblib
+686,Geum rivale,thermal,bounded,True,True,365,2.0,272.6156748533249,,,,182.4,686.joblib
+687,Melampyrum pratense,elastic_net,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0088888888888888,0.0005198991692624,,687.joblib
+688,Lythrum salicaria,thermal,lstm_mb64,True,True,365,2.0,1030.859890460968,,,,127.19999999999999,688.joblib
+689,Lysimachia vulgaris,climate,lstm_mb64,True,True,365,,,,,,81.6,689.joblib
+705,Hepatica nobilis,elastic_net,thermal_floor,True,True,365,,,5.0,0.015873015873015872,0.00861301275993777,,705.joblib
+708,Fragaria viridis,thermal,climate,True,True,365,2.0,322.2276060581207,,,,69.6,708.joblib
+713,Polygonatum multiflorum,elastic_net,thermal_floor,True,True,365,,,10.0,0.06153846153846154,0.0027025840199540055,,713.joblib
+72,Crataegus monogyna,elastic_net,lstm_mb64,True,True,365,,,,,,72.0,72.joblib
+733,Salvia pratensis,elastic_net,climate,True,True,365,,,,,,72.0,733.joblib
+740,Galium verum,elastic_net,thermal_floor,True,True,365,,,0.0,0.0125,0.0009861285890410013,,740.joblib
+747,Thymus pulegioides,thermal,bounded,True,True,365,5.0,436.01759576797485,,,,73.2,747.joblib
+754,Anthyllis vulneraria,thermal,thermal_floor,True,True,365,2.0,586.0898417234421,7.0,0.006060606060606061,0.0028438254141122552,,754.joblib
+755,Trifolium montanum,thermal,thermal_floor,True,True,365,7.0,237.0904393196106,10.0,0.003289473684210526,0.0029446269343138868,,755.joblib
+766,Malus pumila,elastic_net,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0444444444444444,0.0522170832252092,,766.joblib
+777,Viola arvensis,thermal,"thermal_floor (fallback, unvalidated)",True,True,365,2.0,230.76026046276093,10.0,0.0031298904538341,0.0004050439341889,,777.joblib
+785,Rhododendron ponticum,thermal,"thermal_floor (fallback, unvalidated)",True,True,365,0.0,192.09743055235595,10.0,0.0027662517289073,0.0004530822465678,,785.joblib
+79,Cytisus scoparius,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,141.2,10.0,0.0111111111111111,0.0024452519666189,,79.joblib
+798,Rubus saxatilis,elastic_net,bounded,True,True,365,,,,,,61.199999999999996,798.joblib
+80,Dactylis glomerata,climate,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0222222222222222,0.0,,80.joblib
+807,Galium palustre,thermal,"thermal_floor (fallback, unvalidated)",True,True,365,5.0,384.4964871406555,10.0,0.0111111111111111,0.0008676163316277,,807.joblib
+821,Campanula rotundifolia,elastic_net,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0073260073260073,0.0005663391239642,,821.joblib
+830,Drosera rotundifolia,thermal,"thermal_floor (fallback, unvalidated)",True,True,365,0.0,865.1709534227848,10.0,0.0036429872495446,0.0004079587919788,,830.joblib
+832,Lathyrus pratensis,thermal,"thermal_floor (fallback, unvalidated)",True,True,365,0.0,681.4169891774654,10.0,0.0054644808743169,0.0005440754766579,,832.joblib
+838,Empetrum nigrum aggr.,thermal,"thermal_floor (fallback, unvalidated)",True,True,365,0.0,111.11675754189491,10.0,0.0073260073260073,0.0128215963763964,,838.joblib
+85,Digitalis purpurea,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,85.joblib
+853,Plantago major,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,418.575,10.0,0.0043859649122807,0.0004567326261169,,853.joblib
+857,Potentilla erecta,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,252.9875,10.0,0.0055096418732782,0.0004725368935111,,857.joblib
+862,Quercus petraea,elastic_net,thermal_floor,True,True,365,,,0.0,0.06666666666666667,0.0016813123912777287,,862.joblib
+871,Agrimonia eupatoria,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0073260073260073,0.0005666517360297,,871.joblib
+872,Allium cepa,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0111111111111111,0.0008676163316277,,872.joblib
+875,Arabidopsis thaliana,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,62.19999999999999,10.0,0.0111111111111111,0.0128215963763964,,875.joblib
+881,Atriplex patula,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0043859649122807,0.0004205214358004,,881.joblib
+884,Buddleja davidii,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0043859649122807,0.0004205214358004,,884.joblib
+886,Cardamine hirsuta/flexuosa,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,62.19999999999999,10.0,0.0043859649122807,0.0005389033520716,,886.joblib
+887,Centaurea nigra,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,887.joblib
+888,Cerastium fontanum aggr.,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,62.19999999999999,10.0,0.0036630036630036,0.0004530822465678,,888.joblib
+89,Epilobium angustifolium = Chamaenerion angustifolium,elastic_net,elastic_net,True,True,365,,,,,,75.6,89.joblib
+891,Circaea lutetiana,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0073260073260073,0.0005666517360297,,891.joblib
+893,Cirsium palustre,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,580.6,10.0,0.0073260073260073,0.0005663391239642,,893.joblib
+894,Conopodium majus,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,141.2,10.0,0.0111111111111111,0.0024452519666189,,894.joblib
+895,Crepis capillaris,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,895.joblib
+900,Epilobium hirsutum,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,580.6,10.0,0.0109289617486338,0.0007070925604618,,900.joblib
+904,Erica cinerea,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,141.2,10.0,0.0031298904538341,0.0004055557775088,,904.joblib
+905,Erica tetralix,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,905.joblib
+909,Galium aparine,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0073260073260073,0.0005666517360297,,909.joblib
+910,Galium saxatile,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0073260073260073,0.0005666517360297,,910.joblib
+911,Geranium pratense,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,911.joblib
+914,Helianthemum nummularium,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,141.2,10.0,0.0043859649122807,0.0004567326261169,,914.joblib
+915,Heracleum sphondylium,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,915.joblib
+918,Hyacinthoides non-scripta,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,187.3,10.0,0.0074074074074074,0.0019814406230701,,918.joblib
+921,Hypochaeris radicata,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0073260073260073,0.0005666517360297,,921.joblib
+923,Leontodon saxatilis,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,923.joblib
+924,Lotus pedunculatus,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0073260073260073,0.0005666517360297,,924.joblib
+929,Mentha aquatica,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,580.6,10.0,0.0054644808743169,0.0004932207583443,,929.joblib
+93,Euphorbia cyparissias,thermal,climate,True,True,365,2.0,259.7356207370758,,,,42.0,93.joblib
+931,Myosotis arvensis,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,62.19999999999999,10.0,0.0036630036630036,0.0004530822465678,,931.joblib
+947,Polygonum aviculare aggr.,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,580.6,10.0,0.0054644808743169,0.0004932207583443,,947.joblib
+95,Fagus sylvatica,lstm_mb64,"thermal_floor (fallback, unvalidated)",True,True,365,,,10.0,0.0246913580246913,0.0132773749193779,,95.joblib
+959,Salix cinerea subsp. cinerea,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,47.4,10.0,0.0111111111111111,0.0566895527726615,,959.joblib
+963,Sanguisorba minor,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,141.2,10.0,0.0054644808743169,0.0005440754766579,,963.joblib
+964,Schorzoneroides autumnalis = Leontodon autumnalis,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0043859649122807,0.0004205214358004,,964.joblib
+969,Sorbus torminalis,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,141.2,10.0,0.0111111111111111,0.0024452519666189,,969.joblib
+973,Succisa pratensis,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0043859649122807,0.0004205214358004,,973.joblib
+975,Teucrium scorodonia,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,302.90000000000003,10.0,0.0055096418732782,0.0004725368935111,,975.joblib
+98,Filipendula ulmaria,elastic_net,thermal_floor,True,True,365,,,0.0,0.0035211267605633804,0.0012505091304224995,,98.joblib
+982,Ulex europaeus,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,47.4,10.0,0.0055096418732782,0.002344139711528,,982.joblib
+983,Ulex gallii,FRC fallback (unvalidated),"thermal_floor (fallback, unvalidated)",True,True,365,5.0,580.6,10.0,0.0073260073260073,0.0005663391239642,,983.joblib
+99,Filipendula vulgaris,elastic_net,climate,True,True,365,,,,,,38.4,99.joblib
